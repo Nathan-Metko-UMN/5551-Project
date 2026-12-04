@@ -86,10 +86,36 @@ protected:
 
     std::optional<wire::Wire> wire_;
 
+    bool started_ = false;
     IkSolver ik_;
+    double s_ = 0;
 
-    KDL::JntArray q_;
-    KDL::Frame ee_pose_;  // FK result: end-effector pose in world
+    KDL::JntArray q_;      // measured joint positions
+    KDL::JntArray q_cmd_;  // desired joint positions
+    KDL::JntArray qdot_;   // velo
+    KDL::Frame ee_pose_;   // FK result: end-effector pose in world
+
+    double speed = 0.3;
+    double K = 1;
+    uint8_t wire_dir_ = 1;
+
+    KDL::Frame toKdl(const Eigen::Isometry3d &T)
+    {
+        const Eigen::Matrix3d &R = T.linear();
+        const Eigen::Vector3d &p = T.translation();
+        return KDL::Frame(
+            KDL::Rotation(
+                R(0, 0),
+                R(0, 1),
+                R(0, 2),
+                R(1, 0),
+                R(1, 1),
+                R(1, 2),
+                R(2, 0),
+                R(2, 1),
+                R(2, 2)),
+            KDL::Vector(p.x(), p.y(), p.z()));
+    }
 };
 
 }  // namespace Controller

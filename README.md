@@ -39,3 +39,10 @@ ros2 control switch_controllers --deactivate base_controller arm_controller --ac
 
 Claude generated wire helpers.
 Define points in wire.yaml and a spline will be fitted to those points and shown in gazebo and used for trogetory generation.
+
+
+
+
+# Tests
+
+[Test one](docs/5551_ik_demo_1.gif)

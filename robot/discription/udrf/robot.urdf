@@ -302,6 +302,22 @@ https://cad.onshape.com/documents/4865f398df68ad124dca97b4/w/fe60e401ba5973c10da
                 <mesh filename="package://robot/discription/assets/end_effector.stl" />
             </geometry>
         </collision>
+        <!-- Part donut -->
+        <visual>
+            <origin xyz="0 -0 0.226298" rpy="3.14159 -1.5708 0" />
+            <geometry>
+                <mesh filename="package://robot/discription/assets/donut.stl" />
+            </geometry>
+            <material name="donut_material">
+                <color rgba="0.85098 0.65098 0.129412 1" />
+            </material>
+        </visual>
+        <collision>
+            <origin xyz="0 -0 0.226298" rpy="3.14159 -1.5708 0" />
+            <geometry>
+                <mesh filename="package://robot/discription/assets/donut.stl" />
+            </geometry>
+        </collision>
     </link>
     <!-- Frame end_effector_pose (dummy link + fixed joint) -->
     <link name="end_effector_pose">

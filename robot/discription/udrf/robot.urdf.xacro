@@ -3,6 +3,7 @@
     <xacro:include filename="$(find robot)/discription/udrf/robot.urdf" />
     <xacro:include filename="$(find robot)/discription/udrf/chassis.xacro" />
     <xacro:include filename="$(find robot)/discription/udrf/robot.ros2_control.xacro" />
+    <xacro:include filename="$(find robot)/discription/udrf/camera.xacro" />
 
     <xacro:robot_ros2_control name="RobotController" />
 </robot>

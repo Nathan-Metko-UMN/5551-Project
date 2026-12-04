@@ -46,13 +46,13 @@ int main(int argc, char** argv)
                 << "<material><diffuse>0.8 0.4 0.1 1</diffuse><ambient>0.8 0.4 0.1 "
                    "1</ambient></material>"
                 << "</visual>\n";
-            sdf << "<collision name='c_" << i << "'>\n"
-                << "<pose rotation_format='quat_xyzw'>" << mid.x() << ' ' << mid.y() << ' '
-                << mid.z() << ' ' << q.x() << ' ' << q.y() << ' ' << q.z() << ' ' << q.w()
-                << "</pose>\n"
-                << "<geometry><cylinder><radius>" << radius << "</radius><length>" << len
-                << "</length></cylinder></geometry>\n"
-                << "</collision>\n";
+            // sdf << "<collision name='c_" << i << "'>\n"
+            //     << "<pose rotation_format='quat_xyzw'>" << mid.x() << ' ' << mid.y() << ' '
+            //     << mid.z() << ' ' << q.x() << ' ' << q.y() << ' ' << q.z() << ' ' << q.w()
+            //     << "</pose>\n"
+            //     << "<geometry><cylinder><radius>" << radius << "</radius><length>" << len
+            //     << "</length></cylinder></geometry>\n"
+            //     << "</collision>\n";
         }
         sdf << "</link>\n</model>\n</sdf>\n";
 
