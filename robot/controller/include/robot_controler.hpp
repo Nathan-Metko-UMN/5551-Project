@@ -95,9 +95,11 @@ protected:
     KDL::JntArray qdot_;   // velo
     KDL::Frame ee_pose_;   // FK result: end-effector pose in world
 
-    double speed = 0.3;
+    int dir_ = 1;         // +1 forward, -1 backward
+    double v_ = 0.0;      // current speed along the wire (>= 0)
+    double v_max_ = 0.3;  // m/s
+    double a_max_ = 0.2;  // m/s^2
     double K = 1;
-    uint8_t wire_dir_ = 1;
 
     KDL::Frame toKdl(const Eigen::Isometry3d &T)
     {

@@ -48,7 +48,7 @@ robot_controller:
       - wrist_yaw
 
     command_interfaces:
-      - position
+      - velocity
 
     state_interfaces:
       - position

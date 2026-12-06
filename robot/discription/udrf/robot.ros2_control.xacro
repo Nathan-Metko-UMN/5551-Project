@@ -33,7 +33,7 @@
             <xacro:joint_if name="forearm_twist" pos_min="-4.71239" pos_max="4.71239"
                 vel_max="12.57" />
             <xacro:joint_if name="wrist_pitch" pos_min="-1.98968" pos_max="1.98968" vel_max="12.57" />
-            <xacro:joint_if name="wrist_yaw" pos_min="-4.71239" pos_max="-4.71239" vel_max="12.57" />
+            <xacro:joint_if name="wrist_yaw" pos_min="-4.71239" pos_max="4.71239" vel_max="12.57" />
 
         </ros2_control>
 

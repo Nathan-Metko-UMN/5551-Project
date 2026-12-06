@@ -45,4 +45,12 @@ Define points in wire.yaml and a spline will be fitted to those points and shown
 
 # Tests
 
+## test 1
+Using 
+task_weights << 1, 1, 1, 1, 1, 1;
+joint_weights << 10, 10, 100, 3, 1, 3, 3, 1, 1;
+null_space_gain 0
 [Test one](docs/5551_ik_demo_1.gif)
+
+
+## test 2 

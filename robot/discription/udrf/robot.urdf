@@ -372,7 +372,7 @@ https://cad.onshape.com/documents/4865f398df68ad124dca97b4/w/fe60e401ba5973c10da
         <parent link="sholder_link" />
         <child link="elbow_link" />
         <axis xyz="0 0 1" />
-        <limit effort="30" velocity="10.47" lower="-3.23438" upper="0.415388" />
+        <limit effort="40" velocity="10.47" lower="-3.23438" upper="0.415388" />
     </joint>
     <!-- Joint from chassis_base to sholder_link -->
     <joint name="yaw" type="continuous">
@@ -380,6 +380,6 @@ https://cad.onshape.com/documents/4865f398df68ad124dca97b4/w/fe60e401ba5973c10da
         <parent link="chassis_base" />
         <child link="sholder_link" />
         <axis xyz="0 0 1" />
-        <limit effort="3.5" velocity="10" />
+        <limit effort="10" velocity="10" />
     </joint>
 </robot>
