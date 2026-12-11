@@ -1,0 +1,22 @@
+# U-turn: two parallel legs 0.4 m apart joined by a tight half circle. The wire's
+# footprint passes close to itself, so the summed keep-out sees both legs at once,
+# and the ring reverses direction mid-wire.
+/**:
+  ros__parameters:
+    wire:
+      points: [0.30, -0.20, 0.35,
+               0.70, -0.20, 0.35,
+               0.95, -0.20, 0.35,
+               1.10, -0.14, 0.35,
+               1.15,  0.00, 0.35,
+               1.10,  0.14, 0.35,
+               0.95,  0.20, 0.35,
+               0.70,  0.20, 0.35,
+               0.30,  0.20, 0.35]
+      degree: 3
+      num_ctrl: 0
+      smoothing: 0.0
+      param_exponent: 0.5
+      pin_ends: true
+      samples: 2000
+      radius: 0.005

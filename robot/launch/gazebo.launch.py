@@ -16,6 +16,9 @@ from launch.actions import AppendEnvironmentVariable
 def generate_launch_description():
     world_arg = DeclareLaunchArgument('world', default_value='empty.sdf',
                                       description='Gazebo world file to load')
+    wire_arg = DeclareLaunchArgument(
+        'wire', default_value='wire.yaml',
+        description='Wire file under config/, e.g. wires/hairpin.yaml')
 
     xacro_file = PathJoinSubstitution(
         [FindPackageShare('robot'), 'discription', 'udrf', 'robot.urdf.xacro'])
@@ -58,7 +61,8 @@ def generate_launch_description():
     controllers_yaml = PathJoinSubstitution(
         [FindPackageShare('robot'), 'config', 'controllers.yaml'])
 
-    wire_yaml = PathJoinSubstitution([FindPackageShare('robot'), 'config', 'wire.yaml'])
+    wire_yaml = PathJoinSubstitution(
+        [FindPackageShare('robot'), 'config', LaunchConfiguration('wire')])
 
 
     def spawner(name, *extra):
@@ -97,6 +101,7 @@ def generate_launch_description():
 
     return LaunchDescription([
         world_arg,
+        wire_arg,
         resource_path,
         gazebo,
         robot_state_publisher,

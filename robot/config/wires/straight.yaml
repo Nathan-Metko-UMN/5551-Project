@@ -1,0 +1,16 @@
+# Straight, gently rising line. Baseline: no curvature, so tracking error here is
+# pure lag / tuning. The base can end up right under it (tests the keep-out tie-break).
+/**:
+  ros__parameters:
+    wire:
+      points: [0.30, -0.60, 0.30,
+               0.60, -0.20, 0.37,
+               0.90,  0.20, 0.43,
+               1.20,  0.60, 0.50]
+      degree: 3
+      num_ctrl: 0
+      smoothing: 0.0
+      param_exponent: 0.5
+      pin_ends: true
+      samples: 2000
+      radius: 0.005

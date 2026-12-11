@@ -1,0 +1,18 @@
+# Arch from low to high and back down. With wire_keepout.radius 0.6 the top of the
+# arch (above 0.6 m) leaves no footprint, so the base may pass under it; also tests
+# reach near the top of the workspace.
+/**:
+  ros__parameters:
+    wire:
+      points: [0.30, -0.50, 0.25,
+               0.65, -0.35, 0.55,
+               0.90,  0.00, 0.85,
+               0.65,  0.35, 0.55,
+               0.30,  0.50, 0.25]
+      degree: 3
+      num_ctrl: 0
+      smoothing: 0.0
+      param_exponent: 0.5
+      pin_ends: true
+      samples: 2000
+      radius: 0.005

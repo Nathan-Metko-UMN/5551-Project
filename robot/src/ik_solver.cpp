@@ -143,9 +143,11 @@ bool IkSolver::init(const KDL::Chain &chain, std::string &error)
     dq0_.resize(n);
     w_eff_.resize(n);
     qsat_.resize(n);
+    qdot_prev_ = Eigen::VectorXd::Zero(n);
 
     // Unlimited until init(urdf, ...) fills in real values.
     joint_limits_.assign(n, JointLimits{});
+    extra_grad_ = Eigen::VectorXd::Zero(n);
 
     return setSettings(IkSettings{}, error);
 }
@@ -167,6 +169,11 @@ bool IkSolver::setSettings(const IkSettings &settings, std::string &error)
     if ((s.joint_weights.array() <= 0.0).any())
     {
         error = "joint_weights must all be positive";
+        return false;
+    }
+    if (!(s.velocity_memory >= 0.0 && s.velocity_memory < 1.0))
+    {
+        error = "velocity_memory must be in [0, 1)";
         return false;
     }
     settings_ = s;
@@ -200,13 +207,45 @@ bool IkSolver::velocityIk(
     Jt_.noalias() = S * J_.data;
 
     // 3. Joint limits (SNS-style): solve, clamp every joint whose velocity is outside
-    //    [minVelo, maxVelo] to that bound, take its contribution out of the task, and
-    //    re-solve the rest with the remaining joints. qdot = 0 is always inside the bounds.
+    //    its box to that bound, take its contribution out of the task, and re-solve the
+    //    rest with the remaining joints. The box is [minVelo, maxVelo] (position, velocity,
+    //    braking) intersected with what acel_max allows this tick: last command +- a*dt.
     // A zero period (can happen on the first tick) would give 0/0 in the bounds.
     if (!(dt > 0.0)) dt = 1e-3;
+    if (qdot_prev_.size() != static_cast<Eigen::Index>(n)) qdot_prev_ = Eigen::VectorXd::Zero(n);
+
+    // Allowed final command for joint i this tick.
+    auto box = [&](unsigned int i, double &lo, double &hi)
+    {
+        const JointLimits &lim = joint_limits_[i];
+        double vlo = lim.minVelo(q(i), dt);
+        double vhi = lim.maxVelo(q(i), dt);
+        if (vlo > vhi) vlo = vhi;  // joint is already outside its range
+        const double step = lim.acel_max * dt;
+        const double alo = qdot_prev_(i) - step, ahi = qdot_prev_(i) + step;
+        lo = std::max(vlo, alo);
+        hi = std::min(vhi, ahi);
+        if (lo > hi)  // last command is outside the velocity box: get back as fast as allowed
+            lo = hi = (ahi < vlo) ? ahi : alo;
+    };
 
     w_eff_ = w_inv_;  // every joint free to start
     qsat_.setZero();  // velocities of the clamped joints
+
+    // Counter-rotation (see setCounterRotation): the driven joint is left out of the IK
+    // and only does the spin; the counter joint's IK part gets bounds shifted by the spin.
+    double spin = 0.0;
+    const bool spinning = spin_rate_ != 0.0;
+    if (spinning)
+    {
+        double lo, hi;
+        box(spin_driven_, lo, hi);
+        spin = std::clamp(spin_rate_, lo, hi);
+        w_eff_(spin_driven_) = 0.0;  // qsat_ stays 0: the IK part of the driven joint is 0
+    }
+
+    spin_now_ = spin;
+
     for (unsigned int pass = 0; pass <= n; ++pass)
     {
         // The free joints only have to produce what the clamped ones don't
@@ -218,9 +257,14 @@ bool IkSolver::velocityIk(
         for (unsigned int i = 0; i < n; ++i)
         {
             if (w_eff_(i) == 0.0) continue;
-            double lo = joint_limits_[i].minVelo(q(i), dt);
-            double hi = joint_limits_[i].maxVelo(q(i), dt);
-            if (lo > hi) lo = hi;  // joint is already outside its range
+            double lo, hi;
+            box(i, lo, hi);
+            if (spinning && i == spin_counter_)
+            {
+                // final command = IK part - spin must stay in [lo, hi]
+                lo += spin;
+                hi += spin;
+            }
             if (qdot(i) < lo || qdot(i) > hi)
             {
                 qsat_(i) = std::clamp(qdot(i), lo, hi);
@@ -230,9 +274,14 @@ bool IkSolver::velocityIk(
         }
         if (!clamped_new) break;
     }
-    qdot(2) -= 5;
-    qdot(3) += 5;
-    return qdot.data.allFinite();
+    if (spinning)
+    {
+        qdot(spin_driven_) = spin;
+        qdot(spin_counter_) -= spin;
+    }
+    if (!qdot.data.allFinite()) return false;
+    qdot_prev_ = qdot.data;  // same size: no allocation
+    return true;
 }
 
 // Steps 4-6 of velocityIk() with the current effective inverse weights w_eff_.
@@ -285,17 +334,69 @@ void IkSolver::solveWeighted(
 
     // 6. Secondary task in the null space: dq0 - J#(J dq0), with J# = W^-1 J^T A^+.
     //    Moving along this doesn't change the tip (to first order). Locked joints
-    //    have w_eff_ = 0, so the rest-posture pull leaves them alone too.
-    if (settings_.null_space_gain > 0.0)
+    //    have w_eff_ = 0, so the secondary terms leave them alone too.
+    //    dq0 = -W^-1 (k M (q - rest) + extra_grad), i.e. gradient descent on
+    //    the rest-posture cost plus any caller-supplied cost (e.g. wire keep-out).
+    const bool has_extra = !extra_grad_.isZero(0.0);
+    const bool has_memory = settings_.velocity_memory > 0.0;
+    if (settings_.null_space_gain > 0.0 || has_extra || has_memory)
     {
         dq0_ = -settings_.null_space_gain *
                w_eff_.cwiseProduct(settings_.null_space_mask)
                    .cwiseProduct(q.data - settings_.rest_posture);  // -k M W^-1 grad(H)
+        if (has_extra) dq0_.noalias() -= w_eff_.cwiseProduct(extra_grad_);
+        if (has_memory)
+        {
+            // Prefer each free joint's previous velocity: qdot = r + J#(v - J r) with
+            // r = memory * qdot_prev, i.e. the smallest weighted change that does the task.
+            for (Eigen::Index i = 0; i < dq0_.size(); ++i)
+            {
+                if (w_eff_(i) == 0.0) continue;  // locked or driven: not the IK's to choose
+                double r = qdot_prev_(i);
+                // The counter joint's command also holds -spin; its IK part is what we keep.
+                if (spin_rate_ != 0.0 && static_cast<unsigned int>(i) == spin_counter_)
+                    r += spin_now_;
+                dq0_(i) += settings_.velocity_memory * r;
+            }
+        }
         const Eigen::Matrix<double, 6, 1> Jdq0 = Jt_ * dq0_;
         const Eigen::Matrix<double, 6, 1> z = V * pinv.asDiagonal() * V.transpose() * Jdq0;
         qdot.data.noalias() += dq0_;
         qdot.data.noalias() -= WinvJt_ * z;
     }
+}
+
+bool IkSolver::setAccelLimits(const Eigen::VectorXd &accel)
+{
+    if (accel.size() != static_cast<Eigen::Index>(joint_limits_.size())) return false;
+    for (size_t i = 0; i < joint_limits_.size(); ++i)
+    {
+        const double a = accel(static_cast<Eigen::Index>(i));
+        if (a > 0.0) joint_limits_[i].acel_max = a;
+    }
+    return true;
+}
+
+void IkSolver::resetVelocity()
+{
+    qdot_prev_ = Eigen::VectorXd::Zero(chain_.getNrOfJoints());
+}
+
+bool IkSolver::setCounterRotation(unsigned int driven, unsigned int counter, double rate)
+{
+    const unsigned int n = chain_.getNrOfJoints();
+    if (driven >= n || counter >= n || driven == counter) return false;
+    spin_driven_ = driven;
+    spin_counter_ = counter;
+    spin_rate_ = rate;
+    return true;
+}
+
+bool IkSolver::setSecondaryGradient(const Eigen::VectorXd &grad)
+{
+    if (grad.size() != extra_grad_.size()) return false;
+    extra_grad_ = grad;  // same size: no allocation
+    return true;
 }
 
 bool IkSolver::fk(const KDL::JntArray &q, KDL::Frame &pose) const

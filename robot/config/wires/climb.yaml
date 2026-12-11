@@ -1,0 +1,20 @@
+# Low run, then a near-vertical climb, then a high run. Vertical tangent: the ring
+# axis points straight up (wire frame 'up' degenerates) and the footprint collapses
+# to a point. Also checks the shoulder lifting against gravity.
+/**:
+  ros__parameters:
+    wire:
+      points: [0.50, -0.40, 0.20,
+               0.85, -0.20, 0.20,
+               1.00,  0.00, 0.25,
+               1.00,  0.00, 0.50,
+               1.00,  0.02, 0.72,
+               0.95,  0.25, 0.80,
+               0.70,  0.45, 0.80]
+      degree: 3
+      num_ctrl: 0
+      smoothing: 0.0
+      param_exponent: 0.5
+      pin_ends: true
+      samples: 2000
+      radius: 0.005

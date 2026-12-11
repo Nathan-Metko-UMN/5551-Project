@@ -101,6 +101,30 @@ protected:
     double a_max_ = 0.2;  // m/s^2
     double K = 1;
 
+    // ---- Wire keep-out field for the chassis ----
+    // A sphere of radius keepout_radius_ sits on every wire sample. Where a sphere
+    // reaches the chassis point (base center at height keepout_ground_z_), it adds
+    // 0.5 * gain * (radius - distance)^2 * ds to the cost. The cost is summed over the
+    // whole wire and reduced in the IK null space by moving base_x / base_y.
+    std::vector<Eigen::Vector3d> wire_pts_;  // wire samples, ~1 cm apart
+    double wire_ds_ = 0.01;                  // m of wire per sample (weights each sphere)
+    double keepout_radius_ = 0.6;            // m, sphere radius around each wire point
+    double keepout_gain_ = 10.0;             // stiffness per meter of wire inside the radius
+    double keepout_ground_z_ = 0.0;          // m, height of the chassis point tested
+    double keepout_cost_ = 0.0;              // last total cost (for logging)
+    double keepout_dmin_ = 0.0;              // last distance to the nearest wire point
+    Eigen::VectorXd field_grad_;             // joint-space gradient handed to the IK
+
+    // ---- Chassis spin under a still arm ----
+    // base_theta turns at base_spin_rate_ while yaw turns back by the same amount
+    // (IkSolver::setCounterRotation). Ramped at base_spin_accel_ so yaw can keep up.
+    double base_spin_rate_ = 0.0;   // rad/s target, 0 = off
+    double base_spin_accel_ = 1.0;  // rad/s^2 ramp
+    double base_spin_ = 0.0;        // current (ramped) rate
+
+    /** Sum the sphere penalties at chassis point (x, y); returns the cost, xy gradient out. */
+    double keepoutField(double x, double y, Eigen::Vector2d &grad_xy);
+
     KDL::Frame toKdl(const Eigen::Isometry3d &T)
     {
         const Eigen::Matrix3d &R = T.linear();

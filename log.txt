@@ -1,308 +1,461 @@
-
-[gazebo-1] [INFO] [1796587846.152518961] [robot_controller]: [DBG] q    = [x +0.077 y +0.713 bth -0.009 | yaw -0.294 sh -1.362 el +1.549 ft -1.030 wp +0.333 wy +0.323]
-[gazebo-1] [INFO] [1796587846.152524013] [robot_controller]: [DBG] qcmd = [x +0.094 y +0.736 bth -0.008 | yaw -0.281 sh -1.386 el +1.425 ft -0.987 wp +0.485 wy +0.415]
-[gazebo-1] [INFO] [1796587846.232473945] [robot_controller]: Position error (rot): x:0.34, y:-0.46, z:-0.03, (pose): x:0.01, y:-0.04, z:0.02
-[gazebo-1] [INFO] [1796587846.412785447] [robot_controller]: [DBG] dir=+1 s=1.530/2.578 v=0.300 | goal=(0.779 0.413 0.576) fk=(0.763 0.452 0.558) |perr|=0.0458 |rerr|=0.4770 | zdot=+0.888 spin=+101.5deg | ee_link=(0.593 0.595 0.607) | |qcmd-q|=0.2231 |qdot|=1.079
-[gazebo-1] [INFO] [1796587846.412852581] [robot_controller]: [DBG] q    = [x +0.101 y +0.739 bth -0.008 | yaw -0.278 sh -1.384 el +1.372 ft -0.978 wp +0.535 wy +0.419]
-[gazebo-1] [INFO] [1796587846.412857995] [robot_controller]: [DBG] qcmd = [x +0.122 y +0.757 bth -0.008 | yaw -0.268 sh -1.391 el +1.223 ft -0.943 wp +0.686 wy +0.472]
-[gazebo-1] [INFO] [1796587846.672498451] [robot_controller]: [DBG] dir=+1 s=1.608/2.578 v=0.300 | goal=(0.788 0.429 0.651) fk=(0.769 0.460 0.634) |perr|=0.0403 |rerr|=0.4297 | zdot=+0.909 spin=+60.7deg | ee_link=(0.614 0.623 0.667) | |qcmd-q|=0.1924 |qdot|=0.854
-[gazebo-1] [INFO] [1796587846.672560891] [robot_controller]: [DBG] q    = [x +0.127 y +0.760 bth -0.008 | yaw -0.266 sh -1.384 el +1.170 ft -0.946 wp +0.708 wy +0.465]
-[gazebo-1] [INFO] [1796587846.672566121] [robot_controller]: [DBG] qcmd = [x +0.145 y +0.774 bth -0.008 | yaw -0.258 sh -1.376 el +1.011 ft -0.935 wp +0.812 wy +0.483]
-[gazebo-1] [INFO] [1796587846.732488572] [robot_controller]: Position error (rot): x:-0.22, y:-0.37, z:0.18, (pose): x:0.02, y:-0.03, z:0.02
-[gazebo-1] [INFO] [1796587846.932507746] [robot_controller]: [DBG] dir=+1 s=1.686/2.578 v=0.300 | goal=(0.791 0.468 0.719) fk=(0.771 0.481 0.707) |perr|=0.0270 |rerr|=0.6395 | zdot=+0.802 spin=+50.8deg | ee_link=(0.622 0.653 0.716) | |qcmd-q|=0.1505 |qdot|=0.760
-[gazebo-1] [INFO] [1796587846.932585201] [robot_controller]: [DBG] q    = [x +0.143 y +0.781 bth -0.008 | yaw -0.254 sh -1.363 el +0.970 ft -0.951 wp +0.793 wy +0.471]
-[gazebo-1] [INFO] [1796587846.932590954] [robot_controller]: [DBG] qcmd = [x +0.147 y +0.801 bth -0.007 | yaw -0.242 sh -1.337 el +0.827 ft -0.973 wp +0.810 wy +0.459]
-[gazebo-1] [INFO] [1796587847.192497857] [robot_controller]: [DBG] dir=+1 s=1.764/2.578 v=0.300 | goal=(0.790 0.527 0.769) fk=(0.770 0.525 0.768) |perr|=0.0204 |rerr|=0.8021 | zdot=+0.695 spin=+58.0deg | ee_link=(0.618 0.692 0.746) | |qcmd-q|=0.1501 |qdot|=0.844
-[gazebo-1] [INFO] [1796587847.192544795] [robot_controller]: [DBG] q    = [x +0.138 y +0.810 bth -0.007 | yaw -0.234 sh -1.318 el +0.803 ft -0.994 wp +0.767 wy +0.434]
-[gazebo-1] [INFO] [1796587847.192549849] [robot_controller]: [DBG] qcmd = [x +0.125 y +0.836 bth -0.006 | yaw -0.214 sh -1.276 el +0.692 ft -1.036 wp +0.711 wy +0.386]
-[gazebo-1] [INFO] [1796587847.232650167] [robot_controller]: Position error (rot): x:-0.77, y:-0.13, z:0.25, (pose): x:0.02, y:0.00, z:-0.00
-[gazebo-1] [INFO] [1796587847.452506722] [robot_controller]: [DBG] dir=+1 s=1.842/2.578 v=0.300 | goal=(0.793 0.599 0.798) fk=(0.770 0.589 0.809) |perr|=0.0271 |rerr|=0.8628 | zdot=+0.650 spin=+67.2deg | ee_link=(0.610 0.741 0.756) | |qcmd-q|=0.1615 |qdot|=0.851
-[gazebo-1] [INFO] [1796587847.452566862] [robot_controller]: [DBG] q    = [x +0.117 y +0.845 bth -0.006 | yaw -0.203 sh -1.258 el +0.680 ft -1.054 wp +0.674 wy +0.349]
-[gazebo-1] [INFO] [1796587847.452571994] [robot_controller]: [DBG] qcmd = [x +0.098 y +0.874 bth -0.005 | yaw -0.175 sh -1.208 el +0.604 ft -1.103 wp +0.593 wy +0.266]
-[gazebo-1] [INFO] [1796587847.712504421] [robot_controller]: [DBG] dir=+1 s=1.920/2.578 v=0.300 | goal=(0.807 0.675 0.806) fk=(0.779 0.666 0.828) |perr|=0.0360 |rerr|=0.8938 | zdot=+0.626 spin=+73.4deg | ee_link=(0.609 0.796 0.753) | |qcmd-q|=0.1618 |qdot|=0.813
-[gazebo-1] [INFO] [1796587847.712568605] [robot_controller]: [DBG] q    = [x +0.094 y +0.883 bth -0.005 | yaw -0.163 sh -1.193 el +0.600 ft -1.118 wp +0.572 wy +0.224]
-[gazebo-1] [INFO] [1796587847.712573912] [robot_controller]: [DBG] qcmd = [x +0.080 y +0.913 bth -0.004 | yaw -0.131 sh -1.143 el +0.554 ft -1.168 wp +0.502 wy +0.113]
-[gazebo-1] [INFO] [1796587847.732474458] [robot_controller]: Position error (rot): x:-0.86, y:0.27, z:0.05, (pose): x:0.03, y:0.01, z:-0.02
-[gazebo-1] [INFO] [1796587847.972553932] [robot_controller]: [DBG] dir=+1 s=1.998/2.578 v=0.300 | goal=(0.838 0.745 0.793) fk=(0.803 0.744 0.822) |perr|=0.0453 |rerr|=0.9548 | zdot=+0.578 spin=+72.6deg | ee_link=(0.623 0.855 0.739) | |qcmd-q|=0.1577 |qdot|=0.803
-[gazebo-1] [INFO] [1796587847.972605447] [robot_controller]: [DBG] q    = [x +0.083 y +0.922 bth -0.004 | yaw -0.121 sh -1.128 el +0.555 ft -1.184 wp +0.503 wy +0.068]
-[gazebo-1] [INFO] [1796587847.972610672] [robot_controller]: [DBG] qcmd = [x +0.082 y +0.954 bth -0.003 | yaw -0.090 sh -1.079 el +0.534 ft -1.237 wp +0.473 wy -0.060]
-[gazebo-1] [INFO] [1796587848.232495639] [robot_controller]: [DBG] dir=+1 s=2.076/2.578 v=0.300 | goal=(0.887 0.797 0.763) fk=(0.847 0.810 0.796) |perr|=0.0535 |rerr|=1.0064 | zdot=+0.535 spin=+64.4deg | ee_link=(0.661 0.914 0.718) | |qcmd-q|=0.1566 |qdot|=0.833
-[gazebo-1] [INFO] [1796587848.232544574] [robot_controller]: [DBG] q    = [x +0.093 y +0.964 bth -0.003 | yaw -0.085 sh -1.066 el +0.539 ft -1.255 wp +0.498 wy -0.100]
-[gazebo-1] [INFO] [1796587848.232549820] [robot_controller]: [DBG] qcmd = [x +0.110 y +0.998 bth -0.002 | yaw -0.063 sh -1.018 el +0.534 ft -1.313 wp +0.527 wy -0.227]
-[gazebo-1] [INFO] [1796587848.232557399] [robot_controller]: Position error (rot): x:-0.71, y:0.55, z:-0.46, (pose): x:0.04, y:-0.01, z:-0.03
-[gazebo-1] [INFO] [1796587848.492498951] [robot_controller]: [DBG] dir=+1 s=2.154/2.578 v=0.300 | goal=(0.946 0.828 0.723) fk=(0.905 0.853 0.755) |perr|=0.0583 |rerr|=0.9783 | zdot=+0.558 spin=+57.2deg | ee_link=(0.721 0.970 0.692) | |qcmd-q|=0.1634 |qdot|=0.879
-[gazebo-1] [INFO] [1796587848.492547564] [robot_controller]: [DBG] q    = [x +0.126 y +1.010 bth -0.002 | yaw -0.065 sh -1.005 el +0.539 ft -1.334 wp +0.573 wy -0.252]
-[gazebo-1] [INFO] [1796587848.492552792] [robot_controller]: [DBG] qcmd = [x +0.162 y +1.047 bth -0.002 | yaw -0.056 sh -0.959 el +0.543 ft -1.399 wp +0.662 wy -0.351]
-[gazebo-1] [INFO] [1796587848.732580480] [robot_controller]: Position error (rot): x:-0.45, y:0.46, z:-0.61, (pose): x:0.04, y:-0.03, z:-0.03
-[gazebo-1] [INFO] [1796587848.752839846] [robot_controller]: [DBG] dir=+1 s=2.232/2.578 v=0.300 | goal=(1.010 0.841 0.681) fk=(0.971 0.875 0.709) |perr|=0.0591 |rerr|=0.8762 | zdot=+0.640 spin=+56.5deg | ee_link=(0.801 1.019 0.663) | |qcmd-q|=0.1694 |qdot|=0.888
-[gazebo-1] [INFO] [1796587848.752897847] [robot_controller]: [DBG] q    = [x +0.182 y +1.057 bth -0.002 | yaw -0.060 sh -0.947 el +0.549 ft -1.421 wp +0.713 wy -0.354]
-[gazebo-1] [INFO] [1796587848.752903200] [robot_controller]: [DBG] qcmd = [x +0.232 y +1.092 bth -0.002 | yaw -0.061 sh -0.904 el +0.563 ft -1.489 wp +0.837 wy -0.408]
-[gazebo-1] [INFO] [1796587849.012502147] [robot_controller]: [DBG] dir=+1 s=2.310/2.578 v=0.300 | goal=(1.075 0.843 0.638) fk=(1.038 0.881 0.663) |perr|=0.0587 |rerr|=0.7446 | zdot=+0.735 spin=+60.3deg | ee_link=(0.896 1.055 0.630) | |qcmd-q|=0.1690 |qdot|=0.844
-[gazebo-1] [INFO] [1796587849.012560495] [robot_controller]: [DBG] q    = [x +0.255 y +1.098 bth -0.002 | yaw -0.065 sh -0.896 el +0.576 ft -1.507 wp +0.883 wy -0.400]
-[gazebo-1] [INFO] [1796587849.012565819] [robot_controller]: [DBG] qcmd = [x +0.317 y +1.124 bth -0.002 | yaw -0.072 sh -0.860 el +0.605 ft -1.567 wp +1.017 wy -0.415]
-[gazebo-1] [INFO] [1796587849.232455127] [robot_controller]: Position error (rot): x:-0.25, y:0.33, z:-0.47, (pose): x:0.04, y:-0.04, z:-0.02
-[gazebo-1] [INFO] [1796587849.272487680] [robot_controller]: [DBG] dir=+1 s=2.387/2.578 v=0.280 | goal=(1.140 0.837 0.597) fk=(1.106 0.877 0.619) |perr|=0.0565 |rerr|=0.6109 | zdot=+0.819 spin=+65.6deg | ee_link=(0.998 1.075 0.596) | |qcmd-q|=0.1608 |qdot|=0.770
-[gazebo-1] [INFO] [1796587849.272548305] [robot_controller]: [DBG] q    = [x +0.340 y +1.126 bth -0.002 | yaw -0.076 sh -0.855 el +0.625 ft -1.576 wp +1.055 wy -0.403]
-[gazebo-1] [INFO] [1796587849.272553638] [robot_controller]: [DBG] qcmd = [x +0.409 y +1.142 bth -0.003 | yaw -0.086 sh -0.830 el +0.673 ft -1.619 wp +1.181 wy -0.394]
-[gazebo-1] [INFO] [1796587849.532525181] [robot_controller]: [DBG] dir=+1 s=2.452/2.578 v=0.228 | goal=(1.195 0.827 0.563) fk=(1.171 0.865 0.580) |perr|=0.0476 |rerr|=0.4842 | zdot=+0.885 spin=+70.8deg | ee_link=(1.096 1.079 0.563) | |qcmd-q|=0.1450 |qdot|=0.684
-[gazebo-1] [INFO] [1796587849.532582105] [robot_controller]: [DBG] q    = [x +0.429 y +1.141 bth -0.003 | yaw -0.091 sh -0.832 el +0.697 ft -1.618 wp +1.208 wy -0.385]
-[gazebo-1] [INFO] [1796587849.532587040] [robot_controller]: [DBG] qcmd = [x +0.495 y +1.148 bth -0.003 | yaw -0.103 sh -0.824 el +0.759 ft -1.639 wp +1.316 wy -0.367]
-[gazebo-1] [INFO] [1796587849.732984478] [robot_controller]: Position error (rot): x:-0.13, y:0.22, z:-0.30, (pose): x:0.02, y:-0.03, z:-0.01
-[gazebo-1] [INFO] [1796587849.792726709] [robot_controller]: [DBG] dir=+1 s=2.504/2.578 v=0.175 | goal=(1.239 0.817 0.537) fk=(1.225 0.850 0.547) |perr|=0.0369 |rerr|=0.3737 | zdot=+0.931 spin=+75.3deg | ee_link=(1.181 1.072 0.537) | |qcmd-q|=0.1298 |qdot|=0.608
-[gazebo-1] [INFO] [1796587849.792780487] [robot_controller]: [DBG] q    = [x +0.512 y +1.147 bth -0.003 | yaw -0.107 sh -0.831 el +0.784 ft -1.632 wp +1.337 wy -0.360]
-[gazebo-1] [INFO] [1796587849.792785754] [robot_controller]: [DBG] qcmd = [x +0.573 y +1.148 bth -0.004 | yaw -0.121 sh -0.837 el +0.854 ft -1.632 wp +1.425 wy -0.340]
-[gazebo-1] [INFO] [1796587850.052510839] [robot_controller]: [DBG] dir=+1 s=2.543/2.578 v=0.123 | goal=(1.271 0.809 0.517) fk=(1.267 0.835 0.522) |perr|=0.0272 |rerr|=0.2819 | zdot=+0.961 spin=+79.4deg | ee_link=(1.249 1.061 0.518) | |qcmd-q|=0.1159 |qdot|=0.535
-[gazebo-1] [INFO] [1796587850.052559318] [robot_controller]: [DBG] q    = [x +0.586 y +1.147 bth -0.004 | yaw -0.124 sh -0.847 el +0.876 ft -1.623 wp +1.439 wy -0.335]
-[gazebo-1] [INFO] [1796587850.052564253] [robot_controller]: [DBG] qcmd = [x +0.637 y +1.146 bth -0.004 | yaw -0.137 sh -0.866 el +0.947 ft -1.609 wp +1.508 wy -0.317]
-[gazebo-1] [INFO] [1796587850.232531586] [robot_controller]: Position error (rot): x:-0.06, y:0.14, z:-0.17, (pose): x:-0.00, y:-0.02, z:-0.00
-[gazebo-1] [INFO] [1796587850.313821051] [robot_controller]: [DBG] dir=+1 s=2.567/2.578 v=0.069 | goal=(1.291 0.803 0.505) fk=(1.296 0.823 0.505) |perr|=0.0205 |rerr|=0.2077 | zdot=+0.979 spin=+83.0deg | ee_link=(1.300 1.050 0.507) | |qcmd-q|=0.1017 |qdot|=0.464
-[gazebo-1] [INFO] [1796587850.313879980] [robot_controller]: [DBG] q    = [x +0.646 y +1.145 bth -0.004 | yaw -0.140 sh -0.878 el +0.966 ft -1.599 wp +1.518 wy -0.315]
-[gazebo-1] [INFO] [1796587850.313885196] [robot_controller]: [DBG] qcmd = [x +0.687 y +1.142 bth -0.005 | yaw -0.151 sh -0.906 el +1.032 ft -1.576 wp +1.569 wy -0.302]
-[gazebo-1] [INFO] [1796587850.573722911] [robot_controller]: [DBG] dir=+1 s=2.578/2.578 v=0.014 | goal=(1.300 0.800 0.500) fk=(1.311 0.814 0.495) |perr|=0.0187 |rerr|=0.1490 | zdot=+0.989 spin=+86.3deg | ee_link=(1.333 1.040 0.503) | |qcmd-q|=0.0876 |qdot|=0.400
-[gazebo-1] [INFO] [1796587850.573785974] [robot_controller]: [DBG] q    = [x +0.692 y +1.142 bth -0.005 | yaw -0.154 sh -0.919 el +1.047 ft -1.567 wp +1.576 wy -0.303]
-[gazebo-1] [INFO] [1796587850.573791371] [robot_controller]: [DBG] qcmd = [x +0.721 y +1.140 bth -0.005 | yaw -0.163 sh -0.955 el +1.105 ft -1.541 wp +1.613 wy -0.298]
-[gazebo-1] [INFO] [1796587850.613340012] [robot_controller]: [DBG] TURNAROUND at s=2.578, now dir=-1
-[gazebo-1] [INFO] [1796587850.733647155] [robot_controller]: Position error (rot): x:-0.02, y:0.08, z:-0.08, (pose): x:-0.02, y:-0.01, z:0.01
-[gazebo-1] [INFO] [1796587850.833655311] [robot_controller]: [DBG] dir=-1 s=2.573/2.578 v=0.044 | goal=(1.296 0.801 0.503) fk=(1.313 0.810 0.493) |perr|=0.0218 |rerr|=0.1027 | zdot=+0.995 spin=+89.4deg | ee_link=(1.348 1.034 0.508) | |qcmd-q|=0.0761 |qdot|=0.353
-[gazebo-1] [INFO] [1796587850.833708389] [robot_controller]: [DBG] q    = [x +0.722 y +1.141 bth -0.005 | yaw -0.164 sh -0.970 el +1.117 ft -1.534 wp +1.617 wy -0.304]
-[gazebo-1] [INFO] [1796587850.833713535] [robot_controller]: [DBG] qcmd = [x +0.739 y +1.140 bth -0.005 | yaw -0.171 sh -1.013 el +1.165 ft -1.510 wp +1.644 wy -0.311]
-[gazebo-1] [INFO] [1796587851.093636145] [robot_controller]: [DBG] dir=-1 s=2.554/2.578 v=0.096 | goal=(1.280 0.806 0.512) fk=(1.302 0.810 0.499) |perr|=0.0259 |rerr|=0.0675 | zdot=+0.998 spin=+92.0deg | ee_link=(1.346 1.032 0.519) | |qcmd-q|=0.0679 |qdot|=0.331
-[gazebo-1] [INFO] [1796587851.093689305] [robot_controller]: [DBG] q    = [x +0.737 y +1.141 bth -0.005 | yaw -0.172 sh -1.029 el +1.173 ft -1.506 wp +1.647 wy -0.321]
-[gazebo-1] [INFO] [1796587851.093694503] [robot_controller]: [DBG] qcmd = [x +0.742 y +1.142 bth -0.005 | yaw -0.177 sh -1.075 el +1.208 ft -1.488 wp +1.666 wy -0.342]
-[gazebo-1] [INFO] [1796587851.233640714] [robot_controller]: Position error (rot): x:0.00, y:0.05, z:-0.02, (pose): x:-0.02, y:-0.00, z:0.01
-[gazebo-1] [INFO] [1796587851.353734450] [robot_controller]: [DBG] dir=-1 s=2.522/2.578 v=0.148 | goal=(1.253 0.814 0.528) fk=(1.278 0.814 0.512) |perr|=0.0297 |rerr|=0.0454 | zdot=+0.999 spin=+94.2deg | ee_link=(1.327 1.035 0.536) | |qcmd-q|=0.0665 |qdot|=0.358
-[gazebo-1] [INFO] [1796587851.353787470] [robot_controller]: [DBG] q    = [x +0.736 y +1.143 bth -0.005 | yaw -0.176 sh -1.091 el +1.210 ft -1.488 wp +1.668 wy -0.357]
-[gazebo-1] [INFO] [1796587851.353792643] [robot_controller]: [DBG] qcmd = [x +0.729 y +1.146 bth -0.005 | yaw -0.178 sh -1.139 el +1.231 ft -1.480 wp +1.680 wy -0.394]
-[gazebo-1] [INFO] [1796587851.613855746] [robot_controller]: [DBG] dir=-1 s=2.476/2.578 v=0.200 | goal=(1.215 0.823 0.551) fk=(1.242 0.822 0.533) |perr|=0.0324 |rerr|=0.0479 | zdot=+0.999 spin=+95.9deg | ee_link=(1.293 1.042 0.559) | |qcmd-q|=0.0749 |qdot|=0.435
-[gazebo-1] [INFO] [1796587851.613926659] [robot_controller]: [DBG] q    = [x +0.719 y +1.148 bth -0.005 | yaw -0.177 sh -1.154 el +1.227 ft -1.484 wp +1.680 wy -0.415]
-[gazebo-1] [INFO] [1796587851.613931962] [robot_controller]: [DBG] qcmd = [x +0.700 y +1.152 bth -0.005 | yaw -0.177 sh -1.202 el +1.231 ft -1.486 wp +1.686 wy -0.468]
-[gazebo-1] [INFO] [1796587851.733842492] [robot_controller]: Position error (rot): x:0.03, y:0.04, z:0.04, (pose): x:-0.03, y:0.00, z:0.02
-[gazebo-1] [INFO] [1796587851.873653515] [robot_controller]: [DBG] dir=-1 s=2.417/2.578 v=0.252 | goal=(1.165 0.833 0.582) fk=(1.193 0.832 0.562) |perr|=0.0343 |rerr|=0.0784 | zdot=+0.997 spin=+97.2deg | ee_link=(1.243 1.052 0.587) | |qcmd-q|=0.0933 |qdot|=0.552
-[gazebo-1] [INFO] [1796587851.873782619] [robot_controller]: [DBG] q    = [x +0.687 y +1.153 bth -0.005 | yaw -0.175 sh -1.216 el +1.221 ft -1.494 wp +1.682 wy -0.495]
-[gazebo-1] [INFO] [1796587851.873788788] [robot_controller]: [DBG] qcmd = [x +0.656 y +1.158 bth -0.005 | yaw -0.173 sh -1.263 el +1.206 ft -1.509 wp +1.677 wy -0.566]
-[gazebo-1] [INFO] [1796587852.133668024] [robot_controller]: [DBG] dir=-1 s=2.344/2.578 v=0.300 | goal=(1.104 0.841 0.620) fk=(1.132 0.842 0.599) |perr|=0.0349 |rerr|=0.1330 | zdot=+0.991 spin=+98.4deg | ee_link=(1.177 1.063 0.621) | |qcmd-q|=0.1183 |qdot|=0.691
-[gazebo-1] [INFO] [1796587852.133719557] [robot_controller]: [DBG] q    = [x +0.639 y +1.159 bth -0.005 | yaw -0.172 sh -1.275 el +1.189 ft -1.520 wp +1.665 wy -0.598]
-[gazebo-1] [INFO] [1796587852.133724674] [robot_controller]: [DBG] qcmd = [x +0.596 y +1.164 bth -0.005 | yaw -0.170 sh -1.319 el +1.153 ft -1.544 wp +1.642 wy -0.687]
-[gazebo-1] [INFO] [1796587852.233963485] [robot_controller]: Position error (rot): x:0.09, y:0.04, z:0.13, (pose): x:-0.03, y:-0.00, z:0.02
-[gazebo-1] [INFO] [1796587852.393668660] [robot_controller]: [DBG] dir=-1 s=2.266/2.578 v=0.300 | goal=(1.039 0.843 0.662) fk=(1.060 0.848 0.643) |perr|=0.0293 |rerr|=0.2119 | zdot=+0.978 spin=+99.2deg | ee_link=(1.094 1.072 0.657) | |qcmd-q|=0.1389 |qdot|=0.774
-[gazebo-1] [INFO] [1796587852.393731664] [robot_controller]: [DBG] q    = [x +0.577 y +1.163 bth -0.005 | yaw -0.170 sh -1.325 el +1.130 ft -1.555 wp +1.617 wy -0.718]
-[gazebo-1] [INFO] [1796587852.393737455] [robot_controller]: [DBG] qcmd = [x +0.523 y +1.165 bth -0.005 | yaw -0.168 sh -1.356 el +1.074 ft -1.584 wp +1.563 wy -0.810]
-[gazebo-1] [INFO] [1796587852.653644940] [robot_controller]: [DBG] dir=-1 s=2.188/2.578 v=0.300 | goal=(0.974 0.835 0.705) fk=(0.986 0.847 0.691) |perr|=0.0221 |rerr|=0.3227 | zdot=+0.948 spin=+99.8deg | ee_link=(1.001 1.074 0.692) | |qcmd-q|=0.1575 |qdot|=0.876
-[gazebo-1] [INFO] [1796587852.653698610] [robot_controller]: [DBG] q    = [x +0.502 y +1.162 bth -0.005 | yaw -0.169 sh -1.355 el +1.047 ft -1.589 wp +1.523 wy -0.833]
-[gazebo-1] [INFO] [1796587852.653703749] [robot_controller]: [DBG] qcmd = [x +0.440 y +1.156 bth -0.005 | yaw -0.171 sh -1.370 el +0.974 ft -1.608 wp +1.430 wy -0.913]
-[gazebo-1] [INFO] [1796587852.733623771] [robot_controller]: Position error (rot): x:0.19, y:0.06, z:0.31, (pose): x:-0.01, y:-0.01, z:0.01
-[gazebo-1] [INFO] [1796587852.913660380] [robot_controller]: [DBG] dir=-1 s=2.110/2.578 v=0.300 | goal=(0.912 0.813 0.746) fk=(0.914 0.835 0.739) |perr|=0.0233 |rerr|=0.4861 | zdot=+0.884 spin=+99.9deg | ee_link=(0.902 1.061 0.724) | |qcmd-q|=0.1801 |qdot|=1.010
-[gazebo-1] [INFO] [1796587852.913720021] [robot_controller]: [DBG] q    = [x +0.417 y +1.148 bth -0.005 | yaw -0.173 sh -1.365 el +0.946 ft -1.600 wp +1.377 wy -0.921]
-[gazebo-1] [INFO] [1796587852.913725292] [robot_controller]: [DBG] qcmd = [x +0.348 y +1.130 bth -0.005 | yaw -0.177 sh -1.365 el +0.865 ft -1.594 wp +1.242 wy -0.972]
-[gazebo-1] [INFO] [1796587853.173633891] [robot_controller]: [DBG] dir=-1 s=2.032/2.578 v=0.300 | goal=(0.857 0.770 0.781) fk=(0.849 0.806 0.784) |perr|=0.0363 |rerr|=0.7068 | zdot=+0.760 spin=+95.0deg | ee_link=(0.799 1.024 0.749) | |qcmd-q|=0.2076 |qdot|=1.189
-[gazebo-1] [INFO] [1796587853.173686203] [robot_controller]: [DBG] q    = [x +0.325 y +1.114 bth -0.005 | yaw -0.181 sh -1.357 el +0.840 ft -1.571 wp +1.181 wy -0.958]
-[gazebo-1] [INFO] [1796587853.173691245] [robot_controller]: [DBG] qcmd = [x +0.253 y +1.077 bth -0.006 | yaw -0.192 sh -1.341 el +0.759 ft -1.529 wp +1.014 wy -0.954]
-[gazebo-1] [INFO] [1796587853.233712154] [robot_controller]: Position error (rot): x:0.32, y:0.07, z:0.69, (pose): x:0.01, y:-0.04, z:-0.00
-[gazebo-1] [INFO] [1796587853.433661474] [robot_controller]: [DBG] dir=-1 s=1.954/2.578 v=0.300 | goal=(0.818 0.707 0.803) fk=(0.796 0.755 0.818) |perr|=0.0552 |rerr|=0.9144 | zdot=+0.610 spin=+76.4deg | ee_link=(0.704 0.956 0.763) | |qcmd-q|=0.2406 |qdot|=1.345
-[gazebo-1] [INFO] [1796587853.433717707] [robot_controller]: [DBG] q    = [x +0.231 y +1.055 bth -0.006 | yaw -0.201 sh -1.322 el +0.739 ft -1.499 wp +0.954 wy -0.905]
-[gazebo-1] [INFO] [1796587853.433750494] [robot_controller]: [DBG] qcmd = [x +0.162 y +1.001 bth -0.007 | yaw -0.223 sh -1.281 el +0.666 ft -1.433 wp +0.777 wy -0.821]
-[gazebo-1] [INFO] [1796587853.693777139] [robot_controller]: [DBG] dir=-1 s=1.876/2.578 v=0.300 | goal=(0.797 0.632 0.804) fk=(0.761 0.685 0.832) |perr|=0.0698 |rerr|=0.9879 | zdot=+0.550 spin=+55.9deg | ee_link=(0.634 0.858 0.761) | |qcmd-q|=0.2608 |qdot|=1.338
-[gazebo-1] [INFO] [1796587853.693841507] [robot_controller]: [DBG] q    = [x +0.146 y +0.980 bth -0.007 | yaw -0.237 sh -1.252 el +0.654 ft -1.411 wp +0.730 wy -0.756]
-[gazebo-1] [INFO] [1796587853.693846518] [robot_controller]: [DBG] qcmd = [x +0.087 y +0.920 bth -0.008 | yaw -0.272 sh -1.186 el +0.599 ft -1.344 wp +0.563 wy -0.614]
-[gazebo-1] [INFO] [1796587853.733774911] [robot_controller]: Position error (rot): x:0.32, y:-0.20, z:0.91, (pose): x:0.04, y:-0.05, z:-0.03
-[gazebo-1] [INFO] [1796587853.953748504] [robot_controller]: [DBG] dir=-1 s=1.798/2.578 v=0.300 | goal=(0.791 0.557 0.784) fk=(0.746 0.602 0.820) |perr|=0.0734 |rerr|=0.9388 | zdot=+0.591 spin=+47.2deg | ee_link=(0.591 0.748 0.740) | |qcmd-q|=0.2560 |qdot|=1.244
-[gazebo-1] [INFO] [1796587853.953814103] [robot_controller]: [DBG] q    = [x +0.077 y +0.905 bth -0.009 | yaw -0.287 sh -1.158 el +0.598 ft -1.330 wp +0.521 wy -0.560]
-[gazebo-1] [INFO] [1796587853.953819342] [robot_controller]: [DBG] qcmd = [x +0.030 y +0.850 bth -0.010 | yaw -0.327 sh -1.080 el +0.570 ft -1.274 wp +0.365 wy -0.404]
-[gazebo-1] [INFO] [1796587854.213777268] [robot_controller]: [DBG] dir=-1 s=1.720/2.578 v=0.300 | goal=(0.791 0.492 0.743) fk=(0.743 0.520 0.783) |perr|=0.0688 |rerr|=0.8705 | zdot=+0.644 spin=+47.8deg | ee_link=(0.567 0.639 0.703) | |qcmd-q|=0.2424 |qdot|=1.189
-[gazebo-1] [INFO] [1796587854.213832891] [robot_controller]: [DBG] q    = [x +0.021 y +0.838 bth -0.010 | yaw -0.340 sh -1.056 el +0.580 ft -1.263 wp +0.322 wy -0.360]
-[gazebo-1] [INFO] [1796587854.213838164] [robot_controller]: [DBG] qcmd = [x -0.016 y +0.792 bth -0.011 | yaw -0.379 sh -0.979 el +0.585 ft -1.214 wp +0.171 wy -0.209]
-[gazebo-1] [INFO] [1796587854.233688083] [robot_controller]: Position error (rot): x:0.54, y:-0.45, z:0.51, (pose): x:0.05, y:-0.03, z:-0.04
-[gazebo-1] [INFO] [1796587854.473892346] [robot_controller]: [DBG] dir=-1 s=1.642/2.578 v=0.300 | goal=(0.790 0.443 0.682) fk=(0.744 0.452 0.724) |perr|=0.0627 |rerr|=0.8845 | zdot=+0.634 spin=+59.9deg | ee_link=(0.549 0.544 0.652) | |qcmd-q|=0.2426 |qdot|=1.245
-[gazebo-1] [INFO] [1796587854.473948711] [robot_controller]: [DBG] q    = [x -0.025 y +0.785 bth -0.012 | yaw -0.387 sh -0.958 el +0.606 ft -1.201 wp +0.126 wy -0.163]
-[gazebo-1] [INFO] [1796587854.473954050] [robot_controller]: [DBG] qcmd = [x -0.058 y +0.751 bth -0.013 | yaw -0.418 sh -0.885 el +0.642 ft -1.154 wp -0.025 wy -0.009]
-[gazebo-1] [INFO] [1796587854.733977351] [robot_controller]: [DBG] dir=-1 s=1.564/2.578 v=0.300 | goal=(0.784 0.418 0.609) fk=(0.741 0.407 0.648) |perr|=0.0583 |rerr|=0.9070 | zdot=+0.616 spin=+99.4deg | ee_link=(0.531 0.471 0.589) | |qcmd-q|=0.2514 |qdot|=1.266
-[gazebo-1] [INFO] [1796587854.734058929] [robot_controller]: [DBG] q    = [x -0.066 y +0.749 bth -0.013 | yaw -0.422 sh -0.865 el +0.668 ft -1.137 wp -0.074 wy +0.043]
-[gazebo-1] [INFO] [1796587854.734070926] [robot_controller]: [DBG] qcmd = [x -0.096 y +0.728 bth -0.013 | yaw -0.445 sh -0.797 el +0.727 ft -1.083 wp -0.229 wy +0.205]
-[gazebo-1] [INFO] [1796587854.734084402] [robot_controller]: Position error (rot): x:0.88, y:-0.19, z:-0.08, (pose): x:0.04, y:0.01, z:-0.04
-[gazebo-1] [INFO] [1796587854.993912015] [robot_controller]: [DBG] dir=-1 s=1.486/2.578 v=0.300 | goal=(0.771 0.408 0.533) fk=(0.731 0.388 0.566) |perr|=0.0554 |rerr|=0.7657 | zdot=+0.721 spin=+140.3deg | ee_link=(0.512 0.424 0.519) | |qcmd-q|=0.2310 |qdot|=1.037
-[gazebo-1] [INFO] [1796587854.993963739] [robot_controller]: [DBG] q    = [x -0.101 y +0.729 bth -0.013 | yaw -0.448 sh -0.783 el +0.759 ft -1.065 wp -0.273 wy +0.241]
-[gazebo-1] [INFO] [1796587854.993969321] [robot_controller]: [DBG] qcmd = [x -0.123 y +0.718 bth -0.014 | yaw -0.465 sh -0.728 el +0.842 ft -1.010 wp -0.419 wy +0.376]
-[gazebo-1] [INFO] [1796587855.233633920] [robot_controller]: Position error (rot): x:0.50, y:0.22, z:-0.16, (pose): x:0.04, y:0.02, z:-0.03
-[gazebo-1] [INFO] [1796587855.253694450] [robot_controller]: [DBG] dir=-1 s=1.408/2.578 v=0.300 | goal=(0.754 0.401 0.457) fk=(0.717 0.382 0.485) |perr|=0.0500 |rerr|=0.5504 | zdot=+0.852 spin=+147.3deg | ee_link=(0.493 0.396 0.450) | |qcmd-q|=0.1895 |qdot|=0.847
-[gazebo-1] [INFO] [1796587855.253755539] [robot_controller]: [DBG] q    = [x -0.123 y +0.717 bth -0.014 | yaw -0.467 sh -0.724 el +0.883 ft -1.001 wp -0.447 wy +0.386]
-[gazebo-1] [INFO] [1796587855.253761000] [robot_controller]: [DBG] qcmd = [x -0.135 y +0.709 bth -0.014 | yaw -0.480 sh -0.689 el +0.991 ft -0.961 wp -0.565 wy +0.469]
-[gazebo-1] [INFO] [1796587855.513668727] [robot_controller]: [DBG] dir=-1 s=1.330/2.578 v=0.300 | goal=(0.731 0.387 0.384) fk=(0.697 0.377 0.407) |perr|=0.0418 |rerr|=0.3639 | zdot=+0.935 spin=+137.5deg | ee_link=(0.471 0.376 0.388) | |qcmd-q|=0.1606 |qdot|=0.771
-[gazebo-1] [INFO] [1796587855.513720260] [robot_controller]: [DBG] q    = [x -0.133 y +0.704 bth -0.014 | yaw -0.483 sh -0.690 el +1.036 ft -0.963 wp -0.584 wy +0.461]
-[gazebo-1] [INFO] [1796587855.513725259] [robot_controller]: [DBG] qcmd = [x -0.137 y +0.691 bth -0.015 | yaw -0.496 sh -0.673 el +1.162 ft -0.949 wp -0.675 wy +0.491]
-[gazebo-1] [INFO] [1796587855.733701740] [robot_controller]: Position error (rot): x:-0.17, y:0.33, z:-0.10, (pose): x:0.03, y:-0.00, z:-0.02
-[gazebo-1] [INFO] [1796587855.773675737] [robot_controller]: [DBG] dir=-1 s=1.252/2.578 v=0.300 | goal=(0.703 0.358 0.317) fk=(0.674 0.363 0.335) |perr|=0.0342 |rerr|=0.4092 | zdot=+0.917 spin=+125.5deg | ee_link=(0.447 0.351 0.336) | |qcmd-q|=0.1501 |qdot|=0.783
-[gazebo-1] [INFO] [1796587855.773728298] [robot_controller]: [DBG] q    = [x -0.134 y +0.681 bth -0.015 | yaw -0.501 sh -0.677 el +1.204 ft -0.963 wp -0.684 wy +0.469]
-[gazebo-1] [INFO] [1796587855.773733439] [robot_controller]: [DBG] qcmd = [x -0.130 y +0.655 bth -0.016 | yaw -0.518 sh -0.676 el +1.335 ft -0.980 wp -0.744 wy +0.448]
-[gazebo-1] [INFO] [1796587856.060128648] [robot_controller]: [DBG] dir=-1 s=1.174/2.578 v=0.300 | goal=(0.672 0.310 0.265) fk=(0.646 0.332 0.273) |perr|=0.0345 |rerr|=0.6226 | zdot=+0.812 spin=+119.1deg | ee_link=(0.421 0.310 0.300) | |qcmd-q|=0.1560 |qdot|=0.860
-[gazebo-1] [INFO] [1796587856.060182429] [robot_controller]: [DBG] q    = [x -0.126 y +0.639 bth -0.016 | yaw -0.526 sh -0.687 el +1.371 ft -1.004 wp -0.738 wy +0.416]
-[gazebo-1] [INFO] [1796587856.060187582] [robot_controller]: [DBG] qcmd = [x -0.117 y +0.600 bth -0.016 | yaw -0.549 sh -0.706 el +1.495 ft -1.052 wp -0.756 wy +0.353]
-[gazebo-1] [INFO] [1796587856.260096672] [robot_controller]: Position error (rot): x:-0.63, y:0.30, z:0.04, (pose): x:0.02, y:-0.03, z:-0.00
-[gazebo-1] [INFO] [1796587856.320173240] [robot_controller]: [DBG] dir=-1 s=1.096/2.578 v=0.300 | goal=(0.640 0.248 0.230) fk=(0.616 0.280 0.228) |perr|=0.0392 |rerr|=0.7019 | zdot=+0.764 spin=+120.5deg | ee_link=(0.398 0.252 0.283) | |qcmd-q|=0.1677 |qdot|=0.870
-[gazebo-1] [INFO] [1796587856.320234834] [robot_controller]: [DBG] q    = [x -0.113 y +0.581 bth -0.017 | yaw -0.557 sh -0.723 el +1.524 ft -1.078 wp -0.737 wy +0.319]
-[gazebo-1] [INFO] [1796587856.320240048] [robot_controller]: [DBG] qcmd = [x -0.101 y +0.532 bth -0.017 | yaw -0.582 sh -0.760 el +1.634 ft -1.142 wp -0.717 wy +0.235]
-[gazebo-1] [INFO] [1796587856.580092230] [robot_controller]: [DBG] dir=-1 s=1.018/2.578 v=0.300 | goal=(0.607 0.182 0.206) fk=(0.586 0.215 0.198) |perr|=0.0400 |rerr|=0.6736 | zdot=+0.782 spin=+124.5deg | ee_link=(0.377 0.185 0.281) | |qcmd-q|=0.1658 |qdot|=0.804
-[gazebo-1] [INFO] [1796587856.580146190] [robot_controller]: [DBG] q    = [x -0.098 y +0.516 bth -0.018 | yaw -0.590 sh -0.777 el +1.656 ft -1.162 wp -0.695 wy +0.207]
-[gazebo-1] [INFO] [1796587856.580151534] [robot_controller]: [DBG] qcmd = [x -0.086 y +0.464 bth -0.019 | yaw -0.617 sh -0.824 el +1.747 ft -1.226 wp -0.651 wy +0.120]
-[gazebo-1] [INFO] [1796587856.760083821] [robot_controller]: Position error (rot): x:-0.57, y:0.26, z:0.08, (pose): x:0.02, y:-0.03, z:0.01
-[gazebo-1] [INFO] [1796587856.840111913] [robot_controller]: [DBG] dir=-1 s=0.940/2.578 v=0.300 | goal=(0.575 0.113 0.190) fk=(0.556 0.142 0.179) |perr|=0.0367 |rerr|=0.6016 | zdot=+0.824 spin=+128.6deg | ee_link=(0.358 0.117 0.286) | |qcmd-q|=0.1527 |qdot|=0.708
-[gazebo-1] [INFO] [1796587856.840196749] [robot_controller]: [DBG] q    = [x -0.084 y +0.450 bth -0.019 | yaw -0.626 sh -0.839 el +1.762 ft -1.240 wp -0.631 wy +0.097]
-[gazebo-1] [INFO] [1796587856.840203164] [robot_controller]: [DBG] qcmd = [x -0.075 y +0.400 bth -0.020 | yaw -0.654 sh -0.886 el +1.835 ft -1.295 wp -0.578 wy +0.016]
-[gazebo-1] [INFO] [1796587857.100345035] [robot_controller]: [DBG] dir=-1 s=0.862/2.578 v=0.300 | goal=(0.540 0.043 0.181) fk=(0.526 0.068 0.168) |perr|=0.0315 |rerr|=0.5218 | zdot=+0.867 spin=+132.0deg | ee_link=(0.338 0.052 0.295) | |qcmd-q|=0.1347 |qdot|=0.610
-[gazebo-1] [INFO] [1796587857.100405807] [robot_controller]: [DBG] q    = [x -0.075 y +0.388 bth -0.020 | yaw -0.663 sh -0.899 el +1.846 ft -1.306 wp -0.562 wy -0.003]
-[gazebo-1] [INFO] [1796587857.100411025] [robot_controller]: [DBG] qcmd = [x -0.070 y +0.343 bth -0.021 | yaw -0.694 sh -0.945 el +1.901 ft -1.350 wp -0.509 wy -0.076]
-[gazebo-1] [INFO] [1796587857.260151125] [robot_controller]: Position error (rot): x:-0.42, y:0.23, z:0.01, (pose): x:0.01, y:-0.02, z:0.01
-[gazebo-1] [INFO] [1796587857.360089757] [robot_controller]: [DBG] dir=-1 s=0.784/2.578 v=0.300 | goal=(0.504 -0.026 0.178) fk=(0.493 -0.006 0.164) |perr|=0.0261 |rerr|=0.4535 | zdot=+0.899 spin=+134.2deg | ee_link=(0.315 -0.010 0.306) | |qcmd-q|=0.1169 |qdot|=0.527
-[gazebo-1] [INFO] [1796587857.360140750] [robot_controller]: [DBG] q    = [x -0.071 y +0.332 bth -0.021 | yaw -0.704 sh -0.956 el +1.908 ft -1.358 wp -0.496 wy -0.092]
-[gazebo-1] [INFO] [1796587857.360145929] [robot_controller]: [DBG] qcmd = [x -0.071 y +0.292 bth -0.022 | yaw -0.737 sh -0.998 el +1.947 ft -1.392 wp -0.446 wy -0.155]
-[gazebo-1] [INFO] [1796587857.620243008] [robot_controller]: [DBG] dir=-1 s=0.706/2.578 v=0.300 | goal=(0.464 -0.093 0.181) fk=(0.457 -0.079 0.167) |perr|=0.0211 |rerr|=0.4094 | zdot=+0.917 spin=+135.3deg | ee_link=(0.287 -0.067 0.317) | |qcmd-q|=0.1019 |qdot|=0.467
-[gazebo-1] [INFO] [1796587857.620315882] [robot_controller]: [DBG] q    = [x -0.074 y +0.284 bth -0.022 | yaw -0.748 sh -1.009 el +1.951 ft -1.398 wp -0.434 wy -0.169]
-[gazebo-1] [INFO] [1796587857.620321696] [robot_controller]: [DBG] qcmd = [x -0.080 y +0.250 bth -0.024 | yaw -0.783 sh -1.049 el +1.976 ft -1.424 wp -0.389 wy -0.223]
-[gazebo-1] [INFO] [1796587857.760130611] [robot_controller]: Position error (rot): x:-0.32, y:0.21, z:-0.11, (pose): x:0.00, y:-0.01, z:0.01
-[gazebo-1] [INFO] [1796587857.880431239] [robot_controller]: [DBG] dir=-1 s=0.628/2.578 v=0.300 | goal=(0.419 -0.156 0.189) fk=(0.416 -0.147 0.175) |perr|=0.0173 |rerr|=0.4057 | zdot=+0.919 spin=+135.1deg | ee_link=(0.253 -0.118 0.330) | |qcmd-q|=0.0913 |qdot|=0.438
-[gazebo-1] [INFO] [1796587857.880509805] [robot_controller]: [DBG] q    = [x -0.085 y +0.244 bth -0.024 | yaw -0.795 sh -1.060 el +1.976 ft -1.427 wp -0.377 wy -0.234]
-[gazebo-1] [INFO] [1796587857.880521310] [robot_controller]: [DBG] qcmd = [x -0.096 y +0.218 bth -0.025 | yaw -0.833 sh -1.100 el +1.989 ft -1.447 wp -0.333 wy -0.280]
-[gazebo-1] [INFO] [1796587858.140122254] [robot_controller]: [DBG] dir=-1 s=0.550/2.578 v=0.300 | goal=(0.367 -0.212 0.205) fk=(0.368 -0.209 0.189) |perr|=0.0157 |rerr|=0.4749 | zdot=+0.889 spin=+133.2deg | ee_link=(0.213 -0.159 0.346) | |qcmd-q|=0.0893 |qdot|=0.468
-[gazebo-1] [INFO] [1796587858.140182697] [robot_controller]: [DBG] q    = [x -0.103 y +0.216 bth -0.025 | yaw -0.845 sh -1.113 el +1.986 ft -1.449 wp -0.317 wy -0.289]
-[gazebo-1] [INFO] [1796587858.140187957] [robot_controller]: [DBG] qcmd = [x -0.121 y +0.201 bth -0.027 | yaw -0.884 sh -1.155 el +1.987 ft -1.462 wp -0.266 wy -0.327]
-[gazebo-1] [INFO] [1796587858.260493142] [robot_controller]: Position error (rot): x:-0.31, y:0.23, z:-0.39, (pose): x:-0.00, y:0.00, z:0.02
-[gazebo-1] [INFO] [1796587858.400109475] [robot_controller]: [DBG] dir=-1 s=0.472/2.578 v=0.300 | goal=(0.306 -0.253 0.229) fk=(0.311 -0.260 0.212) |perr|=0.0189 |rerr|=0.6734 | zdot=+0.782 spin=+128.6deg | ee_link=(0.165 -0.182 0.367) | |qcmd-q|=0.1048 |qdot|=0.634
-[gazebo-1] [INFO] [1796587858.400164886] [robot_controller]: [DBG] q    = [x -0.129 y +0.206 bth -0.027 | yaw -0.896 sh -1.172 el +1.981 ft -1.463 wp -0.239 wy -0.333]
-[gazebo-1] [INFO] [1796587858.400169970] [robot_controller]: [DBG] qcmd = [x -0.152 y +0.208 bth -0.028 | yaw -0.934 sh -1.221 el +1.971 ft -1.470 wp -0.164 wy -0.360]
-[gazebo-1] [INFO] [1796587858.660480045] [robot_controller]: [DBG] dir=-1 s=0.394/2.578 v=0.300 | goal=(0.237 -0.264 0.262) fk=(0.243 -0.287 0.245) |perr|=0.0286 |rerr|=0.9821 | zdot=+0.555 spin=+122.5deg | ee_link=(0.114 -0.173 0.394) | |qcmd-q|=0.1480 |qdot|=0.951
-[gazebo-1] [INFO] [1796587858.660586006] [robot_controller]: [DBG] q    = [x -0.160 y +0.225 bth -0.028 | yaw -0.942 sh -1.240 el +1.962 ft -1.469 wp -0.113 wy -0.359]
-[gazebo-1] [INFO] [1796587858.660602085] [robot_controller]: [DBG] qcmd = [x -0.182 y +0.257 bth -0.029 | yaw -0.972 sh -1.295 el +1.942 ft -1.470 wp +0.013 wy -0.368]
-[gazebo-1] [INFO] [1796587858.760118912] [robot_controller]: Position error (rot): x:-0.44, y:0.21, z:-0.96, (pose): x:-0.00, y:0.03, z:0.01
-[gazebo-1] [INFO] [1796587858.920476037] [robot_controller]: [DBG] dir=-1 s=0.316/2.578 v=0.300 | goal=(0.172 -0.239 0.297) fk=(0.169 -0.275 0.286) |perr|=0.0380 |rerr|=1.1567 | zdot=+0.402 spin=+120.0deg | ee_link=(0.074 -0.122 0.423) | |qcmd-q|=0.1999 |qdot|=1.162
-[gazebo-1] [INFO] [1796587858.920579926] [robot_controller]: [DBG] q    = [x -0.184 y +0.285 bth -0.029 | yaw -0.975 sh -1.305 el +1.928 ft -1.464 wp +0.086 wy -0.351]
-[gazebo-1] [INFO] [1796587858.920586809] [robot_controller]: [DBG] qcmd = [x -0.198 y +0.345 bth -0.030 | yaw -0.993 sh -1.344 el +1.892 ft -1.455 wp +0.266 wy -0.325]
-[gazebo-1] [INFO] [1796587859.180429519] [robot_controller]: [DBG] dir=-1 s=0.238/2.578 v=0.300 | goal=(0.119 -0.192 0.328) fk=(0.104 -0.228 0.326) |perr|=0.0391 |rerr|=1.1156 | zdot=+0.440 spin=+114.7deg | ee_link=(0.058 -0.042 0.448) | |qcmd-q|=0.2274 |qdot|=1.195
-[gazebo-1] [INFO] [1796587859.180524580] [robot_controller]: [DBG] q    = [x -0.196 y +0.372 bth -0.030 | yaw -0.992 sh -1.337 el +1.870 ft -1.449 wp +0.334 wy -0.296]
-[gazebo-1] [INFO] [1796587859.180530931] [robot_controller]: [DBG] qcmd = [x -0.200 y +0.446 bth -0.030 | yaw -1.000 sh -1.344 el +1.817 ft -1.436 wp +0.534 wy -0.237]
-[gazebo-1] [INFO] [1796587859.260208757] [robot_controller]: Position error (rot): x:-0.39, y:0.16, z:-0.99, (pose): x:0.02, y:0.03, z:-0.00
-[gazebo-1] [INFO] [1796587859.440045837] [robot_controller]: [DBG] dir=-1 s=0.164/2.578 v=0.260 | goal=(0.077 -0.138 0.353) fk=(0.052 -0.161 0.360) |perr|=0.0341 |rerr|=0.9655 | zdot=+0.569 spin=+108.5deg | ee_link=(0.060 0.040 0.465) | |qcmd-q|=0.2259 |qdot|=1.095
-[gazebo-1] [INFO] [1796587859.440102036] [robot_controller]: [DBG] q    = [x -0.198 y +0.467 bth -0.030 | yaw -0.997 sh -1.328 el +1.794 ft -1.436 wp +0.592 wy -0.213]
-[gazebo-1] [INFO] [1796587859.440107179] [robot_controller]: [DBG] qcmd = [x -0.196 y +0.537 bth -0.030 | yaw -0.998 sh -1.307 el +1.730 ft -1.431 wp +0.785 wy -0.148]
-[gazebo-1] [INFO] [1796587859.700066525] [robot_controller]: [DBG] dir=-1 s=0.104/2.578 v=0.208 | goal=(0.046 -0.089 0.372) fk=(0.018 -0.093 0.385) |perr|=0.0316 |rerr|=0.7840 | zdot=+0.708 spin=+103.9deg | ee_link=(0.076 0.108 0.474) | |qcmd-q|=0.2038 |qdot|=0.914
-[gazebo-1] [INFO] [1796587859.700118682] [robot_controller]: [DBG] q    = [x -0.192 y +0.550 bth -0.030 | yaw -0.995 sh -1.288 el +1.710 ft -1.435 wp +0.832 wy -0.131]
-[gazebo-1] [INFO] [1796587859.700123724] [robot_controller]: [DBG] qcmd = [x -0.187 y +0.605 bth -0.030 | yaw -0.992 sh -1.249 el +1.647 ft -1.439 wp +1.004 wy -0.073]
-[gazebo-1] [INFO] [1796587859.760160346] [robot_controller]: Position error (rot): x:-0.23, y:0.11, z:-0.70, (pose): x:0.03, y:-0.00, z:-0.01
-[gazebo-1] [INFO] [1796587859.960153518] [robot_controller]: [DBG] dir=-1 s=0.057/2.578 v=0.155 | goal=(0.024 -0.049 0.385) fk=(-0.003 -0.037 0.401) |perr|=0.0345 |rerr|=0.6137 | zdot=+0.818 spin=+100.5deg | ee_link=(0.096 0.153 0.474) | |qcmd-q|=0.1684 |qdot|=0.711
-[gazebo-1] [INFO] [1796587859.960208617] [robot_controller]: [DBG] q    = [x -0.184 y +0.611 bth -0.030 | yaw -0.991 sh -1.234 el +1.634 ft -1.444 wp +1.037 wy -0.062]
-[gazebo-1] [INFO] [1796587859.960213777] [robot_controller]: [DBG] qcmd = [x -0.177 y +0.649 bth -0.030 | yaw -0.989 sh -1.191 el +1.581 ft -1.454 wp +1.178 wy -0.015]
-[gazebo-1] [INFO] [1796587860.220269626] [robot_controller]: [DBG] dir=-1 s=0.024/2.578 v=0.103 | goal=(0.010 -0.021 0.394) fk=(-0.015 0.003 0.411) |perr|=0.0384 |rerr|=0.4689 | zdot=+0.892 spin=+98.1deg | ee_link=(0.116 0.179 0.470) | |qcmd-q|=0.1300 |qdot|=0.527
-[gazebo-1] [INFO] [1796587860.220375894] [robot_controller]: [DBG] q    = [x -0.175 y +0.650 bth -0.030 | yaw -0.989 sh -1.181 el +1.574 ft -1.457 wp +1.201 wy -0.006]
-[gazebo-1] [INFO] [1796587860.220382317] [robot_controller]: [DBG] qcmd = [x -0.167 y +0.672 bth -0.030 | yaw -0.989 sh -1.143 el +1.536 ft -1.466 wp +1.310 wy +0.033]
-[gazebo-1] [INFO] [1796587860.260113225] [robot_controller]: Position error (rot): x:-0.13, y:0.06, z:-0.42, (pose): x:0.02, y:-0.03, z:-0.02
-[gazebo-1] [INFO] [1796587860.480076096] [robot_controller]: [DBG] dir=-1 s=0.005/2.578 v=0.049 | goal=(0.002 -0.004 0.399) fk=(-0.019 0.026 0.415) |perr|=0.0410 |rerr|=0.3507 | zdot=+0.939 spin=+96.4deg | ee_link=(0.133 0.188 0.463) | |qcmd-q|=0.0967 |qdot|=0.383
-[gazebo-1] [INFO] [1796587860.480131082] [robot_controller]: [DBG] q    = [x -0.164 y +0.671 bth -0.030 | yaw -0.990 sh -1.136 el +1.533 ft -1.467 wp +1.325 wy +0.041]
-[gazebo-1] [INFO] [1796587860.480136365] [robot_controller]: [DBG] qcmd = [x -0.155 y +0.680 bth -0.030 | yaw -0.992 sh -1.105 el +1.508 ft -1.473 wp +1.406 wy +0.073]
-[gazebo-1] [INFO] [1796587860.679793334] [robot_controller]: [DBG] TURNAROUND at s=0.000, now dir=+1
-[gazebo-1] [INFO] [1796587860.740072172] [robot_controller]: [DBG] dir=+1 s=0.000/2.578 v=0.012 | goal=(0.000 -0.000 0.400) fk=(-0.019 0.035 0.416) |perr|=0.0429 |rerr|=0.2543 | zdot=+0.968 spin=+95.5deg | ee_link=(0.148 0.183 0.455) | |qcmd-q|=0.0713 |qdot|=0.290
-[gazebo-1] [INFO] [1796587860.740128051] [robot_controller]: [DBG] q    = [x -0.152 y +0.675 bth -0.030 | yaw -0.994 sh -1.100 el +1.507 ft -1.472 wp +1.416 wy +0.081]
-[gazebo-1] [INFO] [1796587860.740133426] [robot_controller]: [DBG] qcmd = [x -0.141 y +0.672 bth -0.030 | yaw -0.998 sh -1.075 el +1.491 ft -1.473 wp +1.473 wy +0.110]
-[gazebo-1] [INFO] [1796587860.760094046] [robot_controller]: Position error (rot): x:-0.08, y:0.03, z:-0.23, (pose): x:0.02, y:-0.04, z:-0.02
-[gazebo-1] [INFO] [1796587861.000332901] [robot_controller]: [DBG] dir=+1 s=0.011/2.578 v=0.064 | goal=(0.005 -0.009 0.397) fk=(-0.013 0.028 0.412) |perr|=0.0437 |rerr|=0.1743 | zdot=+0.985 spin=+95.2deg | ee_link=(0.164 0.165 0.446) | |qcmd-q|=0.0547 |qdot|=0.240
-[gazebo-1] [INFO] [1796587861.000387267] [robot_controller]: [DBG] q    = [x -0.137 y +0.665 bth -0.030 | yaw -1.000 sh -1.069 el +1.491 ft -1.470 wp +1.478 wy +0.117]
-[gazebo-1] [INFO] [1796587861.000392219] [robot_controller]: [DBG] qcmd = [x -0.124 y +0.652 bth -0.030 | yaw -1.005 sh -1.048 el +1.483 ft -1.467 wp +1.515 wy +0.143]
-[gazebo-1] [INFO] [1796587861.260114873] [robot_controller]: [DBG] dir=+1 s=0.035/2.578 v=0.116 | goal=(0.015 -0.030 0.391) fk=(-0.003 0.007 0.405) |perr|=0.0434 |rerr|=0.1058 | zdot=+0.994 spin=+95.5deg | ee_link=(0.181 0.136 0.437) | |qcmd-q|=0.0472 |qdot|=0.235
-[gazebo-1] [INFO] [1796587861.260170457] [robot_controller]: [DBG] q    = [x -0.118 y +0.643 bth -0.030 | yaw -1.007 sh -1.043 el +1.484 ft -1.463 wp +1.517 wy +0.150]
-[gazebo-1] [INFO] [1796587861.260175416] [robot_controller]: [DBG] qcmd = [x -0.102 y +0.621 bth -0.030 | yaw -1.013 sh -1.024 el +1.481 ft -1.455 wp +1.538 wy +0.174]
-[gazebo-1] [INFO] [1796587861.260182588] [robot_controller]: Position error (rot): x:-0.03, y:0.02, z:-0.10, (pose): x:0.02, y:-0.04, z:-0.01
-[gazebo-1] [INFO] [1796587861.520074301] [robot_controller]: [DBG] dir=+1 s=0.072/2.578 v=0.168 | goal=(0.031 -0.062 0.381) fk=(0.014 -0.025 0.394) |perr|=0.0428 |rerr|=0.0439 | zdot=+0.999 spin=+96.6deg | ee_link=(0.202 0.097 0.427) | |qcmd-q|=0.0481 |qdot|=0.262
-[gazebo-1] [INFO] [1796587861.520131782] [robot_controller]: [DBG] q    = [x -0.096 y +0.610 bth -0.030 | yaw -1.014 sh -1.019 el +1.482 ft -1.451 wp +1.536 wy +0.181]
-[gazebo-1] [INFO] [1796587861.520136886] [robot_controller]: [DBG] qcmd = [x -0.077 y +0.580 bth -0.031 | yaw -1.020 sh -1.000 el +1.483 ft -1.439 wp +1.543 wy +0.203]
-[gazebo-1] [INFO] [1796587861.760426932] [robot_controller]: Position error (rot): x:0.02, y:0.01, z:0.02, (pose): x:0.02, y:-0.04, z:-0.01
-[gazebo-1] [INFO] [1796587861.780173883] [robot_controller]: [DBG] dir=+1 s=0.123/2.578 v=0.220 | goal=(0.055 -0.105 0.366) fk=(0.037 -0.069 0.379) |perr|=0.0426 |rerr|=0.0352 | zdot=+0.999 spin=+98.6deg | ee_link=(0.227 0.050 0.415) | |qcmd-q|=0.0552 |qdot|=0.309
-[gazebo-1] [INFO] [1796587861.780234318] [robot_controller]: [DBG] q    = [x -0.069 y +0.567 bth -0.031 | yaw -1.021 sh -0.994 el +1.486 ft -1.433 wp +1.538 wy +0.209]
-[gazebo-1] [INFO] [1796587861.780239394] [robot_controller]: [DBG] qcmd = [x -0.046 y +0.530 bth -0.031 | yaw -1.025 sh -0.975 el +1.490 ft -1.417 wp +1.533 wy +0.231]
-[gazebo-1] [INFO] [1796587862.040054722] [robot_controller]: [DBG] dir=+1 s=0.188/2.578 v=0.272 | goal=(0.089 -0.156 0.345) fk=(0.068 -0.122 0.359) |perr|=0.0423 |rerr|=0.1200 | zdot=+0.993 spin=+101.9deg | ee_link=(0.258 -0.005 0.401) | |qcmd-q|=0.0653 |qdot|=0.367
-[gazebo-1] [INFO] [1796587862.040138020] [robot_controller]: [DBG] q    = [x -0.036 y +0.515 bth -0.031 | yaw -1.024 sh -0.967 el +1.494 ft -1.410 wp +1.524 wy +0.236]
-[gazebo-1] [INFO] [1796587862.040144138] [robot_controller]: [DBG] qcmd = [x -0.009 y +0.472 bth -0.031 | yaw -1.025 sh -0.945 el +1.503 ft -1.390 wp +1.507 wy +0.255]
-[gazebo-1] [INFO] [1796587862.260244785] [robot_controller]: Position error (rot): x:0.11, y:-0.01, z:0.20, (pose): x:0.02, y:-0.03, z:-0.02
-[gazebo-1] [INFO] [1796587862.300139817] [robot_controller]: [DBG] dir=+1 s=0.264/2.578 v=0.300 | goal=(0.136 -0.209 0.318) fk=(0.111 -0.181 0.333) |perr|=0.0410 |rerr|=0.2610 | zdot=+0.966 spin=+108.2deg | ee_link=(0.299 -0.064 0.383) | |qcmd-q|=0.0764 |qdot|=0.420
-[gazebo-1] [INFO] [1796587862.300197548] [robot_controller]: [DBG] q    = [x +0.002 y +0.456 bth -0.031 | yaw -1.022 sh -0.937 el +1.509 ft -1.381 wp +1.493 wy +0.258]
-[gazebo-1] [INFO] [1796587862.300202618] [robot_controller]: [DBG] qcmd = [x +0.034 y +0.410 bth -0.030 | yaw -1.016 sh -0.913 el +1.525 ft -1.357 wp +1.461 wy +0.272]
-[gazebo-1] [INFO] [1796587862.560122379] [robot_controller]: [DBG] dir=+1 s=0.342/2.578 v=0.300 | goal=(0.193 -0.251 0.285) fk=(0.166 -0.235 0.301) |perr|=0.0346 |rerr|=0.4939 | zdot=+0.880 spin=+120.9deg | ee_link=(0.348 -0.115 0.364) | |qcmd-q|=0.0865 |qdot|=0.503
-[gazebo-1] [INFO] [1796587862.560189796] [robot_controller]: [DBG] q    = [x +0.045 y +0.399 bth -0.030 | yaw -1.008 sh -0.908 el +1.537 ft -1.348 wp +1.441 wy +0.269]
-[gazebo-1] [INFO] [1796587862.560195428] [robot_controller]: [DBG] qcmd = [x +0.078 y +0.359 bth -0.030 | yaw -0.991 sh -0.889 el +1.566 ft -1.322 wp +1.390 wy +0.267]
-[gazebo-1] [INFO] [1796587862.760088743] [robot_controller]: Position error (rot): x:0.34, y:-0.07, z:0.68, (pose): x:0.03, y:-0.00, z:-0.01
-[gazebo-1] [INFO] [1796587862.820260790] [robot_controller]: [DBG] dir=+1 s=0.420/2.578 v=0.300 | goal=(0.261 -0.265 0.250) fk=(0.232 -0.269 0.264) |perr|=0.0318 |rerr|=0.8433 | zdot=+0.665 spin=+145.4deg | ee_link=(0.402 -0.141 0.344) | |qcmd-q|=0.1129 |qdot|=0.716
-[gazebo-1] [INFO] [1796587862.820315443] [robot_controller]: [DBG] q    = [x +0.086 y +0.356 bth -0.029 | yaw -0.976 sh -0.890 el +1.586 ft -1.316 wp +1.359 wy +0.250]
-[gazebo-1] [INFO] [1796587862.820320501] [robot_controller]: [DBG] qcmd = [x +0.115 y +0.333 bth -0.028 | yaw -0.940 sh -0.883 el +1.636 ft -1.294 wp +1.281 wy +0.217]
-[gazebo-1] [INFO] [1796587863.080090205] [robot_controller]: [DBG] dir=+1 s=0.498/2.578 v=0.300 | goal=(0.328 -0.242 0.220) fk=(0.305 -0.266 0.228) |perr|=0.0344 |rerr|=1.0955 | zdot=+0.458 spin=+169.5deg | ee_link=(0.453 -0.126 0.329) | |qcmd-q|=0.1577 |qdot|=0.954
-[gazebo-1] [INFO] [1796587863.080147262] [robot_controller]: [DBG] q    = [x +0.118 y +0.339 bth -0.028 | yaw -0.920 sh -0.895 el +1.663 ft -1.293 wp +1.240 wy +0.185]
-[gazebo-1] [INFO] [1796587863.080152301] [robot_controller]: [DBG] qcmd = [x +0.135 y +0.338 bth -0.026 | yaw -0.868 sh -0.913 el +1.731 ft -1.279 wp +1.131 wy +0.115]
-[gazebo-1] [INFO] [1796587863.260117364] [robot_controller]: Position error (rot): x:0.52, y:-0.20, z:0.98, (pose): x:0.02, y:0.03, z:-0.00
-[gazebo-1] [INFO] [1796587863.340158160] [robot_controller]: [DBG] dir=+1 s=0.576/2.578 v=0.300 | goal=(0.386 -0.194 0.199) fk=(0.373 -0.226 0.199) |perr|=0.0340 |rerr|=1.1133 | zdot=+0.442 spin=+176.5deg | ee_link=(0.486 -0.075 0.325) | |qcmd-q|=0.1906 |qdot|=1.034
-[gazebo-1] [INFO] [1796587863.340217946] [robot_controller]: [DBG] q    = [x +0.133 y +0.348 bth -0.025 | yaw -0.849 sh -0.934 el +1.757 ft -1.278 wp +1.083 wy +0.081]
-[gazebo-1] [INFO] [1796587863.340223375] [robot_controller]: [DBG] qcmd = [x +0.138 y +0.363 bth -0.024 | yaw -0.794 sh -0.976 el +1.832 ft -1.268 wp +0.950 wy -0.008]
-[gazebo-1] [INFO] [1796587863.600063396] [robot_controller]: [DBG] dir=+1 s=0.654/2.578 v=0.300 | goal=(0.435 -0.135 0.186) fk=(0.430 -0.162 0.182) |perr|=0.0280 |rerr|=1.0022 | zdot=+0.538 spin=+172.3deg | ee_link=(0.500 -0.007 0.331) | |qcmd-q|=0.1979 |qdot|=0.969
-[gazebo-1] [INFO] [1796587863.600118039] [robot_controller]: [DBG] q    = [x +0.134 y +0.372 bth -0.023 | yaw -0.779 sh -0.998 el +1.852 ft -1.263 wp +0.901 wy -0.035]
-[gazebo-1] [INFO] [1796587863.600146979] [robot_controller]: [DBG] qcmd = [x +0.130 y +0.394 bth -0.022 | yaw -0.728 sh -1.053 el +1.919 ft -1.248 wp +0.755 wy -0.119]
-[gazebo-1] [INFO] [1796587863.760097677] [robot_controller]: Position error (rot): x:0.42, y:-0.21, z:0.78, (pose): x:0.00, y:0.02, z:0.01
-[gazebo-1] [INFO] [1796587863.860163128] [robot_controller]: [DBG] dir=+1 s=0.732/2.578 v=0.300 | goal=(0.477 -0.070 0.179) fk=(0.477 -0.088 0.174) |perr|=0.0187 |rerr|=0.8508 | zdot=+0.659 spin=+164.2deg | ee_link=(0.500 0.062 0.342) | |qcmd-q|=0.1795 |qdot|=0.817
-[gazebo-1] [INFO] [1796587863.860358071] [robot_controller]: [DBG] q    = [x +0.126 y +0.403 bth -0.021 | yaw -0.716 sh -1.068 el +1.930 ft -1.243 wp +0.712 wy -0.132]
-[gazebo-1] [INFO] [1796587863.860365335] [robot_controller]: [DBG] qcmd = [x +0.117 y +0.427 bth -0.020 | yaw -0.670 sh -1.119 el +1.980 ft -1.227 wp +0.570 wy -0.193]
-[gazebo-1] [INFO] [1796587864.120312327] [robot_controller]: [DBG] dir=+1 s=0.810/2.578 v=0.300 | goal=(0.516 -0.002 0.179) fk=(0.517 -0.011 0.173) |perr|=0.0103 |rerr|=0.7034 | zdot=+0.763 spin=+155.6deg | ee_link=(0.494 0.127 0.352) | |qcmd-q|=0.1507 |qdot|=0.652
-[gazebo-1] [INFO] [1796587864.120367205] [robot_controller]: [DBG] q    = [x +0.112 y +0.435 bth -0.020 | yaw -0.658 sh -1.126 el +1.982 ft -1.223 wp +0.534 wy -0.195]
-[gazebo-1] [INFO] [1796587864.120372443] [robot_controller]: [DBG] qcmd = [x +0.101 y +0.460 bth -0.018 | yaw -0.615 sh -1.163 el +2.011 ft -1.211 wp +0.406 wy -0.230]
-[gazebo-1] [INFO] [1796587864.260443350] [robot_controller]: Position error (rot): x:0.27, y:-0.18, z:0.54, (pose): x:-0.00, y:0.00, z:0.00
-[gazebo-1] [INFO] [1796587864.380423697] [robot_controller]: [DBG] dir=+1 s=0.888/2.578 v=0.300 | goal=(0.552 0.067 0.184) fk=(0.552 0.065 0.179) |perr|=0.0047 |rerr|=0.5749 | zdot=+0.839 spin=+148.0deg | ee_link=(0.488 0.188 0.359) | |qcmd-q|=0.1212 |qdot|=0.523
-[gazebo-1] [INFO] [1796587864.380511440] [robot_controller]: [DBG] q    = [x +0.097 y +0.468 bth -0.018 | yaw -0.603 sh -1.164 el +2.007 ft -1.210 wp +0.380 wy -0.226]
-[gazebo-1] [INFO] [1796587864.380518182] [robot_controller]: [DBG] qcmd = [x +0.085 y +0.494 bth -0.017 | yaw -0.561 sh -1.185 el +2.015 ft -1.201 wp +0.273 wy -0.238]
-[gazebo-1] [INFO] [1796587864.640145266] [robot_controller]: [DBG] dir=+1 s=0.966/2.578 v=0.300 | goal=(0.586 0.136 0.195) fk=(0.585 0.140 0.190) |perr|=0.0062 |rerr|=0.4727 | zdot=+0.890 spin=+141.5deg | ee_link=(0.487 0.245 0.366) | |qcmd-q|=0.0988 |qdot|=0.443
-[gazebo-1] [INFO] [1796587864.640301930] [robot_controller]: [DBG] q    = [x +0.082 y +0.502 bth -0.016 | yaw -0.549 sh -1.185 el +2.007 ft -1.200 wp +0.255 wy -0.230]
-[gazebo-1] [INFO] [1796587864.640312617] [robot_controller]: [DBG] qcmd = [x +0.072 y +0.529 bth -0.015 | yaw -0.508 sh -1.197 el +1.998 ft -1.193 wp +0.172 wy -0.225]
-[gazebo-1] [INFO] [1796587864.760398065] [robot_controller]: Position error (rot): x:0.21, y:-0.19, z:0.34, (pose): x:0.00, y:-0.01, z:0.00
-[gazebo-1] [INFO] [1796587864.900117545] [robot_controller]: [DBG] dir=+1 s=1.044/2.578 v=0.300 | goal=(0.618 0.204 0.213) fk=(0.615 0.212 0.207) |perr|=0.0103 |rerr|=0.4052 | zdot=+0.919 spin=+135.6deg | ee_link=(0.491 0.301 0.375) | |qcmd-q|=0.0859 |qdot|=0.412
-[gazebo-1] [INFO] [1796587864.900174318] [robot_controller]: [DBG] q    = [x +0.070 y +0.537 bth -0.015 | yaw -0.497 sh -1.198 el +1.987 ft -1.191 wp +0.159 wy -0.214]
-[gazebo-1] [INFO] [1796587864.900179621] [robot_controller]: [DBG] qcmd = [x +0.062 y +0.565 bth -0.014 | yaw -0.458 sh -1.208 el +1.966 ft -1.183 wp +0.095 wy -0.194]
-[gazebo-1] [INFO] [1796587865.160076853] [robot_controller]: [DBG] dir=+1 s=1.122/2.578 v=0.300 | goal=(0.650 0.270 0.240) fk=(0.646 0.281 0.231) |perr|=0.0151 |rerr|=0.3928 | zdot=+0.924 spin=+129.9deg | ee_link=(0.499 0.356 0.387) | |qcmd-q|=0.0833 |qdot|=0.439
-[gazebo-1] [INFO] [1796587865.160131197] [robot_controller]: [DBG] q    = [x +0.061 y +0.574 bth -0.013 | yaw -0.448 sh -1.212 el +1.952 ft -1.179 wp +0.088 wy -0.178]
-[gazebo-1] [INFO] [1796587865.160136390] [robot_controller]: [DBG] qcmd = [x +0.055 y +0.602 bth -0.012 | yaw -0.412 sh -1.225 el +1.918 ft -1.167 wp +0.043 wy -0.141]
-[gazebo-1] [INFO] [1796587865.260167456] [robot_controller]: Position error (rot): x:0.29, y:-0.25, z:0.14, (pose): x:0.00, y:-0.01, z:0.01
-[gazebo-1] [INFO] [1796587865.420072986] [robot_controller]: [DBG] dir=+1 s=1.200/2.578 v=0.300 | goal=(0.682 0.328 0.281) fk=(0.676 0.345 0.267) |perr|=0.0223 |rerr|=0.4813 | zdot=+0.886 spin=+124.4deg | ee_link=(0.509 0.410 0.406) | |qcmd-q|=0.0948 |qdot|=0.569
-[gazebo-1] [INFO] [1796587865.420129225] [robot_controller]: [DBG] q    = [x +0.055 y +0.611 bth -0.012 | yaw -0.405 sh -1.234 el +1.900 ft -1.159 wp +0.043 wy -0.117]
-[gazebo-1] [INFO] [1796587865.420134297] [robot_controller]: [DBG] qcmd = [x +0.053 y +0.640 bth -0.011 | yaw -0.375 sh -1.254 el +1.851 ft -1.139 wp +0.021 wy -0.057]
-[gazebo-1] [INFO] [1796587865.680099296] [robot_controller]: [DBG] dir=+1 s=1.278/2.578 v=0.300 | goal=(0.713 0.370 0.338) fk=(0.706 0.396 0.319) |perr|=0.0331 |rerr|=0.6551 | zdot=+0.793 spin=+122.9deg | ee_link=(0.523 0.461 0.436) | |qcmd-q|=0.1306 |qdot|=0.844
-[gazebo-1] [INFO] [1796587865.680159546] [robot_controller]: [DBG] q    = [x +0.055 y +0.649 bth -0.011 | yaw -0.371 sh -1.267 el +1.826 ft -1.127 wp +0.038 wy -0.019]
-[gazebo-1] [INFO] [1796587865.680166471] [robot_controller]: [DBG] qcmd = [x +0.057 y +0.678 bth -0.010 | yaw -0.350 sh -1.299 el +1.759 ft -1.096 wp +0.061 wy +0.075]
-[gazebo-1] [INFO] [1796587865.760151300] [robot_controller]: Position error (rot): x:0.56, y:-0.40, z:-0.07, (pose): x:0.01, y:-0.03, z:0.02
-[gazebo-1] [INFO] [1796587865.940184432] [robot_controller]: [DBG] dir=+1 s=1.356/2.578 v=0.300 | goal=(0.739 0.393 0.408) fk=(0.732 0.428 0.386) |perr|=0.0420 |rerr|=0.7161 | zdot=+0.754 spin=+127.1deg | ee_link=(0.540 0.508 0.478) | |qcmd-q|=0.1826 |qdot|=1.108
-[gazebo-1] [INFO] [1796587865.940235347] [robot_controller]: [DBG] q    = [x +0.062 y +0.686 bth -0.010 | yaw -0.348 sh -1.313 el +1.725 ft -1.080 wp +0.106 wy +0.119]
-[gazebo-1] [INFO] [1796587865.940240499] [robot_controller]: [DBG] qcmd = [x +0.071 y +0.715 bth -0.010 | yaw -0.333 sh -1.349 el +1.635 ft -1.040 wp +0.194 wy +0.235]
-[gazebo-1] [INFO] [1796587866.200111981] [robot_controller]: [DBG] dir=+1 s=1.434/2.578 v=0.300 | goal=(0.760 0.404 0.482) fk=(0.750 0.444 0.463) |perr|=0.0460 |rerr|=0.6441 | zdot=+0.800 spin=+128.1deg | ee_link=(0.562 0.551 0.532) | |qcmd-q|=0.2227 |qdot|=1.214
-[gazebo-1] [INFO] [1796587866.200165489] [robot_controller]: [DBG] q    = [x +0.078 y +0.722 bth -0.010 | yaw -0.330 sh -1.356 el +1.591 ft -1.025 wp +0.258 wy +0.267]
-[gazebo-1] [INFO] [1796587866.200170593] [robot_controller]: [DBG] qcmd = [x +0.094 y +0.746 bth -0.009 | yaw -0.316 sh -1.384 el +1.473 ft -0.982 wp +0.403 wy +0.370]
-[gazebo-1] [INFO] [1796587866.260422372] [robot_controller]: Position error (rot): x:0.40, y:-0.47, z:-0.05, (pose): x:0.01, y:-0.04, z:0.02
-[gazebo-1] [INFO] [1796587866.460088627] [robot_controller]: [DBG] dir=+1 s=1.512/2.578 v=0.300 | goal=(0.776 0.411 0.558) fk=(0.761 0.451 0.541) |perr|=0.0463 |rerr|=0.5060 | zdot=+0.875 spin=+110.0deg | ee_link=(0.587 0.588 0.592) | |qcmd-q|=0.2280 |qdot|=1.129
-[gazebo-1] [INFO] [1796587866.460136692] [robot_controller]: [DBG] q    = [x +0.101 y +0.750 bth -0.009 | yaw -0.312 sh -1.383 el +1.421 ft -0.972 wp +0.459 wy +0.380]
-[gazebo-1] [INFO] [1796587866.460141810] [robot_controller]: [DBG] qcmd = [x +0.121 y +0.769 bth -0.009 | yaw -0.301 sh -1.394 el +1.276 ft -0.935 wp +0.616 wy +0.445]
-[gazebo-1] [INFO] [1796587866.720170670] [robot_controller]: [DBG] dir=+1 s=1.590/2.578 v=0.300 | goal=(0.786 0.424 0.635) fk=(0.768 0.459 0.618) |perr|=0.0424 |rerr|=0.4144 | zdot=+0.915 spin=+67.8deg | ee_link=(0.610 0.618 0.653) | |qcmd-q|=0.2046 |qdot|=0.919
-[gazebo-1] [INFO] [1796587866.720223983] [robot_controller]: [DBG] q    = [x +0.127 y +0.771 bth -0.009 | yaw -0.299 sh -1.388 el +1.222 ft -0.934 wp +0.646 wy +0.441]
-[gazebo-1] [INFO] [1796587866.720229302] [robot_controller]: [DBG] qcmd = [x +0.146 y +0.786 bth -0.009 | yaw -0.290 sh -1.383 el +1.062 ft -0.917 wp +0.767 wy +0.469]
-[gazebo-1] [INFO] [1796587866.760578935] [robot_controller]: Position error (rot): x:-0.10, y:-0.39, z:0.13, (pose): x:0.02, y:-0.03, z:0.02
-[gazebo-1] [INFO] [1796587866.980146257] [robot_controller]: [DBG] dir=+1 s=1.668/2.578 v=0.300 | goal=(0.791 0.456 0.705) fk=(0.771 0.475 0.691) |perr|=0.0302 |rerr|=0.5821 | zdot=+0.835 spin=+50.2deg | ee_link=(0.623 0.646 0.706) | |qcmd-q|=0.1576 |qdot|=0.746
-[gazebo-1] [INFO] [1796587866.980233546] [robot_controller]: [DBG] q    = [x +0.147 y +0.792 bth -0.009 | yaw -0.287 sh -1.371 el +1.018 ft -0.929 wp +0.759 wy +0.460]
-[gazebo-1] [INFO] [1796587866.980239635] [robot_controller]: [DBG] qcmd = [x +0.154 y +0.810 bth -0.008 | yaw -0.277 sh -1.349 el +0.869 ft -0.943 wp +0.797 wy +0.458]
-[gazebo-1] [INFO] [1796587867.240524686] [robot_controller]: [DBG] dir=+1 s=1.746/2.578 v=0.300 | goal=(0.790 0.512 0.759) fk=(0.771 0.514 0.756) |perr|=0.0199 |rerr|=0.7720 | zdot=+0.717 spin=+55.3deg | ee_link=(0.621 0.683 0.740) | |qcmd-q|=0.1455 |qdot|=0.825
-[gazebo-1] [INFO] [1796587867.240619573] [robot_controller]: [DBG] q    = [x +0.146 y +0.819 bth -0.008 | yaw -0.270 sh -1.331 el +0.841 ft -0.963 wp +0.757 wy +0.436]
-[gazebo-1] [INFO] [1796587867.240629419] [robot_controller]: [DBG] qcmd = [x +0.136 y +0.844 bth -0.008 | yaw -0.252 sh -1.292 el +0.723 ft -1.000 wp +0.714 wy +0.398]
-[gazebo-1] [INFO] [1796587867.260086060] [robot_controller]: Position error (rot): x:-0.72, y:-0.17, z:0.26, (pose): x:0.02, y:-0.00, z:0.00
-[gazebo-1] [INFO] [1796587867.500408372] [robot_controller]: [DBG] dir=+1 s=1.824/2.578 v=0.300 | goal=(0.792 0.582 0.793) fk=(0.770 0.574 0.802) |perr|=0.0247 |rerr|=0.8540 | zdot=+0.657 spin=+64.8deg | ee_link=(0.613 0.730 0.754) | |qcmd-q|=0.1601 |qdot|=0.857
-[gazebo-1] [INFO] [1796587867.500486866] [robot_controller]: [DBG] q    = [x +0.127 y +0.854 bth -0.007 | yaw -0.242 sh -1.273 el +0.708 ft -1.018 wp +0.674 wy +0.364]
-[gazebo-1] [INFO] [1796587867.500492713] [robot_controller]: [DBG] qcmd = [x +0.108 y +0.882 bth -0.006 | yaw -0.216 sh -1.224 el +0.625 ft -1.065 wp +0.594 wy +0.288]
-[gazebo-1] [INFO] [1796587867.760424958] [robot_controller]: [DBG] dir=+1 s=1.902/2.578 v=0.300 | goal=(0.802 0.658 0.806) fk=(0.777 0.649 0.826) |perr|=0.0337 |rerr|=0.8855 | zdot=+0.633 spin=+72.2deg | ee_link=(0.609 0.784 0.754) | |qcmd-q|=0.1633 |qdot|=0.824
-[gazebo-1] [INFO] [1796587867.760497184] [robot_controller]: [DBG] q    = [x +0.103 y +0.892 bth -0.006 | yaw -0.204 sh -1.208 el +0.619 ft -1.081 wp +0.569 wy +0.247]
-[gazebo-1] [INFO] [1796587867.760503468] [robot_controller]: [DBG] qcmd = [x +0.086 y +0.922 bth -0.005 | yaw -0.172 sh -1.158 el +0.566 ft -1.129 wp +0.493 wy +0.141]
-[gazebo-1] [INFO] [1796587867.760516191] [robot_controller]: Position error (rot): x:-0.86, y:0.20, z:0.10, (pose): x:0.03, y:0.01, z:-0.02
-[gazebo-1] [INFO] [1796587868.020038423] [robot_controller]: [DBG] dir=+1 s=1.980/2.578 v=0.300 | goal=(0.829 0.730 0.798) fk=(0.797 0.727 0.826) |perr|=0.0429 |rerr|=0.9378 | zdot=+0.592 spin=+73.4deg | ee_link=(0.619 0.842 0.742) | |qcmd-q|=0.1590 |qdot|=0.806
-[gazebo-1] [INFO] [1796587868.020088014] [robot_controller]: [DBG] q    = [x +0.087 y +0.931 bth -0.005 | yaw -0.162 sh -1.144 el +0.567 ft -1.145 wp +0.488 wy +0.097]
-[gazebo-1] [INFO] [1796587868.020093119] [robot_controller]: [DBG] qcmd = [x +0.083 y +0.963 bth -0.004 | yaw -0.129 sh -1.095 el +0.541 ft -1.196 wp +0.447 wy -0.029]
-[gazebo-1] [INFO] [1796587868.260103485] [robot_controller]: Position error (rot): x:-0.75, y:0.54, z:-0.38, (pose): x:0.04, y:-0.01, z:-0.03
-[gazebo-1] [INFO] [1796587868.280091424] [robot_controller]: [DBG] dir=+1 s=2.058/2.578 v=0.300 | goal=(0.874 0.787 0.771) fk=(0.835 0.797 0.804) |perr|=0.0517 |rerr|=0.9992 | zdot=+0.541 spin=+66.5deg | ee_link=(0.651 0.902 0.723) | |qcmd-q|=0.1569 |qdot|=0.831
-[gazebo-1] [INFO] [1796587868.280151323] [robot_controller]: [DBG] q    = [x +0.091 y +0.973 bth -0.004 | yaw -0.123 sh -1.082 el +0.545 ft -1.214 wp +0.467 wy -0.072]
-[gazebo-1] [INFO] [1796587868.280156658] [robot_controller]: [DBG] qcmd = [x +0.104 y +1.006 bth -0.003 | yaw -0.098 sh -1.034 el +0.537 ft -1.270 wp +0.482 wy -0.202]
-[gazebo-1] [INFO] [1796587868.540078189] [robot_controller]: [DBG] dir=+1 s=2.136/2.578 v=0.300 | goal=(0.932 0.822 0.733) fk=(0.891 0.846 0.765) |perr|=0.0574 |rerr|=0.9905 | zdot=+0.548 spin=+58.5deg | ee_link=(0.706 0.959 0.698) | |qcmd-q|=0.1622 |qdot|=0.880
-[gazebo-1] [INFO] [1796587868.540134434] [robot_controller]: [DBG] q    = [x +0.119 y +1.018 bth -0.003 | yaw -0.098 sh -1.021 el +0.541 ft -1.291 wp +0.526 wy -0.232]
-[gazebo-1] [INFO] [1796587868.540139757] [robot_controller]: [DBG] qcmd = [x +0.151 y +1.055 bth -0.003 | yaw -0.086 sh -0.976 el +0.542 ft -1.354 wp +0.604 wy -0.340]
+[gazebo-1] [INFO] [1796595045.067355022] [robot_controller]: [DBG] q    = [x +0.342 y +0.928 bth +47.104 | yaw -48.330 sh -0.342 el +0.295 ft +0.186 wp -0.509 wy -2.177]
+[gazebo-1] [INFO] [1796595045.067360429] [robot_controller]: [DBG] qdot = [x +0.250 y +0.001 bth +5.000 | yaw -5.016 sh +0.095 el +0.479 ft -0.921 wp -1.011 wy +0.805]
+[gazebo-1] [INFO] [1796595045.327064835] [robot_controller]: [DBG] dir=+1 s=0.600/1.271 v=0.300 | goal=(0.912 0.000 0.493) fk=(0.751 0.022 0.490) |perr|=0.1624 |rerr|=0.0323 | zdot=+0.999 spin=+58.4deg | ee_link=(0.691 0.214 0.385) |qdot|=7.144 | base->wire 1.039 m
+[gazebo-1] [INFO] [1796595045.327120476] [robot_controller]: [DBG] q    = [x +0.437 y +0.931 bth +48.404 | yaw -49.635 sh -0.360 el +0.395 ft +0.196 wp -0.557 wy -2.179]
+[gazebo-1] [INFO] [1796595045.327125651] [robot_controller]: [DBG] qdot = [x +0.453 y +0.014 bth +5.000 | yaw -5.052 sh -0.175 el +0.477 ft +0.200 wp -0.045 wy -0.089]
+[gazebo-1] [INFO] [1796595045.407106226] [robot_controller]: Position error (rot): x:-0.00, y:-0.01, z:-0.02, (pose): x:0.10, y:-0.01, z:0.00
+[gazebo-1] [INFO] [1796595045.587192032] [robot_controller]: [DBG] dir=+1 s=0.678/1.271 v=0.300 | goal=(0.986 0.000 0.469) fk=(0.851 0.019 0.466) |perr|=0.1365 |rerr|=0.0290 | zdot=+1.000 spin=+63.0deg | ee_link=(0.797 0.220 0.376) |qdot|=7.121 | base->wire 0.994 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595045.587250504] [robot_controller]: [DBG] q    = [x +0.554 y +0.932 bth +49.704 | yaw -50.947 sh -0.406 el +0.517 ft +0.245 wp -0.566 wy -2.204]
+[gazebo-1] [INFO] [1796595045.587255548] [robot_controller]: [DBG] qdot = [x +0.410 y -0.008 bth +5.000 | yaw -5.019 sh -0.212 el +0.466 ft +0.092 wp +0.101 wy -0.272]
+[gazebo-1] [INFO] [1796595045.847059724] [robot_controller]: [DBG] dir=+1 s=0.756/1.271 v=0.300 | goal=(1.053 0.000 0.432) fk=(0.947 0.016 0.430) |perr|=0.1073 |rerr|=0.0356 | zdot=+0.999 spin=+69.9deg | ee_link=(0.875 0.228 0.394) |qdot|=7.445 | base->wire 0.961 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595045.847119521] [robot_controller]: [DBG] q    = [x +0.630 y +0.923 bth +51.004 | yaw -52.237 sh -0.506 el +0.656 ft +0.164 wp -0.371 wy -2.589]
+[gazebo-1] [INFO] [1796595045.847125058] [robot_controller]: [DBG] qdot = [x +0.200 y -0.064 bth +5.000 | yaw -4.937 sh -0.271 el +0.479 ft -0.689 wp +0.773 wy -2.152]
+[gazebo-1] [INFO] [1796595045.907093819] [robot_controller]: Position error (rot): x:-0.02, y:0.03, z:-0.01, (pose): x:0.10, y:-0.02, z:0.00
+[gazebo-1] [INFO] [1796595046.107101196] [robot_controller]: [DBG] dir=+1 s=0.834/1.271 v=0.300 | goal=(1.078 0.000 0.361) fk=(0.997 0.013 0.360) |perr|=0.0813 |rerr|=0.0330 | zdot=+0.999 spin=-110.4deg | ee_link=(0.919 0.225 0.384) |qdot|=7.444 | base->wire 0.934 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595046.107159211] [robot_controller]: [DBG] q    = [x +0.670 y +0.906 bth +52.304 | yaw -53.524 sh -0.547 el +0.775 ft -0.016 wp -0.199 wy -3.147]
+[gazebo-1] [INFO] [1796595046.107164609] [robot_controller]: [DBG] qdot = [x +0.071 y -0.081 bth +5.000 | yaw -4.961 sh -0.113 el +0.446 ft -0.701 wp +0.705 wy -2.144]
+[gazebo-1] [INFO] [1796595046.367122433] [robot_controller]: [DBG] dir=+1 s=0.912/1.271 v=0.300 | goal=(1.044 0.000 0.292) fk=(0.984 0.011 0.291) |perr|=0.0612 |rerr|=0.0630 | zdot=+0.998 spin=-117.4deg | ee_link=(0.925 0.211 0.379) |qdot|=7.352 | base->wire 0.906 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595046.367208825] [robot_controller]: [DBG] q    = [x +0.681 y +0.879 bth +53.604 | yaw -54.824 sh -0.599 el +0.891 ft -0.190 wp +0.050 wy -3.676]
+[gazebo-1] [INFO] [1796595046.367214892] [robot_controller]: [DBG] qdot = [x +0.007 y -0.110 bth +5.000 | yaw -5.062 sh -0.233 el +0.408 ft -0.484 wp +0.958 wy -1.433]
+[gazebo-1] [INFO] [1796595046.407963053] [robot_controller]: Position error (rot): x:-0.01, y:0.06, z:0.01, (pose): x:0.06, y:-0.01, z:0.00
+[gazebo-1] [INFO] [1796595046.628454283] [robot_controller]: [DBG] dir=+1 s=0.990/1.271 v=0.300 | goal=(0.981 0.000 0.247) fk=(0.941 0.011 0.248) |perr|=0.0419 |rerr|=0.0119 | zdot=+1.000 spin=-121.7deg | ee_link=(0.889 0.203 0.357) |qdot|=7.055 | base->wire 0.894 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595046.628524101] [robot_controller]: [DBG] q    = [x +0.652 y +0.859 bth +54.904 | yaw -56.127 sh -0.618 el +1.010 ft -0.257 wp +0.064 wy -3.764]
+[gazebo-1] [INFO] [1796595046.628529475] [robot_controller]: [DBG] qdot = [x -0.252 y -0.067 bth +5.000 | yaw -4.950 sh +0.116 el +0.305 ft +0.020 wp -0.305 wy +0.012]
+[gazebo-1] [INFO] [1796595046.888134339] [robot_controller]: [DBG] dir=+1 s=1.068/1.271 v=0.289 | goal=(0.921 0.000 0.199) fk=(0.892 0.009 0.203) |perr|=0.0300 |rerr|=0.0298 | zdot=+1.000 spin=-120.5deg | ee_link=(0.816 0.204 0.290) |qdot|=7.634 | base->wire 0.910 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595046.888209642] [robot_controller]: [DBG] q    = [x +0.562 y +0.845 bth +56.204 | yaw -57.399 sh -0.538 el +1.094 ft -0.197 wp -0.227 wy -3.578]
+[gazebo-1] [INFO] [1796595046.888214951] [robot_controller]: [DBG] qdot = [x -0.475 y -0.040 bth +5.000 | yaw -4.775 sh +0.832 el +0.162 ft +0.482 wp -2.347 wy +1.944]
+[gazebo-1] [INFO] [1796595046.909175014] [robot_controller]: Position error (rot): x:-0.01, y:-0.03, z:0.00, (pose): x:0.03, y:-0.01, z:-0.00
+[gazebo-1] [INFO] [1796595047.149471666] [robot_controller]: [DBG] dir=+1 s=1.135/1.271 v=0.237 | goal=(0.900 0.000 0.136) fk=(0.870 0.015 0.135) |perr|=0.0334 |rerr|=0.0593 | zdot=+0.998 spin=-123.8deg | ee_link=(0.746 0.203 0.164) |qdot|=7.518 | base->wire 0.925 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595047.149535967] [robot_controller]: [DBG] q    = [x +0.470 y +0.819 bth +57.504 | yaw -58.654 sh -0.305 el +1.107 ft -0.244 wp -0.767 wy -3.032]
+[gazebo-1] [INFO] [1796595047.149541266] [robot_controller]: [DBG] qdot = [x -0.215 y -0.131 bth +5.000 | yaw -4.995 sh +0.656 el +0.102 ft -1.080 wp -1.543 wy +1.589]
+[gazebo-1] [INFO] [1796595047.411603017] [robot_controller]: [DBG] dir=+1 s=1.190/1.271 v=0.184 | goal=(0.900 0.000 0.081) fk=(0.869 0.017 0.080) |perr|=0.0359 |rerr|=0.0080 | zdot=+1.000 spin=+47.0deg | ee_link=(0.714 0.183 0.099) |qdot|=7.091 | base->wire 0.901 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595047.411661069] [robot_controller]: [DBG] q    = [x +0.445 y +0.778 bth +58.804 | yaw -59.951 sh -0.185 el +1.126 ft -0.397 wp -0.977 wy -2.903]
+[gazebo-1] [INFO] [1796595047.411666336] [robot_controller]: [DBG] qdot = [x +0.046 y -0.147 bth +5.000 | yaw -4.980 sh +0.264 el +0.277 ft +0.008 wp -0.513 wy -0.202]
+[gazebo-1] [INFO] [1796595047.411673357] [robot_controller]: Position error (rot): x:-0.01, y:0.00, z:-0.00, (pose): x:0.03, y:-0.02, z:0.00
+[gazebo-1] [INFO] [1796595047.671513155] [robot_controller]: [DBG] dir=+1 s=1.230/1.271 v=0.132 | goal=(0.900 0.000 0.041) fk=(0.876 0.013 0.039) |perr|=0.0278 |rerr|=0.0064 | zdot=+1.000 spin=-134.2deg | ee_link=(0.718 0.175 0.058) |qdot|=7.094 | base->wire 0.863 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595047.671592695] [robot_controller]: [DBG] q    = [x +0.461 y +0.744 bth +60.104 | yaw -61.251 sh -0.123 el +1.194 ft -0.393 wp -1.099 wy -2.952]
+[gazebo-1] [INFO] [1796595047.671600002] [robot_controller]: [DBG] qdot = [x +0.059 y -0.120 bth +5.000 | yaw -5.001 sh +0.209 el +0.231 ft +0.019 wp -0.423 wy -0.161]
+[gazebo-1] [INFO] [1796595047.911663618] [robot_controller]: Position error (rot): x:-0.01, y:0.00, z:-0.00, (pose): x:0.02, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595047.931637720] [robot_controller]: [DBG] dir=+1 s=1.257/1.271 v=0.079 | goal=(0.900 0.000 0.014) fk=(0.880 0.011 0.021) |perr|=0.0238 |rerr|=0.0051 | zdot=+1.000 spin=+45.2deg | ee_link=(0.720 0.171 0.039) |qdot|=7.082 | base->wire 0.832 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595047.931697250] [robot_controller]: [DBG] q    = [x +0.476 y +0.716 bth +61.404 | yaw -62.553 sh -0.105 el +1.275 ft -0.387 wp -1.195 wy -2.989]
+[gazebo-1] [INFO] [1796595047.931725534] [robot_controller]: [DBG] qdot = [x +0.050 y -0.091 bth +5.000 | yaw -4.998 sh +0.154 el +0.170 ft +0.027 wp -0.316 wy -0.119]
+[gazebo-1] [INFO] [1796595048.191565262] [robot_controller]: [DBG] dir=+1 s=1.270/1.271 v=0.024 | goal=(0.900 0.000 0.001) fk=(0.880 0.008 0.020) |perr|=0.0286 |rerr|=0.0048 | zdot=+1.000 spin=+45.4deg | ee_link=(0.721 0.169 0.038) |qdot|=7.071 | base->wire 0.809 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595048.191633524] [robot_controller]: [DBG] q    = [x +0.487 y +0.696 bth +62.704 | yaw -63.857 sh -0.125 el +1.365 ft -0.380 wp -1.262 wy -3.015]
+[gazebo-1] [INFO] [1796595048.191638599] [robot_controller]: [DBG] qdot = [x +0.037 y -0.058 bth +5.000 | yaw -4.993 sh +0.078 el +0.119 ft +0.031 wp -0.190 wy -0.078]
+[gazebo-1] [INFO] [1796595048.271203500] [robot_controller]: [DBG] TURNAROUND at s=1.271, now dir=-1
+[gazebo-1] [INFO] [1796595048.412066421] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:-0.00, (pose): x:0.02, y:-0.01, z:-0.02
+[gazebo-1] [INFO] [1796595048.451482999] [robot_controller]: [DBG] dir=-1 s=1.268/1.271 v=0.036 | goal=(0.900 0.000 0.004) fk=(0.881 0.006 0.019) |perr|=0.0255 |rerr|=0.0074 | zdot=+1.000 spin=+45.8deg | ee_link=(0.723 0.168 0.038) |qdot|=7.063 | base->wire 0.797 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595048.451544960] [robot_controller]: [DBG] q    = [x +0.495 y +0.686 bth +64.004 | yaw -65.160 sh -0.135 el +1.411 ft -0.372 wp -1.292 wy -3.029]
+[gazebo-1] [INFO] [1796595048.451550262] [robot_controller]: [DBG] qdot = [x +0.020 y -0.020 bth +5.000 | yaw -4.987 sh -0.071 el +0.112 ft +0.029 wp -0.037 wy -0.031]
+[gazebo-1] [INFO] [1796595048.711815696] [robot_controller]: [DBG] dir=-1 s=1.251/1.271 v=0.088 | goal=(0.900 0.000 0.020) fk=(0.885 0.004 0.031) |perr|=0.0190 |rerr|=0.0055 | zdot=+1.000 spin=-134.0deg | ee_link=(0.728 0.167 0.050) |qdot|=7.066 | base->wire 0.793 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595048.711882526] [robot_controller]: [DBG] q    = [x +0.498 y +0.684 bth +65.304 | yaw -66.456 sh -0.171 el +1.442 ft -0.365 wp -1.286 wy -3.033]
+[gazebo-1] [INFO] [1796595048.711887788] [robot_controller]: [DBG] qdot = [x +0.006 y +0.006 bth +5.000 | yaw -4.985 sh -0.217 el +0.132 ft +0.025 wp +0.087 wy +0.009]
+[gazebo-1] [INFO] [1796595048.911543345] [robot_controller]: Position error (rot): x:-0.00, y:0.00, z:0.00, (pose): x:0.01, y:-0.00, z:-0.01
+[gazebo-1] [INFO] [1796595048.972066023] [robot_controller]: [DBG] dir=-1 s=1.221/1.271 v=0.140 | goal=(0.900 0.000 0.050) fk=(0.889 0.003 0.058) |perr|=0.0142 |rerr|=0.0043 | zdot=+1.000 spin=-133.7deg | ee_link=(0.732 0.167 0.077) |qdot|=7.074 | base->wire 0.796 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595048.972166080] [robot_controller]: [DBG] q    = [x +0.498 y +0.688 bth +66.604 | yaw -67.752 sh -0.244 el +1.480 ft -0.358 wp -1.252 wy -3.025]
+[gazebo-1] [INFO] [1796595048.972177420] [robot_controller]: [DBG] qdot = [x -0.002 y +0.021 bth +5.000 | yaw -4.985 sh -0.349 el +0.158 ft +0.023 wp +0.178 wy +0.056]
+[gazebo-1] [INFO] [1796595049.231511901] [robot_controller]: [DBG] dir=-1 s=1.177/1.271 v=0.192 | goal=(0.900 0.000 0.094) fk=(0.891 0.003 0.099) |perr|=0.0105 |rerr|=0.0045 | zdot=+1.000 spin=+46.9deg | ee_link=(0.736 0.168 0.117) |qdot|=7.088 | base->wire 0.802 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595049.231573122] [robot_controller]: [DBG] q    = [x +0.497 y +0.694 bth +67.904 | yaw -69.049 sh -0.350 el +1.524 ft -0.352 wp -1.195 wy -3.004]
+[gazebo-1] [INFO] [1796595049.231578479] [robot_controller]: [DBG] qdot = [x -0.003 y +0.028 bth +5.000 | yaw -4.987 sh -0.486 el +0.182 ft +0.022 wp +0.288 wy +0.090]
+[gazebo-1] [INFO] [1796595049.411530632] [robot_controller]: Position error (rot): x:-0.00, y:-0.03, z:0.00, (pose): x:0.01, y:-0.00, z:-0.00
+[gazebo-1] [INFO] [1796595049.491602285] [robot_controller]: [DBG] dir=-1 s=1.120/1.271 v=0.244 | goal=(0.901 0.000 0.151) fk=(0.893 0.003 0.154) |perr|=0.0085 |rerr|=0.0130 | zdot=+1.000 spin=-132.3deg | ee_link=(0.745 0.170 0.192) |qdot|=7.485 | base->wire 0.807 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595049.491662628] [robot_controller]: [DBG] q    = [x +0.500 y +0.701 bth +69.204 | yaw -70.344 sh -0.545 el +1.588 ft -0.365 wp -0.978 wy -3.058]
+[gazebo-1] [INFO] [1796595049.491667860] [robot_controller]: [DBG] qdot = [x +0.078 y +0.012 bth +5.000 | yaw -4.951 sh -1.252 el +0.344 ft -0.202 wp +2.002 wy -0.874]
+[gazebo-1] [INFO] [1796595049.752728901] [robot_controller]: [DBG] dir=-1 s=1.049/1.271 v=0.296 | goal=(0.933 0.000 0.212) fk=(0.904 0.010 0.216) |perr|=0.0305 |rerr|=0.0634 | zdot=+0.998 spin=-135.2deg | ee_link=(0.803 0.169 0.342) |qdot|=7.840 | base->wire 0.780 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595049.752785822] [robot_controller]: [DBG] q    = [x +0.552 y +0.697 bth +70.504 | yaw -71.631 sh -0.895 el +1.606 ft -0.708 wp -0.234 wy -3.143]
+[gazebo-1] [INFO] [1796595049.752791204] [robot_controller]: [DBG] qdot = [x +0.338 y -0.004 bth +5.000 | yaw -4.936 sh -0.918 el -0.064 ft -2.286 wp +2.261 wy +0.897]
+[gazebo-1] [INFO] [1796595049.912785663] [robot_controller]: Position error (rot): x:-0.00, y:0.01, z:0.00, (pose): x:0.03, y:-0.01, z:-0.00
+[gazebo-1] [INFO] [1796595050.012669858] [robot_controller]: [DBG] dir=-1 s=0.971/1.271 v=0.300 | goal=(0.997 0.000 0.258) fk=(0.968 0.010 0.262) |perr|=0.0311 |rerr|=0.0025 | zdot=+1.000 spin=-131.2deg | ee_link=(0.896 0.180 0.394) |qdot|=7.071 | base->wire 0.746 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595050.012725844] [robot_controller]: [DBG] q    = [x +0.642 y +0.700 bth +71.804 | yaw -72.921 sh -1.006 el +1.584 ft -0.820 wp -0.013 wy -3.146]
+[gazebo-1] [INFO] [1796595050.012731427] [robot_controller]: [DBG] qdot = [x +0.285 y +0.030 bth +5.000 | yaw -4.978 sh -0.199 el -0.179 ft +0.007 wp +0.259 wy +0.018]
+[gazebo-1] [INFO] [1796595050.273860705] [robot_controller]: [DBG] dir=-1 s=0.893/1.271 v=0.300 | goal=(1.057 0.000 0.306) fk=(1.046 0.010 0.312) |perr|=0.0164 |rerr|=0.0276 | zdot=+1.000 spin=-128.5deg | ee_link=(0.947 0.187 0.414) |qdot|=7.641 | base->wire 0.741 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595050.273914820] [robot_controller]: [DBG] q    = [x +0.696 y +0.712 bth +73.104 | yaw -74.228 sh -1.028 el +1.544 ft -0.726 wp -0.147 wy -3.030]
+[gazebo-1] [INFO] [1796595050.273920512] [robot_controller]: [DBG] qdot = [x +0.072 y +0.080 bth +5.000 | yaw -5.144 sh +0.224 el -0.153 ft +1.756 wp -1.885 wy +0.456]
+[gazebo-1] [INFO] [1796595050.415398743] [robot_controller]: Position error (rot): x:0.00, y:-0.04, z:-0.00, (pose): x:0.00, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595050.535102317] [robot_controller]: [DBG] dir=-1 s=0.815/1.271 v=0.300 | goal=(1.077 0.000 0.379) fk=(1.074 0.008 0.386) |perr|=0.0111 |rerr|=0.0328 | zdot=+0.999 spin=+51.3deg | ee_link=(0.931 0.185 0.390) |qdot|=7.721 | base->wire 0.760 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595050.535161194] [robot_controller]: [DBG] q    = [x +0.689 y +0.730 bth +74.404 | yaw -75.557 sh -0.953 el +1.510 ft -0.421 wp -0.662 wy -2.715]
+[gazebo-1] [INFO] [1796595050.535166468] [robot_controller]: [DBG] qdot = [x -0.029 y +0.075 bth +5.000 | yaw -5.177 sh +0.433 el -0.225 ft +0.711 wp -2.042 wy +1.699]
+[gazebo-1] [INFO] [1796595050.795406716] [robot_controller]: [DBG] dir=-1 s=0.737/1.271 v=0.300 | goal=(1.039 0.000 0.445) fk=(1.034 0.007 0.452) |perr|=0.0110 |rerr|=0.0398 | zdot=+0.999 spin=+46.8deg | ee_link=(0.922 0.172 0.344) |qdot|=7.924 | base->wire 0.778 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595050.795470492] [robot_controller]: [DBG] q    = [x +0.712 y +0.755 bth +75.704 | yaw -76.931 sh -0.819 el +1.449 ft -0.181 wp -1.197 wy -2.262]
+[gazebo-1] [INFO] [1796595050.795475701] [robot_controller]: [DBG] qdot = [x +0.231 y +0.116 bth +5.000 | yaw -5.354 sh +0.614 el -0.327 ft +1.209 wp -1.882 wy +1.889]
+[gazebo-1] [INFO] [1796595050.915201502] [robot_controller]: Position error (rot): x:0.00, y:-0.08, z:0.01, (pose): x:0.01, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595051.055247108] [robot_controller]: [DBG] dir=-1 s=0.659/1.271 v=0.300 | goal=(0.968 0.000 0.475) fk=(0.981 0.006 0.473) |perr|=0.0150 |rerr|=0.0087 | zdot=+1.000 spin=+51.3deg | ee_link=(0.922 0.182 0.344) |qdot|=7.240 | base->wire 0.787 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595051.055304188] [robot_controller]: [DBG] q    = [x +0.760 y +0.775 bth +77.004 | yaw -78.309 sh -0.830 el +1.473 ft +0.023 wp -1.282 wy -1.990]
+[gazebo-1] [INFO] [1796595051.055309775] [robot_controller]: [DBG] qdot = [x +0.053 y +0.017 bth +5.000 | yaw -5.135 sh -0.519 el +0.409 ft +0.241 wp +0.736 wy +0.037]
+[gazebo-1] [INFO] [1796595051.315147299] [robot_controller]: [DBG] dir=-1 s=0.581/1.271 v=0.300 | goal=(0.893 0.000 0.499) fk=(0.930 0.007 0.488) |perr|=0.0387 |rerr|=0.0053 | zdot=+1.000 spin=+57.3deg | ee_link=(0.876 0.198 0.377) |qdot|=7.219 | base->wire 0.791 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595051.315241647] [robot_controller]: [DBG] q    = [x +0.743 y +0.775 bth +78.304 | yaw -79.648 sh -0.942 el +1.544 ft +0.034 wp -1.143 wy -1.972]
+[gazebo-1] [INFO] [1796595051.315248462] [robot_controller]: [DBG] qdot = [x -0.208 y +0.002 bth +5.000 | yaw -5.176 sh -0.295 el +0.010 ft -0.115 wp +0.412 wy +0.125]
+[gazebo-1] [INFO] [1796595051.415518151] [robot_controller]: Position error (rot): x:0.00, y:-0.00, z:0.00, (pose): x:-0.03, y:-0.01, z:0.01
+[gazebo-1] [INFO] [1796595051.574964245] [robot_controller]: [DBG] dir=-1 s=0.503/1.271 v=0.300 | goal=(0.819 0.000 0.523) fk=(0.847 0.006 0.515) |perr|=0.0301 |rerr|=0.0050 | zdot=+1.000 spin=+57.9deg | ee_link=(0.795 0.198 0.405) |qdot|=7.120 | base->wire 0.804 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595051.575025928] [robot_controller]: [DBG] q    = [x +0.675 y +0.772 bth +79.604 | yaw -80.968 sh -1.004 el +1.539 ft +0.022 wp -1.067 wy -1.952]
+[gazebo-1] [INFO] [1796595051.575031429] [robot_controller]: [DBG] qdot = [x -0.283 y -0.018 bth +5.000 | yaw -5.052 sh -0.191 el -0.047 ft -0.059 wp +0.224 wy +0.052]
+[gazebo-1] [INFO] [1796595051.835255778] [robot_controller]: [DBG] dir=-1 s=0.425/1.271 v=0.300 | goal=(0.747 0.000 0.552) fk=(0.780 0.004 0.536) |perr|=0.0369 |rerr|=0.0293 | zdot=+1.000 spin=+60.9deg | ee_link=(0.703 0.202 0.457) |qdot|=7.537 | base->wire 0.822 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595051.835321618] [robot_controller]: [DBG] q    = [x +0.574 y +0.755 bth +80.904 | yaw -82.247 sh -1.125 el +1.540 ft -0.101 wp -0.828 wy -2.152]
+[gazebo-1] [INFO] [1796595051.835327912] [robot_controller]: [DBG] qdot = [x -0.524 y -0.174 bth +5.000 | yaw -4.597 sh -0.930 el -0.043 ft -0.886 wp +2.097 wy -2.079]
+[gazebo-1] [INFO] [1796595051.916532481] [robot_controller]: Position error (rot): x:0.00, y:0.04, z:0.00, (pose): x:-0.03, y:-0.00, z:0.02
+[gazebo-1] [INFO] [1796595052.096824372] [robot_controller]: [DBG] dir=-1 s=0.347/1.271 v=0.300 | goal=(0.709 0.000 0.618) fk=(0.720 0.011 0.602) |perr|=0.0222 |rerr|=0.0407 | zdot=+0.999 spin=+63.3deg | ee_link=(0.617 0.213 0.598) |qdot|=8.086 | base->wire 0.825 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595052.096886498] [robot_controller]: [DBG] q    = [x +0.432 y +0.680 bth +82.204 | yaw -83.397 sh -1.415 el +1.438 ft -0.610 wp -0.141 wy -2.376]
+[gazebo-1] [INFO] [1796595052.096891640] [robot_controller]: [DBG] qdot = [x -0.446 y -0.352 bth +5.000 | yaw -4.303 sh -1.333 el -0.381 ft -2.606 wp +3.581 wy -0.077]
+[gazebo-1] [INFO] [1796595052.361534611] [robot_controller]: [DBG] dir=-1 s=0.269/1.271 v=0.300 | goal=(0.728 0.000 0.691) fk=(0.600 0.018 0.659) |perr|=0.1326 |rerr|=0.0729 | zdot=+0.997 spin=-110.8deg | ee_link=(0.540 0.231 0.711) |qdot|=8.253 | base->wire 0.830 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595052.361606599] [robot_controller]: [DBG] q    = [x +0.347 y +0.619 bth +83.504 | yaw -84.615 sh -1.569 el +1.219 ft -0.263 wp +0.538 wy -3.547]
+[gazebo-1] [INFO] [1796595052.361612259] [robot_controller]: [DBG] qdot = [x -0.186 y -0.092 bth +5.000 | yaw -5.117 sh -0.075 el -1.019 ft +0.581 wp +2.065 wy -3.352]
+[gazebo-1] [INFO] [1796595052.421836763] [robot_controller]: Position error (rot): x:0.03, y:-0.00, z:-0.04, (pose): x:0.10, y:-0.02, z:0.03
+[gazebo-1] [INFO] [1796595052.621728468] [robot_controller]: [DBG] dir=-1 s=0.192/1.271 v=0.281 | goal=(0.788 0.000 0.738) fk=(0.544 0.033 0.663) |perr|=0.2572 |rerr|=0.0711 | zdot=+0.997 spin=-119.6deg | ee_link=(0.494 0.231 0.762) |qdot|=7.174 | base->wire 0.846 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595052.621787184] [robot_controller]: [DBG] q    = [x +0.330 y +0.625 bth +84.804 | yaw -85.982 sh -1.515 el +0.974 ft -0.081 wp +0.956 wy -4.044]
+[gazebo-1] [INFO] [1796595052.621792961] [robot_controller]: [DBG] qdot = [x +0.074 y +0.086 bth +5.000 | yaw -5.048 sh +0.340 el -0.733 ft +0.240 wp +0.475 wy -0.174]
+[gazebo-1] [INFO] [1796595052.882741716] [robot_controller]: [DBG] dir=-1 s=0.127/1.271 v=0.229 | goal=(0.842 0.000 0.775) fk=(0.596 0.037 0.695) |perr|=0.2620 |rerr|=0.0503 | zdot=+0.999 spin=-117.2deg | ee_link=(0.539 0.239 0.781) |qdot|=7.232 | base->wire 0.832 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595052.882800318] [robot_controller]: [DBG] q    = [x +0.377 y +0.647 bth +86.104 | yaw -87.297 sh -1.435 el +0.807 ft -0.045 wp +0.971 wy -3.972]
+[gazebo-1] [INFO] [1796595052.882827734] [robot_controller]: [DBG] qdot = [x +0.186 y +0.087 bth +5.000 | yaw -5.020 sh +0.268 el -0.421 ft +0.211 wp -0.636 wy +1.170]
+[gazebo-1] [INFO] [1796595052.922630583] [robot_controller]: Position error (rot): x:0.01, y:-0.02, z:-0.01, (pose): x:0.09, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595053.142590934] [robot_controller]: [DBG] dir=-1 s=0.074/1.271 v=0.176 | goal=(0.873 0.000 0.817) fk=(0.652 0.034 0.744) |perr|=0.2345 |rerr|=0.0717 | zdot=+0.997 spin=-114.1deg | ee_link=(0.573 0.241 0.791) |qdot|=7.257 | base->wire 0.820 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595053.142643024] [robot_controller]: [DBG] q    = [x +0.409 y +0.657 bth +87.404 | yaw -88.601 sh -1.381 el +0.701 ft +0.034 wp +0.816 wy -3.586]
+[gazebo-1] [INFO] [1796595053.142648219] [robot_controller]: [DBG] qdot = [x +0.100 y -0.017 bth +5.000 | yaw -5.023 sh +0.123 el -0.393 ft +0.290 wp -0.405 wy +1.417]
+[gazebo-1] [INFO] [1796595053.402612417] [robot_controller]: [DBG] dir=-1 s=0.036/1.271 v=0.124 | goal=(0.880 0.000 0.854) fk=(0.685 0.030 0.791) |perr|=0.2077 |rerr|=0.0956 | zdot=+0.995 spin=-115.3deg | ee_link=(0.590 0.236 0.811) |qdot|=7.058 | base->wire 0.792 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595053.402666334] [robot_controller]: [DBG] q    = [x +0.430 y +0.637 bth +88.704 | yaw -89.897 sh -1.370 el +0.598 ft +0.090 wp +0.784 wy -3.322]
+[gazebo-1] [INFO] [1796595053.402671692] [robot_controller]: [DBG] qdot = [x +0.060 y -0.141 bth +5.000 | yaw -4.928 sh -0.038 el -0.409 ft +0.128 wp +0.200 wy +0.527]
+[gazebo-1] [INFO] [1796595053.423212202] [robot_controller]: Position error (rot): x:0.02, y:-0.04, z:-0.00, (pose): x:0.09, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595053.662734642] [robot_controller]: [DBG] dir=-1 s=0.011/1.271 v=0.070 | goal=(0.880 0.000 0.879) fk=(0.709 0.027 0.825) |perr|=0.1815 |rerr|=0.0459 | zdot=+0.999 spin=+62.1deg | ee_link=(0.603 0.227 0.837) |qdot|=7.028 | base->wire 0.748 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595053.662813152] [robot_controller]: [DBG] q    = [x +0.447 y +0.595 bth +90.004 | yaw -91.172 sh -1.385 el +0.487 ft +0.110 wp +0.877 wy -3.247]
+[gazebo-1] [INFO] [1796595053.662819073] [robot_controller]: [DBG] qdot = [x +0.070 y -0.172 bth +5.000 | yaw -4.891 sh -0.051 el -0.442 ft +0.038 wp +0.470 wy +0.108]
+[gazebo-1] [INFO] [1796595053.923993078] [robot_controller]: [DBG] dir=-1 s=0.000/1.271 v=0.016 | goal=(0.880 0.000 0.890) fk=(0.733 0.023 0.844) |perr|=0.1553 |rerr|=0.0335 | zdot=+0.999 spin=-120.3deg | ee_link=(0.619 0.219 0.856) |qdot|=7.014 | base->wire 0.707 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595053.924056183] [robot_controller]: [DBG] q    = [x +0.464 y +0.556 bth +91.304 | yaw -92.443 sh -1.386 el +0.374 ft +0.117 wp +0.992 wy -3.231]
+[gazebo-1] [INFO] [1796595053.924061799] [robot_controller]: [DBG] qdot = [x +0.053 y -0.107 bth +5.000 | yaw -4.887 sh +0.071 el -0.409 ft +0.020 wp +0.355 wy +0.037]
+[gazebo-1] [INFO] [1796595053.924069416] [robot_controller]: Position error (rot): x:0.02, y:-0.00, z:-0.00, (pose): x:0.09, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595053.963243130] [robot_controller]: [DBG] TURNAROUND at s=0.000, now dir=+1
+[gazebo-1] [INFO] [1796595054.183650069] [robot_controller]: [DBG] dir=+1 s=0.005/1.271 v=0.044 | goal=(0.880 0.000 0.885) fk=(0.758 0.019 0.848) |perr|=0.1291 |rerr|=0.0293 | zdot=+1.000 spin=-122.5deg | ee_link=(0.636 0.210 0.861) |qdot|=7.002 | base->wire 0.693 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595054.183705915] [robot_controller]: [DBG] q    = [x +0.471 y +0.544 bth +92.604 | yaw -93.714 sh -1.344 el +0.282 ft +0.123 wp +1.047 wy -3.225]
+[gazebo-1] [INFO] [1796595054.183711209] [robot_controller]: [DBG] qdot = [x +0.003 y +0.005 bth +5.000 | yaw -4.887 sh +0.235 el -0.288 ft +0.022 wp +0.077 wy -0.001]
+[gazebo-1] [INFO] [1796595054.423675111] [robot_controller]: Position error (rot): x:0.02, y:-0.03, z:0.00, (pose): x:0.09, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595054.443703719] [robot_controller]: [DBG] dir=+1 s=0.024/1.271 v=0.096 | goal=(0.880 0.000 0.866) fk=(0.783 0.015 0.837) |perr|=0.1028 |rerr|=0.0436 | zdot=+0.999 spin=+55.7deg | ee_link=(0.655 0.203 0.855) |qdot|=7.008 | base->wire 0.699 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595054.443764488] [robot_controller]: [DBG] q    = [x +0.470 y +0.551 bth +93.904 | yaw -94.985 sh -1.277 el +0.222 ft +0.126 wp +1.058 wy -3.242]
+[gazebo-1] [INFO] [1796595054.443792004] [robot_controller]: [DBG] qdot = [x +0.001 y +0.034 bth +5.000 | yaw -4.896 sh +0.240 el -0.176 ft -0.012 wp +0.095 wy -0.194]
+[gazebo-1] [INFO] [1796595054.703819395] [robot_controller]: [DBG] dir=+1 s=0.056/1.271 v=0.148 | goal=(0.878 0.000 0.834) fk=(0.803 0.012 0.813) |perr|=0.0786 |rerr|=0.0181 | zdot=+1.000 spin=-124.8deg | ee_link=(0.679 0.198 0.851) |qdot|=7.189 | base->wire 0.693 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595054.703876489] [robot_controller]: [DBG] q    = [x +0.481 y +0.553 bth +95.204 | yaw -96.266 sh -1.242 el +0.186 ft +0.102 wp +1.152 wy -3.358]
+[gazebo-1] [INFO] [1796595054.703882039] [robot_controller]: [DBG] qdot = [x +0.149 y -0.039 bth +5.000 | yaw -5.012 sh -0.049 el -0.099 ft -0.282 wp +0.825 wy -0.874]
+[gazebo-1] [INFO] [1796595054.923825337] [robot_controller]: Position error (rot): x:0.01, y:0.03, z:-0.01, (pose): x:0.06, y:-0.01, z:0.02
+[gazebo-1] [INFO] [1796595054.963898437] [robot_controller]: [DBG] dir=+1 s=0.102/1.271 v=0.200 | goal=(0.859 0.000 0.793) fk=(0.802 0.010 0.777) |perr|=0.0597 |rerr|=0.0281 | zdot=+1.000 spin=-119.7deg | ee_link=(0.720 0.206 0.855) |qdot|=7.479 | base->wire 0.668 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595054.963958197] [robot_controller]: [DBG] q    = [x +0.540 y +0.562 bth +96.504 | yaw -97.605 sh -1.245 el +0.165 ft -0.030 wp +1.365 wy -3.692]
+[gazebo-1] [INFO] [1796595054.963963820] [robot_controller]: [DBG] qdot = [x +0.209 y +0.167 bth +5.000 | yaw -5.240 sh +0.191 el -0.075 ft -0.678 wp +0.479 wy -1.635]
+[gazebo-1] [INFO] [1796595055.223937706] [robot_controller]: [DBG] dir=+1 s=0.161/1.271 v=0.252 | goal=(0.813 0.000 0.756) fk=(0.778 0.009 0.749) |perr|=0.0369 |rerr|=0.0169 | zdot=+1.000 spin=-114.6deg | ee_link=(0.738 0.215 0.836) |qdot|=7.216 | base->wire 0.704 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595055.223995297] [robot_controller]: [DBG] q    = [x +0.563 y +0.618 bth +97.804 | yaw -98.964 sh -1.170 el +0.158 ft -0.147 wp +1.365 wy -3.993]
+[gazebo-1] [INFO] [1796595055.224000726] [robot_controller]: [DBG] qdot = [x -0.051 y +0.225 bth +5.000 | yaw -5.168 sh +0.302 el +0.028 ft -0.071 wp -0.429 wy -0.156]
+[gazebo-1] [INFO] [1796595055.423927066] [robot_controller]: Position error (rot): x:0.00, y:0.01, z:-0.01, (pose): x:0.01, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595055.483966679] [robot_controller]: [DBG] dir=+1 s=0.234/1.271 v=0.300 | goal=(0.753 0.000 0.715) fk=(0.747 0.009 0.724) |perr|=0.0138 |rerr|=0.0313 | zdot=+1.000 spin=-112.0deg | ee_link=(0.710 0.219 0.802) |qdot|=7.273 | base->wire 0.777 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595055.484021813] [robot_controller]: [DBG] q    = [x +0.518 y +0.677 bth +99.104 | yaw -100.280 sh -1.075 el +0.182 ft -0.159 wp +1.203 wy -3.931]
+[gazebo-1] [INFO] [1796595055.484026901] [robot_controller]: [DBG] qdot = [x -0.311 y +0.220 bth +5.000 | yaw -4.981 sh +0.413 el +0.113 ft +0.244 wp -0.957 wy +1.336]
+[gazebo-1] [INFO] [1796595055.743866043] [robot_controller]: [DBG] dir=+1 s=0.312/1.271 v=0.300 | goal=(0.710 0.000 0.653) fk=(0.723 -0.009 0.669) |perr|=0.0230 |rerr|=0.0360 | zdot=+0.999 spin=-110.2deg | ee_link=(0.652 0.204 0.706) |qdot|=7.842 | base->wire 0.907 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595055.743927309] [robot_controller]: [DBG] q    = [x +0.407 y +0.761 bth +100.404 | yaw -101.561 sh -0.860 el +0.226 ft -0.107 wp +0.724 wy -3.289]
+[gazebo-1] [INFO] [1796595055.743932992] [robot_controller]: [DBG] qdot = [x -0.507 y +0.389 bth +5.000 | yaw -4.941 sh +1.089 el +0.033 ft +0.721 wp -2.089 wy +2.367]
+[gazebo-1] [INFO] [1796595055.923952256] [robot_controller]: Position error (rot): x:-0.00, y:-0.03, z:-0.00, (pose): x:0.00, y:-0.00, z:-0.02
+[gazebo-1] [INFO] [1796595056.006319348] [robot_controller]: [DBG] dir=+1 s=0.390/1.271 v=0.300 | goal=(0.723 0.000 0.578) fk=(0.693 0.004 0.591) |perr|=0.0338 |rerr|=0.0307 | zdot=+1.000 spin=+60.7deg | ee_link=(0.588 0.201 0.551) |qdot|=9.713 | base->wire 1.044 m
+[gazebo-1] [INFO] [1796595056.006373148] [robot_controller]: [DBG] q    = [x +0.306 y +0.859 bth +101.704 | yaw -102.870 sh -0.550 el +0.211 ft +0.463 wp +0.099 wy -3.114]
+[gazebo-1] [INFO] [1796595056.006378902] [robot_controller]: [DBG] qdot = [x -0.248 y +0.315 bth +5.000 | yaw -4.994 sh +0.913 el +0.412 ft +5.361 wp -2.640 wy -2.743]
+[gazebo-1] [INFO] [1796595056.266311723] [robot_controller]: [DBG] dir=+1 s=0.468/1.271 v=0.300 | goal=(0.785 0.000 0.534) fk=(0.633 0.025 0.541) |perr|=0.1542 |rerr|=0.0671 | zdot=+0.998 spin=+56.9deg | ee_link=(0.566 0.214 0.434) |qdot|=7.219 | base->wire 1.105 m
+[gazebo-1] [INFO] [1796595056.266395404] [robot_controller]: [DBG] q    = [x +0.273 y +0.909 bth +103.004 | yaw -104.175 sh -0.391 el +0.293 ft +0.280 wp -0.444 wy -2.336]
+[gazebo-1] [INFO] [1796595056.266401907] [robot_controller]: [DBG] qdot = [x +0.012 y +0.055 bth +5.000 | yaw -5.050 sh +0.208 el +0.356 ft +0.743 wp -0.857 wy +0.384]
+[gazebo-1] [INFO] [1796595056.427705779] [robot_controller]: Position error (rot): x:-0.00, y:-0.01, z:-0.01, (pose): x:0.10, y:-0.02, z:-0.00
+[gazebo-1] [INFO] [1796595056.527867033] [robot_controller]: [DBG] dir=+1 s=0.546/1.271 v=0.300 | goal=(0.860 0.000 0.510) fk=(0.667 0.030 0.518) |perr|=0.1958 |rerr|=0.0378 | zdot=+0.999 spin=+54.3deg | ee_link=(0.601 0.213 0.401) |qdot|=7.081 | base->wire 1.088 m
+[gazebo-1] [INFO] [1796595056.527931985] [robot_controller]: [DBG] q    = [x +0.307 y +0.912 bth +104.304 | yaw -105.476 sh -0.377 el +0.374 ft +0.213 wp -0.585 wy -2.232]
+[gazebo-1] [INFO] [1796595056.527937732] [robot_controller]: [DBG] qdot = [x +0.273 y -0.008 bth +5.000 | yaw -4.997 sh +0.090 el +0.081 ft -0.143 wp -0.204 wy +0.117]
+[gazebo-1] [INFO] [1796595056.786985977] [robot_controller]: [DBG] dir=+1 s=0.624/1.271 v=0.300 | goal=(0.934 0.000 0.486) fk=(0.758 0.026 0.494) |perr|=0.1780 |rerr|=0.0336 | zdot=+0.999 spin=+56.9deg | ee_link=(0.697 0.215 0.384) |qdot|=7.128 | base->wire 1.038 m
+[gazebo-1] [INFO] [1796595056.787038547] [robot_controller]: [DBG] q    = [x +0.406 y +0.913 bth +105.604 | yaw -106.779 sh -0.389 el +0.456 ft +0.243 wp -0.621 wy -2.244]
+[gazebo-1] [INFO] [1796595056.787043918] [robot_controller]: [DBG] qdot = [x +0.440 y +0.008 bth +5.000 | yaw -5.032 sh -0.150 el +0.459 ft +0.207 wp -0.079 wy -0.076]
+[gazebo-1] [INFO] [1796595056.926958434] [robot_controller]: Position error (rot): x:-0.00, y:-0.01, z:-0.01, (pose): x:0.10, y:-0.01, z:-0.00
+[gazebo-1] [INFO] [1796595057.047814256] [robot_controller]: [DBG] dir=+1 s=0.702/1.271 v=0.300 | goal=(1.008 0.000 0.462) fk=(0.859 0.023 0.468) |perr|=0.1513 |rerr|=0.0606 | zdot=+0.998 spin=+62.1deg | ee_link=(0.798 0.222 0.378) |qdot|=7.233 | base->wire 0.991 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595057.047898614] [robot_controller]: [DBG] q    = [x +0.513 y +0.912 bth +106.904 | yaw -108.084 sh -0.441 el +0.581 ft +0.275 wp -0.604 wy -2.306]
+[gazebo-1] [INFO] [1796595057.047910370] [robot_controller]: [DBG] qdot = [x +0.319 y -0.013 bth +5.000 | yaw -5.011 sh -0.397 el +0.513 ft -0.306 wp +0.772 wy -0.999]
+[gazebo-1] [INFO] [1796595057.307462104] [robot_controller]: [DBG] dir=+1 s=0.780/1.271 v=0.300 | goal=(1.067 0.000 0.413) fk=(0.947 0.020 0.418) |perr|=0.1210 |rerr|=0.0368 | zdot=+0.999 spin=+67.1deg | ee_link=(0.860 0.228 0.395) |qdot|=7.441 | base->wire 0.955 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595057.307517092] [robot_controller]: [DBG] q    = [x +0.571 y +0.897 bth +108.204 | yaw -109.367 sh -0.544 el +0.729 ft +0.126 wp -0.357 wy -2.788]
+[gazebo-1] [INFO] [1796595057.307522417] [robot_controller]: [DBG] qdot = [x +0.167 y -0.074 bth +5.000 | yaw -4.944 sh -0.226 el +0.469 ft -0.675 wp +0.859 wy -2.104]
+[gazebo-1] [INFO] [1796595057.427196258] [robot_controller]: Position error (rot): x:-0.02, y:0.03, z:-0.00, (pose): x:0.10, y:-0.02, z:-0.00
+[gazebo-1] [INFO] [1796595057.567269052] [robot_controller]: [DBG] dir=+1 s=0.858/1.271 v=0.300 | goal=(1.073 0.000 0.337) fk=(0.981 0.017 0.342) |perr|=0.0936 |rerr|=0.0356 | zdot=+0.999 spin=-115.5deg | ee_link=(0.893 0.221 0.388) |qdot|=7.478 | base->wire 0.923 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595057.567323639] [robot_controller]: [DBG] q    = [x +0.602 y +0.874 bth +109.504 | yaw -110.655 sh -0.592 el +0.847 ft -0.049 wp -0.125 wy -3.330]
+[gazebo-1] [INFO] [1796595057.567329325] [robot_controller]: [DBG] qdot = [x +0.073 y -0.115 bth +5.000 | yaw -4.983 sh -0.220 el +0.452 ft -0.668 wp +1.096 wy -2.043]
+[gazebo-1] [INFO] [1796595057.827489077] [robot_controller]: [DBG] dir=+1 s=0.936/1.271 v=0.300 | goal=(1.026 0.000 0.278) fk=(0.956 0.013 0.281) |perr|=0.0712 |rerr|=0.0337 | zdot=+0.999 spin=-123.6deg | ee_link=(0.897 0.201 0.393) |qdot|=7.153 | base->wire 0.889 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595057.827541773] [robot_controller]: [DBG] q    = [x +0.620 y +0.843 bth +110.804 | yaw -111.968 sh -0.658 el +0.956 ft -0.196 wp +0.172 wy -3.766]
+[gazebo-1] [INFO] [1796595057.827547008] [robot_controller]: [DBG] qdot = [x -0.017 y -0.094 bth +5.000 | yaw -5.036 sh -0.252 el +0.577 ft -0.379 wp +0.292 wy -0.406]
+[gazebo-1] [INFO] [1796595057.927201040] [robot_controller]: Position error (rot): x:-0.01, y:-0.01, z:0.01, (pose): x:0.06, y:-0.01, z:-0.00
+[gazebo-1] [INFO] [1796595058.087216831] [robot_controller]: [DBG] dir=+1 s=1.014/1.271 v=0.300 | goal=(0.962 0.000 0.233) fk=(0.918 0.012 0.238) |perr|=0.0455 |rerr|=0.0098 | zdot=+1.000 spin=-125.5deg | ee_link=(0.859 0.196 0.357) |qdot|=7.075 | base->wire 0.887 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595058.087272061] [robot_controller]: [DBG] q    = [x +0.584 y +0.829 bth +112.104 | yaw -113.266 sh -0.641 el +1.053 ft -0.277 wp +0.094 wy -3.713]
+[gazebo-1] [INFO] [1796595058.087277600] [robot_controller]: [DBG] qdot = [x -0.276 y -0.053 bth +5.000 | yaw -4.950 sh +0.196 el +0.279 ft +0.095 wp -0.559 wy +0.198]
+[gazebo-1] [INFO] [1796595058.347270880] [robot_controller]: [DBG] dir=+1 s=1.090/1.271 v=0.273 | goal=(0.909 0.000 0.180) fk=(0.879 0.010 0.189) |perr|=0.0337 |rerr|=0.0431 | zdot=+0.999 spin=-122.4deg | ee_link=(0.779 0.201 0.261) |qdot|=7.841 | base->wire 0.917 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595058.347328663] [robot_controller]: [DBG] q    = [x +0.485 y +0.817 bth +113.404 | yaw -114.530 sh -0.501 el +1.134 ft -0.177 wp -0.386 wy -3.395]
+[gazebo-1] [INFO] [1796595058.347333857] [robot_controller]: [DBG] qdot = [x -0.397 y -0.055 bth +5.000 | yaw -4.830 sh +1.120 el -0.138 ft -0.130 wp -2.399 wy +2.437]
+[gazebo-1] [INFO] [1796595058.427367968] [robot_controller]: Position error (rot): x:-0.01, y:-0.03, z:0.00, (pose): x:0.03, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595058.607364078] [robot_controller]: [DBG] dir=+1 s=1.153/1.271 v=0.221 | goal=(0.900 0.000 0.118) fk=(0.864 0.022 0.118) |perr|=0.0424 |rerr|=0.0163 | zdot=+1.000 spin=+48.5deg | ee_link=(0.714 0.191 0.139) |qdot|=7.103 | base->wire 0.923 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595058.607425591] [robot_controller]: [DBG] q    = [x +0.413 y +0.784 bth +114.704 | yaw -115.805 sh -0.266 el +1.130 ft -0.334 wp -0.877 wy -2.930]
+[gazebo-1] [INFO] [1796595058.607431000] [robot_controller]: [DBG] qdot = [x -0.138 y -0.156 bth +5.000 | yaw -4.908 sh +0.492 el +0.071 ft -0.422 wp -0.871 wy +0.373]
+[gazebo-1] [INFO] [1796595058.867001128] [robot_controller]: [DBG] dir=+1 s=1.204/1.271 v=0.168 | goal=(0.900 0.000 0.068) fk=(0.867 0.018 0.068) |perr|=0.0377 |rerr|=0.0078 | zdot=+1.000 spin=+43.1deg | ee_link=(0.702 0.173 0.087) |qdot|=7.104 | base->wire 0.892 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595058.867056578] [robot_controller]: [DBG] q    = [x +0.407 y +0.743 bth +116.004 | yaw -117.098 sh -0.173 el +1.161 ft -0.404 wp -1.021 wy -2.918]
+[gazebo-1] [INFO] [1796595058.867061922] [robot_controller]: [DBG] qdot = [x +0.073 y -0.133 bth +5.000 | yaw -5.004 sh +0.251 el +0.262 ft +0.012 wp -0.480 wy -0.201]
+[gazebo-1] [INFO] [1796595058.926964623] [robot_controller]: Position error (rot): x:-0.01, y:0.00, z:0.00, (pose): x:0.03, y:-0.02, z:-0.00
+[gazebo-1] [INFO] [1796595059.127028856] [robot_controller]: [DBG] dir=+1 s=1.240/1.271 v=0.115 | goal=(0.900 0.000 0.031) fk=(0.875 0.014 0.031) |perr|=0.0291 |rerr|=0.0060 | zdot=+1.000 spin=-138.0deg | ee_link=(0.707 0.166 0.049) |qdot|=7.091 | base->wire 0.855 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595059.127088850] [robot_controller]: [DBG] q    = [x +0.425 y +0.711 bth +117.304 | yaw -118.399 sh -0.114 el +1.223 ft -0.400 wp -1.136 wy -2.964]
+[gazebo-1] [INFO] [1796595059.127094094] [robot_controller]: [DBG] qdot = [x +0.065 y -0.111 bth +5.000 | yaw -5.001 sh +0.195 el +0.209 ft +0.023 wp -0.393 wy -0.149]
+[gazebo-1] [INFO] [1796595059.387036109] [robot_controller]: [DBG] dir=+1 s=1.263/1.271 v=0.062 | goal=(0.900 0.000 0.008) fk=(0.878 0.011 0.020) |perr|=0.0276 |rerr|=0.0065 | zdot=+1.000 spin=+41.8deg | ee_link=(0.709 0.162 0.038) |qdot|=7.079 | base->wire 0.825 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595059.387091785] [robot_controller]: [DBG] q    = [x +0.441 y +0.686 bth +118.604 | yaw -119.702 sh -0.115 el +1.316 ft -0.393 wp -1.224 wy -2.997]
+[gazebo-1] [INFO] [1796595059.387097218] [robot_controller]: [DBG] qdot = [x +0.053 y -0.080 bth +5.000 | yaw -4.998 sh +0.141 el +0.145 ft +0.030 wp -0.280 wy -0.109]
+[gazebo-1] [INFO] [1796595059.427073820] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:-0.00, (pose): x:0.02, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595059.646617726] [robot_controller]: [DBG] TURNAROUND at s=1.271, now dir=-1
+[gazebo-1] [INFO] [1796595059.647086272] [robot_controller]: [DBG] dir=-1 s=1.271/1.271 v=0.000 | goal=(0.900 0.000 0.000) fk=(0.877 0.009 0.019) |perr|=0.0305 |rerr|=0.0096 | zdot=+1.000 spin=+42.1deg | ee_link=(0.710 0.160 0.037) |qdot|=7.067 | base->wire 0.805 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595059.647119669] [robot_controller]: [DBG] q    = [x +0.453 y +0.669 bth +119.904 | yaw -121.008 sh -0.130 el +1.395 ft -0.385 wp -1.281 wy -3.021]
+[gazebo-1] [INFO] [1796595059.647124883] [robot_controller]: [DBG] qdot = [x +0.036 y -0.043 bth +5.000 | yaw -4.991 sh +0.026 el +0.108 ft +0.031 wp -0.131 wy -0.061]
+[gazebo-1] [INFO] [1796595059.907008671] [robot_controller]: [DBG] dir=-1 s=1.264/1.271 v=0.052 | goal=(0.900 0.000 0.007) fk=(0.880 0.006 0.021) |perr|=0.0248 |rerr|=0.0104 | zdot=+1.000 spin=+42.5deg | ee_link=(0.713 0.159 0.040) |qdot|=7.064 | base->wire 0.795 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595059.907069184] [robot_controller]: [DBG] q    = [x +0.460 y +0.662 bth +121.204 | yaw -122.308 sh -0.144 el +1.430 ft -0.377 wp -1.298 wy -3.031]
+[gazebo-1] [INFO] [1796595059.907074599] [robot_controller]: [DBG] qdot = [x +0.018 y -0.011 bth +5.000 | yaw -4.987 sh -0.115 el +0.111 ft +0.029 wp +0.005 wy -0.017]
+[gazebo-1] [INFO] [1796595059.927004713] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:-0.00, (pose): x:0.02, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595060.166966090] [robot_controller]: [DBG] dir=-1 s=1.243/1.271 v=0.104 | goal=(0.900 0.000 0.028) fk=(0.885 0.005 0.037) |perr|=0.0185 |rerr|=0.0077 | zdot=+1.000 spin=-137.2deg | ee_link=(0.719 0.158 0.057) |qdot|=7.069 | base->wire 0.793 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595060.167023709] [robot_controller]: [DBG] q    = [x +0.463 y +0.662 bth +122.504 | yaw -123.605 sh -0.191 el +1.462 ft -0.370 wp -1.282 wy -3.031]
+[gazebo-1] [INFO] [1796595060.167029038] [robot_controller]: [DBG] qdot = [x +0.004 y +0.012 bth +5.000 | yaw -4.986 sh -0.260 el +0.137 ft +0.025 wp +0.122 wy +0.023]
+[gazebo-1] [INFO] [1796595060.426986642] [robot_controller]: [DBG] dir=-1 s=1.209/1.271 v=0.156 | goal=(0.900 0.000 0.062) fk=(0.888 0.004 0.069) |perr|=0.0139 |rerr|=0.0060 | zdot=+1.000 spin=-136.8deg | ee_link=(0.723 0.159 0.088) |qdot|=7.078 | base->wire 0.797 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595060.427049407] [robot_controller]: [DBG] q    = [x +0.463 y +0.667 bth +123.804 | yaw -124.901 sh -0.274 el +1.501 ft -0.364 wp -1.241 wy -3.019]
+[gazebo-1] [INFO] [1796595060.427055148] [robot_controller]: [DBG] qdot = [x -0.003 y +0.024 bth +5.000 | yaw -4.987 sh -0.386 el +0.161 ft +0.025 wp +0.198 wy +0.076]
+[gazebo-1] [INFO] [1796595060.427062395] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:0.00, (pose): x:0.01, y:-0.00, z:-0.01
+[gazebo-1] [INFO] [1796595060.687173127] [robot_controller]: [DBG] dir=-1 s=1.161/1.271 v=0.208 | goal=(0.900 0.000 0.110) fk=(0.891 0.003 0.114) |perr|=0.0104 |rerr|=0.0075 | zdot=+1.000 spin=+43.8deg | ee_link=(0.728 0.160 0.132) |qdot|=7.102 | base->wire 0.804 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595060.687239293] [robot_controller]: [DBG] q    = [x +0.462 y +0.674 bth +125.104 | yaw -126.198 sh -0.392 el +1.546 ft -0.358 wp -1.173 wy -2.996]
+[gazebo-1] [INFO] [1796595060.687244800] [robot_controller]: [DBG] qdot = [x -0.002 y +0.029 bth +5.000 | yaw -4.987 sh -0.578 el +0.200 ft +0.007 wp +0.442 wy +0.037]
+[gazebo-1] [INFO] [1796595060.927433952] [robot_controller]: Position error (rot): x:-0.00, y:0.03, z:0.00, (pose): x:0.01, y:-0.00, z:-0.00
+[gazebo-1] [INFO] [1796595060.947294864] [robot_controller]: [DBG] dir=-1 s=1.100/1.271 v=0.260 | goal=(0.906 0.000 0.171) fk=(0.895 0.004 0.173) |perr|=0.0113 |rerr|=0.0326 | zdot=+0.999 spin=-135.4deg | ee_link=(0.747 0.163 0.238) |qdot|=7.890 | base->wire 0.802 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595060.947361540] [robot_controller]: [DBG] q    = [x +0.474 y +0.680 bth +126.404 | yaw -127.490 sh -0.663 el +1.621 ft -0.401 wp -0.774 wy -3.122]
+[gazebo-1] [INFO] [1796595060.947367286] [robot_controller]: [DBG] qdot = [x +0.162 y +0.018 bth +5.000 | yaw -4.981 sh -1.405 el +0.133 ft -0.777 wp +2.998 wy -0.909]
+[gazebo-1] [INFO] [1796595061.207240290] [robot_controller]: [DBG] dir=-1 s=1.025/1.271 v=0.300 | goal=(0.952 0.000 0.227) fk=(0.908 0.009 0.234) |perr|=0.0456 |rerr|=0.0401 | zdot=+0.999 spin=-135.1deg | ee_link=(0.825 0.169 0.373) |qdot|=7.130 | base->wire 0.764 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595061.207328231] [robot_controller]: [DBG] q    = [x +0.547 y +0.677 bth +127.704 | yaw -128.775 sh -0.966 el +1.605 ft -0.759 wp -0.054 wy -3.154]
+[gazebo-1] [INFO] [1796595061.207334484] [robot_controller]: [DBG] qdot = [x +0.423 y -0.001 bth +5.000 | yaw -4.897 sh -0.427 el -0.108 ft -0.059 wp +1.094 wy -0.531]
+[gazebo-1] [INFO] [1796595061.427028092] [robot_controller]: Position error (rot): x:-0.00, y:0.01, z:0.00, (pose): x:0.03, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595061.467146428] [robot_controller]: [DBG] dir=-1 s=0.947/1.271 v=0.300 | goal=(1.016 0.000 0.271) fk=(0.984 0.009 0.278) |perr|=0.0337 |rerr|=0.0097 | zdot=+1.000 spin=-131.2deg | ee_link=(0.913 0.179 0.410) |qdot|=7.086 | base->wire 0.735 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595061.467206642] [robot_controller]: [DBG] q    = [x +0.633 y +0.685 bth +129.004 | yaw -130.070 sh -1.032 el +1.567 ft -0.761 wp +0.047 wy -3.176]
+[gazebo-1] [INFO] [1796595061.467212077] [robot_controller]: [DBG] qdot = [x +0.258 y +0.043 bth +5.000 | yaw -5.005 sh -0.128 el -0.211 ft +0.049 wp +0.035 wy +0.159]
+[gazebo-1] [INFO] [1796595061.727184296] [robot_controller]: [DBG] dir=-1 s=0.869/1.271 v=0.300 | goal=(1.070 0.000 0.326) fk=(1.064 0.010 0.336) |perr|=0.0151 |rerr|=0.0372 | zdot=+0.999 spin=-128.8deg | ee_link=(0.944 0.187 0.414) |qdot|=7.675 | base->wire 0.740 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595061.727240762] [robot_controller]: [DBG] q    = [x +0.669 y +0.702 bth +130.304 | yaw -131.384 sh -1.021 el +1.536 ft -0.511 wp -0.270 wy -3.042]
+[gazebo-1] [INFO] [1796595061.727246197] [robot_controller]: [DBG] qdot = [x -0.002 y +0.088 bth +5.000 | yaw -5.045 sh +0.310 el -0.151 ft +2.066 wp -1.987 wy +0.337]
+[gazebo-1] [INFO] [1796595061.927125924] [robot_controller]: Position error (rot): x:0.00, y:-0.04, z:0.00, (pose): x:0.00, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595061.987113876] [robot_controller]: [DBG] dir=-1 s=0.791/1.271 v=0.300 | goal=(1.071 0.000 0.403) fk=(1.068 0.008 0.411) |perr|=0.0123 |rerr|=0.0410 | zdot=+0.999 spin=+50.1deg | ee_link=(0.925 0.182 0.381) |qdot|=7.812 | base->wire 0.764 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595061.987176225] [robot_controller]: [DBG] q    = [x +0.659 y +0.725 bth +131.604 | yaw -132.719 sh -0.917 el +1.484 ft -0.292 wp -0.803 wy -2.636]
+[gazebo-1] [INFO] [1796595061.987181469] [robot_controller]: [DBG] qdot = [x +0.053 y +0.108 bth +5.000 | yaw -5.248 sh +0.503 el -0.222 ft +0.834 wp -2.118 wy +1.729]
+[gazebo-1] [INFO] [1796595062.247134783] [robot_controller]: [DBG] dir=-1 s=0.713/1.271 v=0.300 | goal=(1.019 0.000 0.458) fk=(1.015 0.007 0.465) |perr|=0.0108 |rerr|=0.0821 | zdot=+0.997 spin=+47.6deg | ee_link=(0.929 0.174 0.338) |qdot|=7.586 | base->wire 0.781 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595062.247187555] [robot_controller]: [DBG] q    = [x +0.702 y +0.756 bth +132.904 | yaw -134.103 sh -0.795 el +1.430 ft -0.025 wp -1.277 wy -2.172]
+[gazebo-1] [INFO] [1796595062.247193233] [robot_controller]: [DBG] qdot = [x +0.209 y +0.107 bth +5.000 | yaw -5.360 sh +0.106 el -0.021 ft +1.004 wp -0.746 wy +1.476]
+[gazebo-1] [INFO] [1796595062.427338414] [robot_controller]: Position error (rot): x:0.00, y:-0.01, z:0.00, (pose): x:-0.01, y:-0.01, z:-0.00
+[gazebo-1] [INFO] [1796595062.507265755] [robot_controller]: [DBG] dir=-1 s=0.635/1.271 v=0.300 | goal=(0.945 0.000 0.482) fk=(0.969 0.006 0.480) |perr|=0.0246 |rerr|=0.0055 | zdot=+1.000 spin=+54.1deg | ee_link=(0.912 0.189 0.359) |qdot|=7.215 | base->wire 0.790 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595062.507326763] [robot_controller]: [DBG] q    = [x +0.725 y +0.771 bth +134.204 | yaw -135.465 sh -0.866 el +1.479 ft +0.083 wp -1.209 wy -2.035]
+[gazebo-1] [INFO] [1796595062.507332228] [robot_controller]: [DBG] qdot = [x -0.050 y -0.002 bth +5.000 | yaw -5.115 sh -0.541 el +0.455 ft +0.186 wp +0.597 wy -0.021]
+[gazebo-1] [INFO] [1796595062.767077459] [robot_controller]: [DBG] dir=-1 s=0.557/1.271 v=0.300 | goal=(0.870 0.000 0.506) fk=(0.899 0.006 0.501) |perr|=0.0299 |rerr|=0.0031 | zdot=+1.000 spin=+57.9deg | ee_link=(0.846 0.198 0.391) |qdot|=7.139 | base->wire 0.799 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595062.767133835] [robot_controller]: [DBG] q    = [x +0.682 y +0.768 bth +135.504 | yaw -136.796 sh -0.965 el +1.526 ft +0.087 wp -1.096 wy -2.024]
+[gazebo-1] [INFO] [1796595062.767163210] [robot_controller]: [DBG] qdot = [x -0.262 y -0.012 bth +5.000 | yaw -5.076 sh -0.224 el -0.019 ft -0.043 wp +0.272 wy +0.051]
+[gazebo-1] [INFO] [1796595062.927002282] [robot_controller]: Position error (rot): x:0.00, y:-0.00, z:0.00, (pose): x:-0.02, y:-0.01, z:0.00
+[gazebo-1] [INFO] [1796595063.027129954] [robot_controller]: [DBG] dir=-1 s=0.479/1.271 v=0.300 | goal=(0.796 0.000 0.530) fk=(0.818 0.005 0.526) |perr|=0.0228 |rerr|=0.0088 | zdot=+1.000 spin=+57.9deg | ee_link=(0.764 0.197 0.417) |qdot|=7.129 | base->wire 0.817 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595063.027184574] [robot_controller]: [DBG] q    = [x +0.611 y +0.764 bth +136.804 | yaw -138.112 sh -1.018 el +1.519 ft +0.072 wp -1.032 wy -2.014]
+[gazebo-1] [INFO] [1796595063.027189586] [robot_controller]: [DBG] qdot = [x -0.332 y -0.032 bth +5.000 | yaw -5.033 sh -0.268 el -0.023 ft -0.284 wp +0.408 wy -0.258]
+[gazebo-1] [INFO] [1796595063.287286860] [robot_controller]: [DBG] dir=-1 s=0.401/1.271 v=0.300 | goal=(0.730 0.000 0.569) fk=(0.755 0.003 0.557) |perr|=0.0283 |rerr|=0.0376 | zdot=+0.999 spin=+63.2deg | ee_link=(0.667 0.205 0.503) |qdot|=7.632 | base->wire 0.838 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595063.287339849] [robot_controller]: [DBG] q    = [x +0.494 y +0.733 bth +138.104 | yaw -139.358 sh -1.210 el +1.498 ft -0.082 wp -0.591 wy -2.401]
+[gazebo-1] [INFO] [1796595063.287345286] [robot_controller]: [DBG] qdot = [x -0.553 y -0.255 bth +5.000 | yaw -4.542 sh -1.061 el -0.351 ft -0.908 wp +2.498 wy -1.982]
+[gazebo-1] [INFO] [1796595063.427212601] [robot_controller]: Position error (rot): x:0.01, y:0.04, z:0.00, (pose): x:-0.01, y:-0.01, z:0.01
+[gazebo-1] [INFO] [1796595063.547240828] [robot_controller]: [DBG] dir=-1 s=0.323/1.271 v=0.300 | goal=(0.708 0.000 0.641) fk=(0.666 0.009 0.627) |perr|=0.0449 |rerr|=0.0410 | zdot=+0.999 spin=-110.9deg | ee_link=(0.586 0.220 0.646) |qdot|=7.961 | base->wire 0.830 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595063.547301181] [robot_controller]: [DBG] q    = [x +0.381 y +0.647 bth +139.404 | yaw -140.527 sh -1.493 el +1.367 ft -0.560 wp +0.154 wy -2.652]
+[gazebo-1] [INFO] [1796595063.547306287] [robot_controller]: [DBG] qdot = [x -0.294 y -0.274 bth +5.000 | yaw -4.676 sh -0.729 el -0.861 ft -0.392 wp +2.923 wy -2.524]
+[gazebo-1] [INFO] [1796595063.808340556] [robot_controller]: [DBG] dir=-1 s=0.245/1.271 v=0.300 | goal=(0.744 0.000 0.708) fk=(0.576 0.028 0.669) |perr|=0.1741 |rerr|=0.0937 | zdot=+0.996 spin=-117.1deg | ee_link=(0.511 0.229 0.750) |qdot|=7.625 | base->wire 0.829 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595063.808397716] [robot_controller]: [DBG] q    = [x +0.336 y +0.607 bth +140.704 | yaw -141.842 sh -1.567 el +1.074 ft -0.083 wp +0.804 wy -3.814]
+[gazebo-1] [INFO] [1796595063.808403266] [robot_controller]: [DBG] qdot = [x -0.034 y -0.014 bth +5.000 | yaw -5.364 sh +0.238 el -0.873 ft -1.425 wp +0.598 wy -1.074]
+[gazebo-1] [INFO] [1796595063.928362215] [robot_controller]: Position error (rot): x:0.01, y:0.02, z:-0.02, (pose): x:0.10, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595064.068440150] [robot_controller]: [DBG] dir=-1 s=0.171/1.271 v=0.265 | goal=(0.806 0.000 0.750) fk=(0.574 0.040 0.683) |perr|=0.2448 |rerr|=0.0528 | zdot=+0.999 spin=-120.6deg | ee_link=(0.514 0.235 0.782) |qdot|=7.153 | base->wire 0.828 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595064.068498775] [robot_controller]: [DBG] q    = [x +0.359 y +0.626 bth +142.004 | yaw -143.195 sh -1.493 el +0.871 ft -0.020 wp +1.028 wy -4.013]
+[gazebo-1] [INFO] [1796595064.068504355] [robot_controller]: [DBG] qdot = [x +0.226 y +0.084 bth +5.000 | yaw -5.039 sh +0.377 el -0.733 ft -0.092 wp +0.165 wy +0.055]
+[gazebo-1] [INFO] [1796595064.328102662] [robot_controller]: [DBG] dir=-1 s=0.109/1.271 v=0.213 | goal=(0.855 0.000 0.787) fk=(0.642 0.037 0.723) |perr|=0.2254 |rerr|=0.0449 | zdot=+0.999 spin=-114.6deg | ee_link=(0.576 0.243 0.791) |qdot|=7.312 | base->wire 0.809 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595064.328154637] [robot_controller]: [DBG] q    = [x +0.421 y +0.651 bth +143.304 | yaw -144.511 sh -1.415 el +0.741 ft -0.007 wp +0.920 wy -3.819]
+[gazebo-1] [INFO] [1796595064.328159904] [robot_controller]: [DBG] qdot = [x +0.146 y +0.060 bth +5.000 | yaw -5.030 sh +0.250 el -0.427 ft +0.287 wp -0.652 wy +1.546]
+[gazebo-1] [INFO] [1796595064.428088590] [robot_controller]: Position error (rot): x:0.02, y:0.00, z:-0.01, (pose): x:0.09, y:-0.02, z:0.03
+[gazebo-1] [INFO] [1796595064.588089875] [robot_controller]: [DBG] dir=-1 s=0.061/1.271 v=0.160 | goal=(0.877 0.000 0.829) fk=(0.690 0.033 0.773) |perr|=0.1981 |rerr|=0.0408 | zdot=+0.999 spin=-113.2deg | ee_link=(0.606 0.242 0.803) |qdot|=7.196 | base->wire 0.791 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595064.588145735] [robot_controller]: [DBG] q    = [x +0.453 y +0.653 bth +144.604 | yaw -145.820 sh -1.372 el +0.633 ft +0.066 wp +0.798 wy -3.430]
+[gazebo-1] [INFO] [1796595064.588151111] [robot_controller]: [DBG] qdot = [x +0.100 y -0.065 bth +5.000 | yaw -5.012 sh +0.066 el -0.407 ft +0.219 wp -0.178 wy +1.185]
+[gazebo-1] [INFO] [1796595064.848120174] [robot_controller]: [DBG] dir=-1 s=0.027/1.271 v=0.108 | goal=(0.880 0.000 0.863) fk=(0.718 0.029 0.816) |perr|=0.1716 |rerr|=0.0386 | zdot=+0.999 spin=+64.5deg | ee_link=(0.621 0.234 0.827) |qdot|=7.035 | base->wire 0.753 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595064.848173394] [robot_controller]: [DBG] q    = [x +0.472 y +0.620 bth +145.904 | yaw -147.107 sh -1.374 el +0.524 ft +0.105 wp +0.825 wy -3.237]
+[gazebo-1] [INFO] [1796595064.848178588] [robot_controller]: [DBG] qdot = [x +0.059 y -0.176 bth +5.000 | yaw -4.900 sh -0.065 el -0.439 ft +0.085 wp +0.366 wy +0.327]
+[gazebo-1] [INFO] [1796595064.928073668] [robot_controller]: Position error (rot): x:0.02, y:0.00, z:0.00, (pose): x:0.09, y:-0.02, z:0.03
+[gazebo-1] [INFO] [1796595065.108082225] [robot_controller]: [DBG] dir=-1 s=0.006/1.271 v=0.054 | goal=(0.880 0.000 0.884) fk=(0.742 0.025 0.844) |perr|=0.1455 |rerr|=0.0425 | zdot=+0.999 spin=-118.2deg | ee_link=(0.635 0.224 0.852) |qdot|=7.026 | base->wire 0.704 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595065.108139708] [robot_controller]: [DBG] q    = [x +0.489 y +0.572 bth +147.204 | yaw -148.379 sh -1.391 el +0.407 ft +0.118 wp +0.947 wy -3.194]
+[gazebo-1] [INFO] [1796595065.108145303] [robot_controller]: [DBG] qdot = [x +0.073 y -0.179 bth +5.000 | yaw -4.884 sh -0.039 el -0.460 ft +0.023 wp +0.515 wy +0.052]
+[gazebo-1] [INFO] [1796595065.327653595] [robot_controller]: [DBG] TURNAROUND at s=0.000, now dir=+1
+[gazebo-1] [INFO] [1796595065.368095120] [robot_controller]: [DBG] dir=+1 s=0.000/1.271 v=0.008 | goal=(0.880 0.000 0.890) fk=(0.767 0.020 0.858) |perr|=0.1194 |rerr|=0.0401 | zdot=+0.999 spin=-120.6deg | ee_link=(0.651 0.215 0.868) |qdot|=7.008 | base->wire 0.665 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595065.368158711] [robot_controller]: [DBG] q    = [x +0.506 y +0.535 bth +148.504 | yaw -149.648 sh -1.385 el +0.296 ft +0.123 wp +1.059 wy -3.187]
+[gazebo-1] [INFO] [1796595065.368164524] [robot_controller]: [DBG] qdot = [x +0.038 y -0.069 bth +5.000 | yaw -4.885 sh +0.141 el -0.389 ft +0.015 wp +0.279 wy +0.007]
+[gazebo-1] [INFO] [1796595065.428096201] [robot_controller]: Position error (rot): x:0.02, y:0.03, z:-0.00, (pose): x:0.09, y:-0.02, z:0.03
+[gazebo-1] [INFO] [1796595065.628322185] [robot_controller]: [DBG] dir=+1 s=0.010/1.271 v=0.060 | goal=(0.880 0.000 0.880) fk=(0.791 0.016 0.856) |perr|=0.0933 |rerr|=0.0229 | zdot=+1.000 spin=+57.4deg | ee_link=(0.669 0.207 0.868) |qdot|=7.004 | base->wire 0.658 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595065.628382632] [robot_controller]: [DBG] q    = [x +0.510 y +0.530 bth +149.804 | yaw -150.918 sh -1.331 el +0.211 ft +0.127 wp +1.099 wy -3.191]
+[gazebo-1] [INFO] [1796595065.628388149] [robot_controller]: [DBG] qdot = [x -0.011 y +0.036 bth +5.000 | yaw -4.889 sh +0.275 el -0.253 ft +0.014 wp +0.030 wy -0.057]
+[gazebo-1] [INFO] [1796595065.916583602] [robot_controller]: [DBG] dir=+1 s=0.033/1.271 v=0.112 | goal=(0.880 0.000 0.857) fk=(0.812 0.012 0.840) |perr|=0.0715 |rerr|=0.0264 | zdot=+1.000 spin=-124.1deg | ee_link=(0.686 0.200 0.859) |qdot|=7.028 | base->wire 0.673 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595065.916639048] [robot_controller]: [DBG] q    = [x +0.505 y +0.544 bth +151.104 | yaw -152.192 sh -1.259 el +0.160 ft +0.126 wp +1.110 wy -3.234]
+[gazebo-1] [INFO] [1796595065.916644586] [robot_controller]: [DBG] qdot = [x -0.007 y +0.049 bth +5.000 | yaw -4.915 sh +0.224 el -0.135 ft -0.049 wp +0.176 wy -0.356]
+[gazebo-1] [INFO] [1796595065.956587966] [robot_controller]: Position error (rot): x:0.01, y:-0.02, z:-0.00, (pose): x:0.07, y:-0.01, z:0.02
+[gazebo-1] [INFO] [1796595066.176686486] [robot_controller]: [DBG] dir=+1 s=0.069/1.271 v=0.164 | goal=(0.875 0.000 0.822) fk=(0.823 0.010 0.809) |perr|=0.0545 |rerr|=0.0418 | zdot=+0.999 spin=-122.9deg | ee_link=(0.709 0.200 0.858) |qdot|=7.336 | base->wire 0.663 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595066.176745799] [robot_controller]: [DBG] q    = [x +0.525 y +0.547 bth +152.404 | yaw -153.489 sh -1.242 el +0.135 ft +0.075 wp +1.252 wy -3.421]
+[gazebo-1] [INFO] [1796595066.176751192] [robot_controller]: [DBG] qdot = [x +0.210 y +0.015 bth +5.000 | yaw -5.126 sh -0.050 el -0.070 ft -0.467 wp +0.874 wy -1.224]
+[gazebo-1] [INFO] [1796595066.436929364] [robot_controller]: [DBG] dir=+1 s=0.119/1.271 v=0.216 | goal=(0.848 0.000 0.780) fk=(0.809 0.008 0.771) |perr|=0.0409 |rerr|=0.0678 | zdot=+0.998 spin=-116.3deg | ee_link=(0.747 0.211 0.852) |qdot|=7.413 | base->wire 0.666 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595066.437010983] [robot_controller]: [DBG] q    = [x +0.577 y +0.582 bth +153.704 | yaw -154.845 sh -1.208 el +0.121 ft -0.078 wp +1.396 wy -3.816]
+[gazebo-1] [INFO] [1796595066.437017528] [robot_controller]: [DBG] qdot = [x +0.101 y +0.235 bth +5.000 | yaw -5.225 sh +0.206 el +0.185 ft -0.588 wp -0.075 wy -1.472]
+[gazebo-1] [INFO] [1796595066.456852025] [robot_controller]: Position error (rot): x:0.01, y:0.08, z:-0.01, (pose): x:0.04, y:-0.01, z:0.01
+[gazebo-1] [INFO] [1796595066.699098524] [robot_controller]: [DBG] dir=+1 s=0.182/1.271 v=0.268 | goal=(0.796 0.000 0.744) fk=(0.780 0.009 0.747) |perr|=0.0189 |rerr|=0.0091 | zdot=+1.000 spin=-112.2deg | ee_link=(0.745 0.219 0.826) |qdot|=7.131 | base->wire 0.722 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595066.699160375] [robot_controller]: [DBG] q    = [x +0.572 y +0.643 bth +155.004 | yaw -156.189 sh -1.133 el +0.149 ft -0.153 wp +1.304 wy -3.991]
+[gazebo-1] [INFO] [1796595066.699166014] [robot_controller]: [DBG] qdot = [x -0.158 y +0.208 bth +5.000 | yaw -5.040 sh +0.379 el -0.005 ft -0.109 wp -0.466 wy +0.060]
+[gazebo-1] [INFO] [1796595066.960160085] [robot_controller]: [DBG] dir=+1 s=0.258/1.271 v=0.300 | goal=(0.735 0.000 0.700) fk=(0.743 0.000 0.712) |perr|=0.0146 |rerr|=0.0198 | zdot=+1.000 spin=-110.9deg | ee_link=(0.697 0.212 0.780) |qdot|=7.607 | base->wire 0.807 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595066.960224294] [robot_controller]: [DBG] q    = [x +0.500 y +0.701 bth +156.304 | yaw -157.493 sh -1.015 el +0.182 ft -0.124 wp +1.087 wy -3.790]
+[gazebo-1] [INFO] [1796595066.960230055] [robot_controller]: [DBG] qdot = [x -0.418 y +0.266 bth +5.000 | yaw -4.853 sh +0.741 el -0.052 ft +0.176 wp -1.529 wy +2.481]
+[gazebo-1] [INFO] [1796595066.960237430] [robot_controller]: Position error (rot): x:0.00, y:-0.02, z:-0.00, (pose): x:-0.01, y:-0.00, z:-0.01
+[gazebo-1] [INFO] [1796595067.220232053] [robot_controller]: [DBG] dir=+1 s=0.336/1.271 v=0.300 | goal=(0.708 0.000 0.628) fk=(0.719 0.000 0.648) |perr|=0.0224 |rerr|=0.0390 | zdot=+0.999 spin=+65.4deg | ee_link=(0.625 0.206 0.666) |qdot|=7.969 | base->wire 0.957 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595067.220289079] [robot_controller]: [DBG] q    = [x +0.371 y +0.798 bth +157.604 | yaw -158.769 sh -0.758 el +0.192 ft +0.043 wp +0.571 wy -3.177]
+[gazebo-1] [INFO] [1796595067.220294680] [robot_controller]: [DBG] qdot = [x -0.449 y +0.419 bth +5.000 | yaw -5.036 sh +1.235 el +0.004 ft +2.042 wp -2.483 wy +0.951]
+[gazebo-1] [INFO] [1796595067.460261425] [robot_controller]: Position error (rot): x:-0.01, y:-0.03, z:-0.01, (pose): x:0.07, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595067.480200420] [robot_controller]: [DBG] dir=+1 s=0.414/1.271 v=0.300 | goal=(0.739 0.000 0.559) fk=(0.657 0.007 0.565) |perr|=0.0824 |rerr|=0.0353 | zdot=+0.999 spin=+62.9deg | ee_link=(0.569 0.208 0.506) |qdot|=9.084 | base->wire 1.078 m
+[gazebo-1] [INFO] [1796595067.480263740] [robot_controller]: [DBG] q    = [x +0.285 y +0.886 bth +158.904 | yaw -160.078 sh -0.473 el +0.211 ft +0.602 wp -0.068 wy -3.033]
+[gazebo-1] [INFO] [1796595067.480269180] [robot_controller]: [DBG] qdot = [x -0.190 y +0.236 bth +5.000 | yaw -4.977 sh +0.550 el +0.231 ft -2.204 wp -1.907 wy +4.879]
+[gazebo-1] [INFO] [1796595067.740340474] [robot_controller]: [DBG] dir=+1 s=0.492/1.271 v=0.300 | goal=(0.809 0.000 0.526) fk=(0.617 0.031 0.539) |perr|=0.1949 |rerr|=0.0493 | zdot=+0.999 spin=+54.2deg | ee_link=(0.550 0.214 0.423) |qdot|=7.334 | base->wire 1.114 m
+[gazebo-1] [INFO] [1796595067.740398184] [robot_controller]: [DBG] q    = [x +0.267 y +0.917 bth +160.204 | yaw -161.392 sh -0.373 el +0.296 ft +0.201 wp -0.507 wy -2.217]
+[gazebo-1] [INFO] [1796595067.740403578] [robot_controller]: [DBG] qdot = [x +0.071 y +0.015 bth +5.000 | yaw -5.042 sh +0.129 el +0.133 ft -1.158 wp -0.879 wy +1.104]
+[gazebo-1] [INFO] [1796595067.960300759] [robot_controller]: Position error (rot): x:-0.01, y:-0.01, z:-0.02, (pose): x:0.10, y:-0.02, z:-0.01
+[gazebo-1] [INFO] [1796595068.000402904] [robot_controller]: [DBG] dir=+1 s=0.570/1.271 v=0.300 | goal=(0.883 0.000 0.502) fk=(0.669 0.037 0.516) |perr|=0.2177 |rerr|=0.0495 | zdot=+0.999 spin=+52.4deg | ee_link=(0.599 0.216 0.394) |qdot|=7.068 | base->wire 1.088 m
+[gazebo-1] [INFO] [1796595068.000498011] [robot_controller]: [DBG] q    = [x +0.317 y +0.918 bth +161.504 | yaw -162.693 sh -0.384 el +0.411 ft +0.131 wp -0.633 wy -2.151]
+[gazebo-1] [INFO] [1796595068.000504201] [robot_controller]: [DBG] qdot = [x +0.330 y -0.004 bth +5.000 | yaw -4.977 sh -0.003 el +0.215 ft +0.142 wp -0.105 wy -0.101]
+[gazebo-1] [INFO] [1796595068.260013635] [robot_controller]: [DBG] dir=+1 s=0.648/1.271 v=0.300 | goal=(0.957 0.000 0.478) fk=(0.763 0.033 0.491) |perr|=0.1971 |rerr|=0.0439 | zdot=+0.999 spin=+56.6deg | ee_link=(0.699 0.221 0.381) |qdot|=7.130 | base->wire 1.036 m
+[gazebo-1] [INFO] [1796595068.260071721] [robot_controller]: [DBG] q    = [x +0.425 y +0.921 bth +162.804 | yaw -164.001 sh -0.414 el +0.517 ft +0.183 wp -0.650 wy -2.176]
+[gazebo-1] [INFO] [1796595068.260077044] [robot_controller]: [DBG] qdot = [x +0.444 y +0.007 bth +5.000 | yaw -5.037 sh -0.148 el +0.441 ft +0.213 wp -0.032 wy -0.097]
+[gazebo-1] [INFO] [1796595068.460171823] [robot_controller]: Position error (rot): x:-0.01, y:-0.03, z:-0.02, (pose): x:0.10, y:-0.02, z:-0.01
+[gazebo-1] [INFO] [1796595068.520250106] [robot_controller]: [DBG] dir=+1 s=0.726/1.271 v=0.300 | goal=(1.030 0.000 0.452) fk=(0.868 0.029 0.460) |perr|=0.1653 |rerr|=0.0408 | zdot=+0.999 spin=+64.0deg | ee_link=(0.795 0.231 0.389) |qdot|=7.427 | base->wire 0.992 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595068.520307313] [robot_controller]: [DBG] q    = [x +0.522 y +0.917 bth +164.104 | yaw -165.297 sh -0.495 el +0.655 ft +0.185 wp -0.533 wy -2.354]
+[gazebo-1] [INFO] [1796595068.520312838] [robot_controller]: [DBG] qdot = [x +0.243 y -0.063 bth +5.000 | yaw -4.957 sh -0.479 el +0.569 ft -0.630 wp +1.130 wy -1.818]
+[gazebo-1] [INFO] [1796595068.780010010] [robot_controller]: [DBG] dir=+1 s=0.804/1.271 v=0.300 | goal=(1.075 0.000 0.390) fk=(0.941 0.025 0.398) |perr|=0.1367 |rerr|=0.0381 | zdot=+0.999 spin=+67.1deg | ee_link=(0.849 0.233 0.399) |qdot|=7.428 | base->wire 0.956 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595068.780065434] [robot_controller]: [DBG] q    = [x +0.569 y +0.897 bth +165.404 | yaw -166.576 sh -0.581 el +0.786 ft +0.014 wp -0.276 wy -2.899]
+[gazebo-1] [INFO] [1796595068.780071227] [robot_controller]: [DBG] qdot = [x +0.142 y -0.083 bth +5.000 | yaw -4.943 sh -0.165 el +0.440 ft -0.677 wp +0.828 wy -2.085]
+[gazebo-1] [INFO] [1796595068.960044047] [robot_controller]: Position error (rot): x:-0.02, y:0.03, z:0.01, (pose): x:0.10, y:-0.02, z:-0.01
+[gazebo-1] [INFO] [1796595069.040372231] [robot_controller]: [DBG] dir=+1 s=0.882/1.271 v=0.300 | goal=(1.064 0.000 0.315) fk=(0.956 0.021 0.322) |perr|=0.1096 |rerr|=0.0371 | zdot=+0.999 spin=-117.4deg | ee_link=(0.877 0.221 0.393) |qdot|=7.530 | base->wire 0.922 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595069.040441896] [robot_controller]: [DBG] q    = [x +0.595 y +0.870 bth +166.704 | yaw -167.866 sh -0.628 el +0.900 ft -0.162 wp -0.023 wy -3.435]
+[gazebo-1] [INFO] [1796595069.040447543] [robot_controller]: [DBG] qdot = [x +0.099 y -0.132 bth +5.000 | yaw -5.011 sh -0.276 el +0.435 ft -0.675 wp +1.304 wy -2.035]
+[gazebo-1] [INFO] [1796595069.300239893] [robot_controller]: [DBG] dir=+1 s=0.960/1.271 v=0.300 | goal=(1.006 0.000 0.264) fk=(0.928 0.017 0.271) |perr|=0.0804 |rerr|=0.0216 | zdot=+1.000 spin=-123.9deg | ee_link=(0.874 0.205 0.387) |qdot|=7.140 | base->wire 0.893 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595069.300301064] [robot_controller]: [DBG] q    = [x +0.604 y +0.842 bth +168.004 | yaw -169.175 sh -0.674 el +1.009 ft -0.288 wp +0.160 wy -3.707]
+[gazebo-1] [INFO] [1796595069.300306494] [robot_controller]: [DBG] qdot = [x -0.095 y -0.057 bth +5.000 | yaw -5.021 sh +0.063 el +0.432 ft -0.462 wp -0.427 wy +0.414]
+[gazebo-1] [INFO] [1796595069.460007044] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:0.01, (pose): x:0.06, y:-0.02, z:-0.01
+[gazebo-1] [INFO] [1796595069.561239161] [robot_controller]: [DBG] dir=+1 s=1.038/1.271 v=0.300 | goal=(0.942 0.000 0.219) fk=(0.886 0.015 0.225) |perr|=0.0578 |rerr|=0.0293 | zdot=+1.000 spin=-125.3deg | ee_link=(0.821 0.199 0.341) |qdot|=7.322 | base->wire 0.899 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595069.561299988] [robot_controller]: [DBG] q    = [x +0.549 y +0.828 bth +169.304 | yaw -170.467 sh -0.634 el +1.099 ft -0.309 wp +0.014 wy -3.626]
+[gazebo-1] [INFO] [1796595069.561344491] [robot_controller]: [DBG] qdot = [x -0.350 y -0.023 bth +5.000 | yaw -4.967 sh +0.459 el +0.298 ft +0.323 wp -1.591 wy +0.935]
+[gazebo-1] [INFO] [1796595069.822853593] [robot_controller]: [DBG] dir=+1 s=1.111/1.271 v=0.257 | goal=(0.902 0.000 0.160) fk=(0.856 0.015 0.167) |perr|=0.0490 |rerr|=0.0334 | zdot=+0.999 spin=-123.5deg | ee_link=(0.740 0.204 0.217) |qdot|=7.636 | base->wire 0.931 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595069.822908932] [robot_controller]: [DBG] q    = [x +0.447 y +0.814 bth +170.604 | yaw -171.727 sh -0.425 el +1.147 ft -0.216 wp -0.582 wy -3.185]
+[gazebo-1] [INFO] [1796595069.822914079] [robot_controller]: [DBG] qdot = [x -0.305 y -0.103 bth +5.000 | yaw -4.856 sh +0.984 el -0.118 ft -0.423 wp -2.032 wy +2.082]
+[gazebo-1] [INFO] [1796595069.962986555] [robot_controller]: Position error (rot): x:-0.01, y:-0.03, z:0.00, (pose): x:0.05, y:-0.02, z:-0.00
+[gazebo-1] [INFO] [1796595070.082567420] [robot_controller]: [DBG] dir=+1 s=1.171/1.271 v=0.204 | goal=(0.900 0.000 0.100) fk=(0.852 0.025 0.102) |perr|=0.0546 |rerr|=0.0139 | zdot=+1.000 spin=+45.2deg | ee_link=(0.692 0.186 0.121) |qdot|=7.042 | base->wire 0.921 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595070.082622427] [robot_controller]: [DBG] q    = [x +0.399 y +0.773 bth +171.904 | yaw -173.012 sh -0.240 el +1.150 ft -0.399 wp -0.941 wy -2.891]
+[gazebo-1] [INFO] [1796595070.082627600] [robot_controller]: [DBG] qdot = [x -0.045 y -0.163 bth +5.000 | yaw -4.913 sh +0.332 el +0.124 ft -0.201 wp -0.515 wy -0.016]
+[gazebo-1] [INFO] [1796595070.342169236] [robot_controller]: [DBG] dir=+1 s=1.216/1.271 v=0.152 | goal=(0.900 0.000 0.055) fk=(0.861 0.019 0.056) |perr|=0.0438 |rerr|=0.0102 | zdot=+1.000 spin=-137.5deg | ee_link=(0.694 0.172 0.075) |qdot|=7.098 | base->wire 0.882 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595070.342221821] [robot_controller]: [DBG] q    = [x +0.410 y +0.733 bth +173.204 | yaw -174.307 sh -0.163 el +1.204 ft -0.415 wp -1.070 wy -2.930]
+[gazebo-1] [INFO] [1796595070.342227033] [robot_controller]: [DBG] qdot = [x +0.076 y -0.132 bth +5.000 | yaw -4.999 sh +0.247 el +0.235 ft +0.015 wp -0.457 wy -0.192]
+[gazebo-1] [INFO] [1796595070.462166425] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:0.00, (pose): x:0.03, y:-0.02, z:-0.00
+[gazebo-1] [INFO] [1796595070.602146443] [robot_controller]: [DBG] dir=+1 s=1.248/1.271 v=0.099 | goal=(0.900 0.000 0.023) fk=(0.870 0.015 0.022) |perr|=0.0337 |rerr|=0.0079 | zdot=+1.000 spin=-138.4deg | ee_link=(0.700 0.165 0.041) |qdot|=7.085 | base->wire 0.846 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595070.602214770] [robot_controller]: [DBG] q    = [x +0.429 y +0.702 bth +174.504 | yaw -175.607 sh -0.106 el +1.259 ft -0.410 wp -1.178 wy -2.974]
+[gazebo-1] [INFO] [1796595070.602220054] [robot_controller]: [DBG] qdot = [x +0.064 y -0.104 bth +5.000 | yaw -4.997 sh +0.178 el +0.182 ft +0.026 wp -0.352 wy -0.139]
+[gazebo-1] [INFO] [1796595070.862307994] [robot_controller]: [DBG] dir=+1 s=1.267/1.271 v=0.045 | goal=(0.900 0.000 0.004) fk=(0.871 0.012 0.019) |perr|=0.0345 |rerr|=0.0119 | zdot=+1.000 spin=+41.6deg | ee_link=(0.702 0.162 0.038) |qdot|=7.073 | base->wire 0.818 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595070.862365113] [robot_controller]: [DBG] q    = [x +0.444 y +0.679 bth +175.804 | yaw -176.912 sh -0.125 el +1.363 ft -0.402 wp -1.255 wy -3.005]
+[gazebo-1] [INFO] [1796595070.862370524] [robot_controller]: [DBG] qdot = [x +0.051 y -0.071 bth +5.000 | yaw -4.992 sh +0.123 el +0.116 ft +0.031 wp -0.238 wy -0.099]
+[gazebo-1] [INFO] [1796595070.962242581] [robot_controller]: Position error (rot): x:-0.01, y:-0.01, z:-0.00, (pose): x:0.03, y:-0.01, z:-0.02
+[gazebo-1] [INFO] [1796595071.041823765] [robot_controller]: [DBG] TURNAROUND at s=1.271, now dir=-1
+[gazebo-1] [INFO] [1796595071.122246625] [robot_controller]: [DBG] dir=-1 s=1.270/1.271 v=0.016 | goal=(0.900 0.000 0.001) fk=(0.870 0.009 0.016) |perr|=0.0351 |rerr|=0.0189 | zdot=+1.000 spin=+42.2deg | ee_link=(0.702 0.161 0.037) |qdot|=7.061 | base->wire 0.800 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595071.122313140] [robot_controller]: [DBG] q    = [x +0.455 y +0.665 bth +177.104 | yaw -178.220 sh -0.137 el +1.429 ft -0.394 wp -1.299 wy -3.025]
+[gazebo-1] [INFO] [1796595071.122320688] [robot_controller]: [DBG] qdot = [x +0.033 y -0.032 bth +5.000 | yaw -4.984 sh -0.011 el +0.089 ft +0.031 wp -0.085 wy -0.047]
+[gazebo-1] [INFO] [1796595071.382312712] [robot_controller]: [DBG] dir=-1 s=1.259/1.271 v=0.068 | goal=(0.900 0.000 0.012) fk=(0.876 0.007 0.023) |perr|=0.0271 |rerr|=0.0152 | zdot=+1.000 spin=+42.4deg | ee_link=(0.709 0.159 0.043) |qdot|=7.062 | base->wire 0.793 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595071.382406377] [robot_controller]: [DBG] q    = [x +0.462 y +0.660 bth +178.404 | yaw -179.516 sh -0.157 el +1.455 ft -0.386 wp -1.305 wy -3.032]
+[gazebo-1] [INFO] [1796595071.382413258] [robot_controller]: [DBG] qdot = [x +0.015 y -0.002 bth +5.000 | yaw -4.983 sh -0.159 el +0.106 ft +0.028 wp +0.047 wy -0.003]
+[gazebo-1] [INFO] [1796595071.462244564] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:-0.00, (pose): x:0.02, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595071.642202110] [robot_controller]: [DBG] dir=-1 s=1.234/1.271 v=0.120 | goal=(0.900 0.000 0.037) fk=(0.882 0.005 0.044) |perr|=0.0206 |rerr|=0.0115 | zdot=+1.000 spin=-137.3deg | ee_link=(0.715 0.159 0.065) |qdot|=7.069 | base->wire 0.793 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595071.642278561] [robot_controller]: [DBG] q    = [x +0.464 y +0.662 bth +179.704 | yaw -180.812 sh -0.216 el +1.487 ft -0.379 wp -1.279 wy -3.028]
+[gazebo-1] [INFO] [1796595071.642284657] [robot_controller]: [DBG] qdot = [x +0.003 y +0.017 bth +5.000 | yaw -4.983 sh -0.301 el +0.137 ft +0.025 wp +0.152 wy +0.041]
+[gazebo-1] [INFO] [1796595071.902196980] [robot_controller]: [DBG] dir=-1 s=1.196/1.271 v=0.172 | goal=(0.900 0.000 0.076) fk=(0.886 0.004 0.080) |perr|=0.0156 |rerr|=0.0091 | zdot=+1.000 spin=+43.1deg | ee_link=(0.721 0.159 0.100) |qdot|=7.080 | base->wire 0.798 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595071.902255165] [robot_controller]: [DBG] q    = [x +0.464 y +0.668 bth +181.004 | yaw -182.108 sh -0.309 el +1.525 ft -0.373 wp -1.231 wy -3.010]
+[gazebo-1] [INFO] [1796595071.902260862] [robot_controller]: [DBG] qdot = [x -0.002 y +0.026 bth +5.000 | yaw -4.985 sh -0.425 el +0.162 ft +0.026 wp +0.227 wy +0.095]
+[gazebo-1] [INFO] [1796595071.962230312] [robot_controller]: Position error (rot): x:-0.01, y:-0.00, z:-0.00, (pose): x:0.01, y:-0.00, z:-0.00
+[gazebo-1] [INFO] [1796595072.162177805] [robot_controller]: [DBG] dir=-1 s=1.144/1.271 v=0.224 | goal=(0.900 0.000 0.127) fk=(0.889 0.003 0.130) |perr|=0.0119 |rerr|=0.0232 | zdot=+1.000 spin=-136.1deg | ee_link=(0.726 0.160 0.153) |qdot|=7.203 | base->wire 0.804 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595072.162235083] [robot_controller]: [DBG] q    = [x +0.464 y +0.676 bth +182.304 | yaw -183.404 sh -0.449 el +1.574 ft -0.370 wp -1.127 wy -2.998]
+[gazebo-1] [INFO] [1796595072.162240327] [robot_controller]: [DBG] qdot = [x +0.011 y +0.034 bth +5.000 | yaw -4.975 sh -0.880 el +0.279 ft -0.072 wp +1.095 wy -0.284]
+[gazebo-1] [INFO] [1796595072.422421607] [robot_controller]: [DBG] dir=-1 s=1.078/1.271 v=0.276 | goal=(0.915 0.000 0.190) fk=(0.895 0.007 0.191) |perr|=0.0206 |rerr|=0.0332 | zdot=+0.999 spin=-136.7deg | ee_link=(0.762 0.162 0.289) |qdot|=8.189 | base->wire 0.793 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595072.422506634] [robot_controller]: [DBG] q    = [x +0.492 y +0.679 bth +183.604 | yaw -184.693 sh -0.787 el +1.634 ft -0.507 wp -0.517 wy -3.158]
+[gazebo-1] [INFO] [1796595072.422514767] [robot_controller]: [DBG] qdot = [x +0.243 y -0.018 bth +5.000 | yaw -4.968 sh -1.562 el +0.112 ft -2.012 wp +3.280 wy +0.226]
+[gazebo-1] [INFO] [1796595072.462459395] [robot_controller]: Position error (rot): x:-0.01, y:0.04, z:0.00, (pose): x:0.03, y:-0.01, z:-0.00
+[gazebo-1] [INFO] [1796595072.686201244] [robot_controller]: [DBG] dir=-1 s=1.001/1.271 v=0.300 | goal=(0.972 0.000 0.240) fk=(0.932 0.008 0.248) |perr|=0.0417 |rerr|=0.0068 | zdot=+1.000 spin=-133.7deg | ee_link=(0.857 0.172 0.386) |qdot|=7.108 | base->wire 0.751 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595072.686271290] [robot_controller]: [DBG] q    = [x +0.581 y +0.679 bth +184.904 | yaw -185.977 sh -0.995 el +1.600 ft -0.797 wp -0.002 wy -3.145]
+[gazebo-1] [INFO] [1796595072.686277511] [robot_controller]: [DBG] qdot = [x +0.343 y +0.042 bth +5.000 | yaw -5.025 sh -0.238 el -0.128 ft -0.015 wp +0.283 wy -0.049]
+[gazebo-1] [INFO] [1796595072.946101791] [robot_controller]: [DBG] dir=-1 s=0.923/1.271 v=0.300 | goal=(1.036 0.000 0.285) fk=(1.007 0.007 0.291) |perr|=0.0307 |rerr|=0.0351 | zdot=+0.999 spin=-130.0deg | ee_link=(0.930 0.180 0.416) |qdot|=7.252 | base->wire 0.733 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595072.946164740] [robot_controller]: [DBG] q    = [x +0.653 y +0.690 bth +186.204 | yaw -187.278 sh -1.037 el +1.552 ft -0.789 wp +0.018 wy -3.109]
+[gazebo-1] [INFO] [1796595072.946195764] [robot_controller]: [DBG] qdot = [x +0.177 y +0.072 bth +5.000 | yaw -5.093 sh -0.021 el -0.153 ft +0.220 wp -0.889 wy +0.871]
+[gazebo-1] [INFO] [1796595072.966176807] [robot_controller]: Position error (rot): x:-0.00, y:0.03, z:0.00, (pose): x:0.03, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595073.206034209] [robot_controller]: [DBG] dir=-1 s=0.845/1.271 v=0.300 | goal=(1.076 0.000 0.350) fk=(1.072 0.008 0.359) |perr|=0.0130 |rerr|=0.0449 | zdot=+0.999 spin=-128.8deg | ee_link=(0.937 0.184 0.406) |qdot|=7.684 | base->wire 0.747 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595073.206093476] [robot_controller]: [DBG] q    = [x +0.668 y +0.710 bth +187.504 | yaw -188.601 sh -0.995 el +1.521 ft -0.470 wp -0.433 wy -2.900]
+[gazebo-1] [INFO] [1796595073.206098740] [robot_controller]: [DBG] qdot = [x -0.084 y +0.082 bth +5.000 | yaw -5.127 sh +0.395 el -0.234 ft +0.607 wp -2.051 wy +1.721]
+[gazebo-1] [INFO] [1796595073.466040975] [robot_controller]: [DBG] dir=-1 s=0.767/1.271 v=0.300 | goal=(1.060 0.000 0.424) fk=(1.056 0.007 0.432) |perr|=0.0115 |rerr|=0.0427 | zdot=+0.999 spin=+46.9deg | ee_link=(0.916 0.172 0.363) |qdot|=7.843 | base->wire 0.770 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595073.466095176] [robot_controller]: [DBG] q    = [x +0.665 y +0.733 bth +188.804 | yaw -189.954 sh -0.864 el +1.456 ft -0.274 wp -0.997 wy -2.465]
+[gazebo-1] [INFO] [1796595073.466100421] [robot_controller]: [DBG] qdot = [x +0.123 y +0.099 bth +5.000 | yaw -5.277 sh +0.554 el -0.218 ft +1.056 wp -2.132 wy +1.622]
+[gazebo-1] [INFO] [1796595073.466107972] [robot_controller]: Position error (rot): x:0.00, y:-0.04, z:0.00, (pose): x:0.00, y:-0.01, z:-0.01
+[gazebo-1] [INFO] [1796595073.726127986] [robot_controller]: [DBG] dir=-1 s=0.689/1.271 v=0.300 | goal=(0.996 0.000 0.466) fk=(0.992 0.007 0.471) |perr|=0.0101 |rerr|=0.0409 | zdot=+0.999 spin=+45.3deg | ee_link=(0.921 0.168 0.327) |qdot|=7.380 | base->wire 0.782 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595073.726191578] [robot_controller]: [DBG] q    = [x +0.717 y +0.760 bth +190.104 | yaw -191.344 sh -0.771 el +1.425 ft +0.001 wp -1.376 wy -2.056]
+[gazebo-1] [INFO] [1796595073.726197261] [robot_controller]: [DBG] qdot = [x +0.148 y +0.084 bth +5.000 | yaw -5.306 sh -0.366 el +0.405 ft +0.623 wp +0.208 wy +0.742]
+[gazebo-1] [INFO] [1796595073.966135255] [robot_controller]: Position error (rot): x:-0.00, y:-0.00, z:-0.00, (pose): x:-0.03, y:0.00, z:0.02
+[gazebo-1] [INFO] [1796595073.986170663] [robot_controller]: [DBG] dir=-1 s=0.611/1.271 v=0.300 | goal=(0.922 0.000 0.490) fk=(0.950 -0.004 0.471) |perr|=0.0338 |rerr|=0.0044 | zdot=+1.000 spin=+57.3deg | ee_link=(0.896 0.187 0.361) |qdot|=7.204 | base->wire 0.788 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595073.986229182] [robot_controller]: [DBG] q    = [x +0.724 y +0.768 bth +191.404 | yaw -192.688 sh -0.881 el +1.498 ft +0.083 wp -1.159 wy -2.021]
+[gazebo-1] [INFO] [1796595073.986234551] [robot_controller]: [DBG] qdot = [x -0.112 y -0.003 bth +5.000 | yaw -5.125 sh -0.499 el +0.352 ft +0.084 wp +0.498 wy +0.008]
+[gazebo-1] [INFO] [1796595074.245884440] [robot_controller]: [DBG] dir=-1 s=0.533/1.271 v=0.300 | goal=(0.848 0.000 0.514) fk=(0.873 -0.002 0.498) |perr|=0.0302 |rerr|=0.0030 | zdot=+1.000 spin=+59.3deg | ee_link=(0.821 0.193 0.394) |qdot|=7.133 | base->wire 0.801 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595074.245944212] [robot_controller]: [DBG] q    = [x +0.669 y +0.767 bth +192.704 | yaw -194.016 sh -0.967 el +1.522 ft +0.075 wp -1.064 wy -2.006]
+[gazebo-1] [INFO] [1796595074.245949562] [robot_controller]: [DBG] qdot = [x -0.261 y -0.009 bth +5.000 | yaw -5.069 sh -0.227 el -0.022 ft -0.031 wp +0.245 wy +0.072]
+[gazebo-1] [INFO] [1796595074.466183898] [robot_controller]: Position error (rot): x:-0.00, y:-0.02, z:-0.00, (pose): x:-0.02, y:0.00, z:0.01
+[gazebo-1] [INFO] [1796595074.506160696] [robot_controller]: [DBG] dir=-1 s=0.455/1.271 v=0.300 | goal=(0.774 0.000 0.538) fk=(0.795 -0.000 0.524) |perr|=0.0249 |rerr|=0.0363 | zdot=+0.999 spin=+59.8deg | ee_link=(0.734 0.195 0.426) |qdot|=7.251 | base->wire 0.821 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595074.506219069] [robot_controller]: [DBG] q    = [x +0.590 y +0.760 bth +194.004 | yaw -195.326 sh -1.043 el +1.525 ft +0.030 wp -0.965 wy -2.049]
+[gazebo-1] [INFO] [1796595074.506247758] [robot_controller]: [DBG] qdot = [x -0.411 y -0.052 bth +5.000 | yaw -4.911 sh -0.497 el -0.107 ft -0.626 wp +1.196 wy -1.102]
+[gazebo-1] [INFO] [1796595074.768441588] [robot_controller]: [DBG] dir=-1 s=0.377/1.271 v=0.300 | goal=(0.717 0.000 0.589) fk=(0.735 -0.000 0.573) |perr|=0.0239 |rerr|=0.0284 | zdot=+1.000 spin=+64.5deg | ee_link=(0.641 0.204 0.544) |qdot|=7.578 | base->wire 0.840 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595074.768498640] [robot_controller]: [DBG] q    = [x +0.460 y +0.715 bth +195.304 | yaw -196.536 sh -1.277 el +1.447 ft -0.165 wp -0.373 wy -2.543]
+[gazebo-1] [INFO] [1796595074.768504292] [robot_controller]: [DBG] qdot = [x -0.470 y -0.313 bth +5.000 | yaw -4.496 sh -1.100 el -0.402 ft -1.794 wp +2.501 wy -1.023]
+[gazebo-1] [INFO] [1796595074.968362188] [robot_controller]: Position error (rot): x:0.02, y:0.04, z:-0.00, (pose): x:0.05, y:-0.00, z:0.02
+[gazebo-1] [INFO] [1796595075.028440329] [robot_controller]: [DBG] dir=-1 s=0.299/1.271 v=0.300 | goal=(0.713 0.000 0.665) fk=(0.632 0.002 0.639) |perr|=0.0857 |rerr|=0.0374 | zdot=+0.999 spin=-108.4deg | ee_link=(0.568 0.217 0.673) |qdot|=8.200 | base->wire 0.825 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595075.028496019] [robot_controller]: [DBG] q    = [x +0.369 y +0.632 bth +196.604 | yaw -197.729 sh -1.521 el +1.303 ft -0.430 wp +0.325 wy -3.014]
+[gazebo-1] [INFO] [1796595075.028501375] [robot_controller]: [DBG] qdot = [x -0.211 y -0.214 bth +5.000 | yaw -4.937 sh -0.388 el -1.254 ft +0.077 wp +2.483 wy -3.144]
+[gazebo-1] [INFO] [1796595075.288365438] [robot_controller]: [DBG] dir=-1 s=0.221/1.271 v=0.300 | goal=(0.763 0.000 0.722) fk=(0.548 0.008 0.656) |perr|=0.2259 |rerr|=0.0431 | zdot=+0.999 spin=-116.0deg | ee_link=(0.507 0.211 0.750) |qdot|=7.552 | base->wire 0.823 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595075.288423262] [robot_controller]: [DBG] q    = [x +0.345 y +0.608 bth +197.904 | yaw -199.087 sh -1.533 el +1.042 ft -0.153 wp +0.875 wy -3.890]
+[gazebo-1] [INFO] [1796595075.288428999] [robot_controller]: [DBG] qdot = [x +0.049 y +0.046 bth +5.000 | yaw -5.131 sh +0.318 el -1.078 ft +0.705 wp +1.471 wy -1.332]
+[gazebo-1] [INFO] [1796595075.470343077] [robot_controller]: Position error (rot): x:-0.00, y:0.00, z:0.00, (pose): x:0.09, y:-0.00, z:0.03
+[gazebo-1] [INFO] [1796595075.550544193] [robot_controller]: [DBG] dir=-1 s=0.150/1.271 v=0.249 | goal=(0.823 0.000 0.762) fk=(0.586 0.013 0.681) |perr|=0.2504 |rerr|=0.0233 | zdot=+1.000 spin=-115.7deg | ee_link=(0.547 0.216 0.773) |qdot|=7.143 | base->wire 0.810 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595075.550593649] [robot_controller]: [DBG] q    = [x +0.389 y +0.629 bth +199.204 | yaw -200.411 sh -1.442 el +0.848 ft -0.120 wp +0.972 wy -3.951]
+[gazebo-1] [INFO] [1796595075.550599043] [robot_controller]: [DBG] qdot = [x +0.310 y +0.070 bth +5.000 | yaw -5.026 sh +0.214 el -0.498 ft -0.140 wp -0.259 wy +0.540]
+[gazebo-1] [INFO] [1796595075.810323011] [robot_controller]: [DBG] dir=-1 s=0.093/1.271 v=0.197 | goal=(0.865 0.000 0.800) fk=(0.654 0.012 0.728) |perr|=0.2226 |rerr|=0.0168 | zdot=+1.000 spin=-110.0deg | ee_link=(0.600 0.224 0.786) |qdot|=7.327 | base->wire 0.789 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595075.810379049] [robot_controller]: [DBG] q    = [x +0.446 y +0.645 bth +200.504 | yaw -201.723 sh -1.389 el +0.730 ft -0.079 wp +0.855 wy -3.629]
+[gazebo-1] [INFO] [1796595075.810384395] [robot_controller]: [DBG] qdot = [x +0.149 y +0.003 bth +5.000 | yaw -5.053 sh +0.127 el -0.446 ft +0.291 wp -0.370 wy +1.638]
+[gazebo-1] [INFO] [1796595075.970379572] [robot_controller]: Position error (rot): x:-0.00, y:-0.01, z:0.00, (pose): x:0.09, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595076.070404177] [robot_controller]: [DBG] dir=-1 s=0.049/1.271 v=0.144 | goal=(0.879 0.000 0.841) fk=(0.694 0.010 0.778) |perr|=0.1955 |rerr|=0.0432 | zdot=+0.999 spin=-109.4deg | ee_link=(0.623 0.224 0.809) |qdot|=7.109 | base->wire 0.760 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595076.070461571] [robot_controller]: [DBG] q    = [x +0.476 y +0.631 bth +201.804 | yaw -203.029 sh -1.375 el +0.614 ft -0.016 wp +0.819 wy -3.277]
+[gazebo-1] [INFO] [1796595076.070467096] [robot_controller]: [DBG] qdot = [x +0.069 y -0.117 bth +5.000 | yaw -4.952 sh -0.018 el -0.452 ft +0.177 wp +0.134 wy +0.861]
+[gazebo-1] [INFO] [1796595076.330355020] [robot_controller]: [DBG] dir=-1 s=0.019/1.271 v=0.091 | goal=(0.880 0.000 0.871) fk=(0.720 0.009 0.817) |perr|=0.1691 |rerr|=0.0127 | zdot=+1.000 spin=+67.9deg | ee_link=(0.635 0.219 0.836) |qdot|=7.011 | base->wire 0.720 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595076.330433428] [robot_controller]: [DBG] q    = [x +0.489 y +0.591 bth +203.104 | yaw -204.302 sh -1.387 el +0.493 ft +0.017 wp +0.899 wy -3.155]
+[gazebo-1] [INFO] [1796595076.330439705] [robot_controller]: [DBG] qdot = [x +0.051 y -0.177 bth +5.000 | yaw -4.863 sh -0.061 el -0.478 ft +0.072 wp +0.457 wy +0.154]
+[gazebo-1] [INFO] [1796595076.470360971] [robot_controller]: Position error (rot): x:-0.00, y:0.01, z:-0.00, (pose): x:0.09, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595076.590344884] [robot_controller]: [DBG] dir=-1 s=0.003/1.271 v=0.037 | goal=(0.880 0.000 0.887) fk=(0.744 0.008 0.843) |perr|=0.1429 |rerr|=0.0179 | zdot=+1.000 spin=-114.9deg | ee_link=(0.649 0.213 0.860) |qdot|=7.005 | base->wire 0.675 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595076.590407238] [robot_controller]: [DBG] q    = [x +0.504 y +0.547 bth +204.404 | yaw -205.566 sh -1.397 el +0.369 ft +0.030 wp +1.025 wy -3.142]
+[gazebo-1] [INFO] [1796595076.590412955] [robot_controller]: [DBG] qdot = [x +0.057 y -0.144 bth +5.000 | yaw -4.861 sh +0.014 el -0.464 ft +0.035 wp +0.452 wy -0.013]
+[gazebo-1] [INFO] [1796595076.729922211] [robot_controller]: [DBG] TURNAROUND at s=0.000, now dir=+1
+[gazebo-1] [INFO] [1796595076.850321648] [robot_controller]: [DBG] dir=+1 s=0.002/1.271 v=0.024 | goal=(0.880 0.000 0.888) fk=(0.769 0.007 0.853) |perr|=0.1167 |rerr|=0.0155 | zdot=+1.000 spin=-117.4deg | ee_link=(0.665 0.207 0.870) |qdot|=6.992 | base->wire 0.651 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595076.850381575] [robot_controller]: [DBG] q    = [x +0.514 y +0.524 bth +205.704 | yaw -206.830 sh -1.372 el +0.263 ft +0.038 wp +1.108 wy -3.148]
+[gazebo-1] [INFO] [1796595076.850387290] [robot_controller]: [DBG] qdot = [x +0.010 y -0.021 bth +5.000 | yaw -4.868 sh +0.199 el -0.351 ft +0.033 wp +0.157 wy -0.023]
+[gazebo-1] [INFO] [1796595076.970371344] [robot_controller]: Position error (rot): x:-0.00, y:0.01, z:-0.00, (pose): x:0.10, y:-0.01, z:0.03
+[gazebo-1] [INFO] [1796595077.110342044] [robot_controller]: [DBG] dir=+1 s=0.015/1.271 v=0.076 | goal=(0.880 0.000 0.875) fk=(0.793 0.005 0.848) |perr|=0.0908 |rerr|=0.0076 | zdot=+1.000 spin=+60.2deg | ee_link=(0.681 0.202 0.866) |qdot|=6.999 | base->wire 0.657 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595077.110399200] [robot_controller]: [DBG] q    = [x +0.511 y +0.530 bth +207.004 | yaw -208.098 sh -1.307 el +0.189 ft +0.046 wp +1.121 wy -3.161]
+[gazebo-1] [INFO] [1796595077.110404835] [robot_controller]: [DBG] qdot = [x -0.030 y +0.064 bth +5.000 | yaw -4.882 sh +0.297 el -0.212 ft +0.020 wp -0.028 wy -0.119]
+[gazebo-1] [INFO] [1796595077.370340931] [robot_controller]: [DBG] dir=+1 s=0.042/1.271 v=0.128 | goal=(0.880 0.000 0.848) fk=(0.813 0.004 0.828) |perr|=0.0695 |rerr|=0.0285 | zdot=+1.000 spin=-121.2deg | ee_link=(0.698 0.198 0.856) |qdot|=7.060 | base->wire 0.673 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595077.370398899] [robot_controller]: [DBG] q    = [x +0.506 y +0.546 bth +208.304 | yaw -209.371 sh -1.239 el +0.147 ft +0.042 wp +1.138 wy -3.235]
+[gazebo-1] [INFO] [1796595077.370404136] [robot_controller]: [DBG] qdot = [x +0.025 y +0.035 bth +5.000 | yaw -4.934 sh +0.151 el -0.100 ft -0.101 wp +0.326 wy -0.588]
+[gazebo-1] [INFO] [1796595077.470547452] [robot_controller]: Position error (rot): x:-0.00, y:0.01, z:0.00, (pose): x:0.06, y:-0.00, z:0.02
+[gazebo-1] [INFO] [1796595077.630384532] [robot_controller]: [DBG] dir=+1 s=0.083/1.271 v=0.180 | goal=(0.869 0.000 0.809) fk=(0.819 0.003 0.794) |perr|=0.0526 |rerr|=0.0396 | zdot=+0.999 spin=-118.2deg | ee_link=(0.729 0.203 0.855) |qdot|=7.401 | base->wire 0.663 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595077.630442251] [robot_controller]: [DBG] q    = [x +0.540 y +0.556 bth +209.604 | yaw -210.683 sh -1.225 el +0.130 ft -0.038 wp +1.294 wy -3.505]
+[gazebo-1] [INFO] [1796595077.630447572] [robot_controller]: [DBG] qdot = [x +0.195 y +0.119 bth +5.000 | yaw -5.179 sh +0.104 el -0.043 ft -0.541 wp +0.579 wy -1.503]
+[gazebo-1] [INFO] [1796595077.890635289] [robot_controller]: [DBG] dir=+1 s=0.137/1.271 v=0.232 | goal=(0.834 0.000 0.769) fk=(0.797 0.003 0.759) |perr|=0.0386 |rerr|=0.0728 | zdot=+0.997 spin=-112.6deg | ee_link=(0.756 0.212 0.838) |qdot|=7.346 | base->wire 0.692 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595077.890692361] [robot_controller]: [DBG] q    = [x +0.570 y +0.608 bth +210.904 | yaw -212.037 sh -1.161 el +0.132 ft -0.178 wp +1.342 wy -3.899]
+[gazebo-1] [INFO] [1796595077.890724124] [robot_controller]: [DBG] qdot = [x -0.015 y +0.259 bth +5.000 | yaw -5.246 sh +0.389 el -0.013 ft -0.272 wp -0.243 wy -1.044]
+[gazebo-1] [INFO] [1796595077.971077618] [robot_controller]: Position error (rot): x:0.00, y:0.03, z:-0.00, (pose): x:0.03, y:-0.00, z:0.01
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[robot_state_publisher-2] [INFO] [1796595078.146173375] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-4] [INFO] [1796595078.146171362] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[gazebo-1] [INFO] [1796595078.150645240] [robot_controller]: [DBG] dir=+1 s=0.204/1.271 v=0.283 | goal=(0.778 0.000 0.732) fk=(0.761 0.005 0.731) |perr|=0.0183 |rerr|=0.0132 | zdot=+1.000 spin=-110.5deg | ee_link=(0.730 0.217 0.806) |qdot|=7.157 | base->wire 0.761 m (KEEP-OUT)
+[gazebo-1] [INFO] [1796595078.150693666] [robot_controller]: [DBG] q    = [x +0.535 y +0.667 bth +212.204 | yaw -213.365 sh -1.076 el +0.161 ft -0.207 wp +1.222 wy -3.955]
+[gazebo-1] [INFO] [1796595078.150699031] [robot_controller]: [DBG] qdot = [x -0.272 y +0.199 bth +5.000 | yaw -5.074 sh +0.344 el +0.126 ft +0.100 wp -0.448 wy +0.117]
+[INFO] [parameter_bridge-4]: process has finished cleanly [pid 846336]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 846333]
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...

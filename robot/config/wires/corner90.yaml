@@ -1,0 +1,19 @@
+# Flat 90-degree corner (small radius) at low height. Tests the inside-corner keep-out
+# (both legs push the base out along the bisector) and fast orientation change in a bend.
+/**:
+  ros__parameters:
+    wire:
+      points: [0.20, -0.60, 0.30,
+               0.55, -0.60, 0.30,
+               0.80, -0.60, 0.30,
+               0.88, -0.58, 0.30,
+               0.90, -0.50, 0.30,
+               0.90, -0.20, 0.30,
+               0.90,  0.40, 0.30]
+      degree: 3
+      num_ctrl: 0
+      smoothing: 0.0
+      param_exponent: 0.5
+      pin_ends: true
+      samples: 2000
+      radius: 0.005

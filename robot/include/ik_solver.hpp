@@ -30,6 +30,12 @@ struct IkSettings
     Eigen::VectorXd rest_posture;             ///< n; empty = all 0
     Eigen::VectorXd
         null_space_mask;  ///< n; 0 = no rest-posture pull on that joint, 1 = full. Empty = all 1.
+    /// 0..1: fraction of each joint's previous velocity kept as its preferred velocity
+    /// (in the null space). 0 = plain minimum-norm IK, re-solved from scratch every tick.
+    /// Near 1 = minimum-acceleration IK: joints keep moving as they were unless the task
+    /// needs a change, so a slow (heavily weighted) joint doesn't chatter at its
+    /// acceleration bound. Must stay < 1 or unused null-space motion never dies out.
+    double velocity_memory = 0.0;
 };
 
 /**
@@ -131,7 +137,42 @@ public:
      */
     void setTaskFrame(const Eigen::Matrix3d &R) { task_R_ = R; }
 
+    /**
+     * Gradient (one entry per joint) of an extra cost to reduce in the null space,
+     * on top of the rest posture, e.g. a keep-out field around an obstacle. Scaled by
+     * W^-1 like the rest-posture term; never disturbs the main task. Holds until set
+     * again: pass zeros to turn it off. False if the size is wrong.
+     */
+    bool setSecondaryGradient(const Eigen::VectorXd &grad);
+
+    /**
+     * Spin joint `driven` at `rate` while joint `counter` turns the other way by the
+     * same amount. The two joints must be coaxial (identical Jacobian columns, e.g.
+     * base_theta and the arm yaw), so the pair is an exact null-space motion: the tip
+     * doesn't move. `driven` is taken out of the IK; `counter` still helps the task,
+     * with its limits shifted so that (IK part - rate) stays inside them.
+     * rate = 0 turns it off. False if an index is out of range.
+     */
+    bool setCounterRotation(unsigned int driven, unsigned int counter, double rate);
+
+    /**
+     * Replace the estimated acceleration limits: one entry per joint, entries <= 0 keep
+     * the worst-case estimate from init(). Used both for braking before position limits
+     * and to limit how much each joint's command may change per tick. False if size wrong.
+     */
+    bool setAccelLimits(const Eigen::VectorXd &accel);
+
+    /**
+     * velocityIk() limits each command's change from the previous one by acel_max * dt.
+     * Call this when the robot is known to be at rest (e.g. on activation).
+     */
+    void resetVelocity();
+
 private:
+    unsigned int spin_driven_ = 0, spin_counter_ = 0;
+    double spin_rate_ = 0.0;
+    double spin_now_ = 0.0;  // spin actually used this tick (after limits)
+
     Eigen::Matrix3d task_R_ = Eigen::Matrix3d::Identity();
     KDL::Chain chain_;
     std::unique_ptr<KDL::ChainFkSolverPos_recursive> fk_;
@@ -146,6 +187,7 @@ private:
     Eigen::Matrix<double, 6, Eigen::Dynamic> Jt_;  // task-weighted J
     Eigen::MatrixXd WinvJt_;                       // n x 6
     Eigen::VectorXd dq0_;                          // secondary-task step
+    Eigen::VectorXd extra_grad_;                   // caller's extra secondary-cost gradient
     double sigma_min_ = 0.0;
 
     void solveWeighted(
@@ -156,6 +198,7 @@ private:
     std::vector<JointLimits> joint_limits_;
     Eigen::VectorXd qsat_;   // velocities of joints clamped at a bound
     Eigen::VectorXd w_eff_;  // w_inv_ with locked joints set to 0
+    Eigen::VectorXd qdot_prev_;  // last command, for the per-tick acceleration bound
 };
 
 }  // namespace Controller
