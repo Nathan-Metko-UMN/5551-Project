@@ -85,6 +85,8 @@ max accel along wire = 0.2 m/s^2
 
 ![ogwire](docs/5551_ik_og_wire.gif)
 
+![ogwire](docs/5551_straight.gif)
+
 ![higharch](docs/5551_ik_high_arch.gif)
 
 ![hairpin](docs/5551_ik_hairpin2.gif)
